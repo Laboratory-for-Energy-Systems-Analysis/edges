@@ -182,6 +182,9 @@ class ClipsEngine:
             for rule_txt in self._build_rule(r):
                 buff.write(rule_txt)
                 buff.write("\n")
+        for rule_txt in self._build_reject_rules(rules):
+            buff.write(rule_txt)
+            buff.write("\n")
         self._bulk_load(buff.getvalue(), facts=False)
 
     @staticmethod
@@ -302,6 +305,7 @@ class ClipsEngine:
         supplier_matrix: str | None = None,
         include_location: bool = True,
         location_bind_var: str | None = None,
+        location_constraint: str | None = None,
     ) -> str:
         matrix = str(rule_side.get("matrix", "technosphere")).strip().lower()
         template = "bio_node" if matrix == "biosphere" else "tech_node"
@@ -325,7 +329,12 @@ class ClipsEngine:
             slot = self._field_slot(field_name, rule_side)
             if slot:
                 parts.append(slot)
-        if (not include_location) and location_bind_var:
+        if (not include_location) and location_constraint:
+            # Location test evaluated on the left-hand side: a node whose
+            # location fails it never completes the pattern, so no activation
+            # is created for it.
+            parts.append(location_constraint)
+        elif (not include_location) and location_bind_var:
             parts.append(f"(location {location_bind_var})")
         cls_slot = self._classification_slot(rule_side)
         if cls_slot:
@@ -359,27 +368,33 @@ class ClipsEngine:
             return tests[0]
         return f"(and {' '.join(tests)})"
 
-    def _build_rule(self, rule: dict[str, Any]) -> list[str]:
-        rule_id = int(rule["id"])
+    def _location_lhs_constraint(
+        self, var_name: str, rule_side: dict[str, Any]
+    ) -> str | None:
+        """
+        Location slot constraint equivalent to ``_location_match_expr``.
+
+        ``None`` when the side puts no condition on the location. A plain
+        ``equals`` target without excludes becomes a literal constraint;
+        every other case binds ``var_name`` and carries the same predicate
+        ``_location_match_expr`` builds.
+        """
+        expr = self._location_match_expr(var_name, rule_side)
+        if expr is None:
+            return None
+        target = self._rule_value(rule_side, "location")
+        if (
+            target not in (None, "__ANY__")
+            and rule_side.get("operator", "equals") == "equals"
+            and not (rule_side.get("excludes") or [])
+        ):
+            return f"(location {self._safe_lexeme(target)})"
+        return f"(location {var_name} &:{expr})"
+
+    def _rule_location_match_expr(self, rule: dict[str, Any]) -> str | None:
+        """Joint supplier/consumer location predicate of ``rule`` (or None)."""
         supplier_side = dict(rule.get("supplier") or {})
         consumer_side = dict(rule.get("consumer") or {})
-        supplier_matrix = (
-            str(supplier_side.get("matrix", "technosphere")).strip().lower()
-        )
-
-        supplier_pattern = self._node_pattern(
-            supplier_side,
-            is_supplier=True,
-            include_location=False,
-            location_bind_var="?s_loc",
-        )
-        consumer_pattern = self._node_pattern(
-            consumer_side,
-            is_supplier=False,
-            supplier_matrix=supplier_matrix,
-            include_location=False,
-            location_bind_var="?c_loc",
-        )
         loc_tests = []
         s_loc_match = self._location_match_expr("?s_loc", supplier_side)
         if s_loc_match:
@@ -388,30 +403,108 @@ class ClipsEngine:
         if c_loc_match:
             loc_tests.append(c_loc_match)
         if not loc_tests:
-            loc_match_expr = "TRUE"
-        elif len(loc_tests) == 1:
-            loc_match_expr = loc_tests[0]
-        else:
-            loc_match_expr = f"(and {' '.join(loc_tests)})"
+            return None
+        if len(loc_tests) == 1:
+            return loc_tests[0]
+        return f"(and {' '.join(loc_tests)})"
 
-        if loc_tests:
-            direction_symbol = "bio" if supplier_matrix == "biosphere" else "tech"
-            rhs = (
-                f"(if {loc_match_expr}\n"
-                f"   then\n"
-                f"    (add_result {rule_id} ?from_id ?to_id)\n"
-                f"   else\n"
-                f"    (assert (loc_reject (kind {direction_symbol}) (sid ?from_id) (cid ?to_id))))"
+    def _rule_patterns(
+        self, rule: dict[str, Any], *, location_on_lhs: bool
+    ) -> tuple[str, str, str]:
+        """(supplier pattern, consumer pattern, supplier matrix) of ``rule``."""
+        supplier_side = dict(rule.get("supplier") or {})
+        consumer_side = dict(rule.get("consumer") or {})
+        supplier_matrix = (
+            str(supplier_side.get("matrix", "technosphere")).strip().lower()
+        )
+        supplier_pattern = self._node_pattern(
+            supplier_side,
+            is_supplier=True,
+            include_location=False,
+            location_bind_var="?s_loc",
+            location_constraint=(
+                self._location_lhs_constraint("?s_loc", supplier_side)
+                if location_on_lhs
+                else None
+            ),
+        )
+        consumer_pattern = self._node_pattern(
+            consumer_side,
+            is_supplier=False,
+            supplier_matrix=supplier_matrix,
+            include_location=False,
+            location_bind_var="?c_loc",
+            location_constraint=(
+                self._location_lhs_constraint("?c_loc", consumer_side)
+                if location_on_lhs
+                else None
+            ),
+        )
+        return supplier_pattern, consumer_pattern, supplier_matrix
+
+    def _build_reject_rules(self, rules: list[dict[str, Any]]) -> list[str]:
+        """
+        One ``loc_reject`` rule per distinct non-location (supplier, consumer)
+        pattern.
+
+        ``_build_rule`` only fires on location matches, so a pair that matches a
+        rule on every field but location would never be reported. The
+        reject rule of a pattern matches the same nodes on every field but
+        location, and asserts ``loc_reject`` when at least one of the
+        pattern's per-location variants rejects the pair, i.e. when the
+        conjunction of the variants' location predicates is false. This is
+        exactly the set the former right-hand-side ``else`` branch produced,
+        but it costs one activation per matching pair instead of one per
+        (variant, pair).
+        """
+        groups: dict[tuple[str, str, str], list[str]] = {}
+        for rule in rules:
+            loc_match_expr = self._rule_location_match_expr(rule)
+            if loc_match_expr is None:
+                continue
+            supplier_pattern, consumer_pattern, supplier_matrix = self._rule_patterns(
+                rule, location_on_lhs=False
             )
-        else:
-            rhs = f"(add_result {rule_id} ?from_id ?to_id)"
+            direction_symbol = "bio" if supplier_matrix == "biosphere" else "tech"
+            exprs = groups.setdefault(
+                (supplier_pattern, consumer_pattern, direction_symbol), []
+            )
+            if loc_match_expr not in exprs:
+                exprs.append(loc_match_expr)
 
+        out: list[str] = []
+        for n, ((s_pat, c_pat, direction_symbol), exprs) in enumerate(groups.items()):
+            all_match = exprs[0] if len(exprs) == 1 else f"(and {' '.join(exprs)})"
+            out.append(
+                f"(defrule RJ{n}\n"
+                f"  {s_pat}\n"
+                f"  {c_pat}\n"
+                f"  (test (not {all_match}))\n"
+                f"  =>\n"
+                f"  (assert (loc_reject (kind {direction_symbol}) "
+                f"(sid ?from_id) (cid ?to_id)))\n"
+                f")"
+            )
+        return out
+
+    def _build_rule(self, rule: dict[str, Any]) -> list[str]:
+        """
+        Compile ``rule`` to its ``add_result`` CLIPS rule.
+
+        The location predicate is part of the left-hand side, so nodes whose
+        location the rule rejects never activate it. The matching
+        ``loc_reject`` facts come from ``_build_reject_rules``.
+        """
+        rule_id = int(rule["id"])
+        supplier_pattern, consumer_pattern, _ = self._rule_patterns(
+            rule, location_on_lhs=True
+        )
         rule_txt = (
             f"(defrule R{rule_id}\n"
             f"  {supplier_pattern}\n"
             f"  {consumer_pattern}\n"
             f"  =>\n"
-            f"  {rhs}\n"
+            f"  (add_result {rule_id} ?from_id ?to_id)\n"
             f")"
         )
         return [rule_txt]
