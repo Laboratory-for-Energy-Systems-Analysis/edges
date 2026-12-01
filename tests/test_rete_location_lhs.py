@@ -8,13 +8,26 @@ from edges.rete.engine import ClipsEngine, ReteExecutionInput
 
 
 def _bio(i, location, name="Water"):
-    return {"id": i, "name": name, "location": location, "unit": "kg",
-            "_categories_path": "water", "bio_suppliers": [], "tech_suppliers": []}
+    return {
+        "id": i,
+        "name": name,
+        "location": location,
+        "unit": "kg",
+        "_categories_path": "water",
+        "bio_suppliers": [],
+        "tech_suppliers": [],
+    }
 
 
 def _tech(i, location, bio_suppliers=()):
-    return {"id": i, "name": "proc", "location": location, "unit": "kg",
-            "bio_suppliers": list(bio_suppliers), "tech_suppliers": []}
+    return {
+        "id": i,
+        "name": "proc",
+        "location": location,
+        "unit": "kg",
+        "bio_suppliers": list(bio_suppliers),
+        "tech_suppliers": [],
+    }
 
 
 def _rule(rid, consumer_loc=None, supplier_loc=None, **consumer_extra):
@@ -41,7 +54,9 @@ def _run(rules, bio, tech):
 def test_matching_variant_fires_and_other_variants_still_reject():
     # R0 matches the FR consumer, R1 (DE) does not: add_result for R0 only, and the
     # pair is still reported in loc_reject because one variant of the pattern rejected it.
-    seen, rejects = _run([_rule(0, "FR"), _rule(1, "DE")], [_bio(0, None)], [_tech(10, "FR", [0])])
+    seen, rejects = _run(
+        [_rule(0, "FR"), _rule(1, "DE")], [_bio(0, None)], [_tech(10, "FR", [0])]
+    )
     assert seen == [(0, 0, 10)]
     assert rejects == [("bio", 0, 10)]
 
@@ -53,7 +68,9 @@ def test_single_variant_that_matches_does_not_reject():
 
 
 def test_location_miss_rejects_without_firing():
-    seen, rejects = _run([_rule(0, "FR"), _rule(1, "DE")], [_bio(0, None)], [_tech(10, "US", [0])])
+    seen, rejects = _run(
+        [_rule(0, "FR"), _rule(1, "DE")], [_bio(0, None)], [_tech(10, "US", [0])]
+    )
     assert seen == []
     assert rejects == [("bio", 0, 10)]
 
@@ -65,7 +82,9 @@ def test_rule_without_location_condition_never_rejects():
 
 
 def test_non_location_mismatch_neither_fires_nor_rejects():
-    seen, rejects = _run([_rule(0, "FR", unit="m3")], [_bio(0, None)], [_tech(10, "FR", [0])])
+    seen, rejects = _run(
+        [_rule(0, "FR", unit="m3")], [_bio(0, None)], [_tech(10, "FR", [0])]
+    )
     assert seen == []
     assert rejects == []
 
@@ -79,9 +98,22 @@ def test_supplier_and_consumer_location_and_operators():
     bio = [_bio(0, "DE"), _bio(1, "US"), _bio(2, None)]
     tech = [_tech(10, "FR-IDF", [0, 1, 2]), _tech(11, "FR", [0, 1])]
     seen, rejects = _run(rules, bio, tech)
-    assert sorted(seen) == [(0, 0, 11), (1, 0, 10), (1, 0, 11), (1, 1, 10), (1, 1, 11), (1, 2, 10)]
+    assert sorted(seen) == [
+        (0, 0, 11),
+        (1, 0, 10),
+        (1, 0, 11),
+        (1, 1, 10),
+        (1, 1, 11),
+        (1, 2, 10),
+    ]
     # R2 (contains "ZZ") rejects every pair that matches on the other fields.
-    assert rejects == [("bio", 0, 10), ("bio", 0, 11), ("bio", 1, 10), ("bio", 1, 11), ("bio", 2, 10)]
+    assert rejects == [
+        ("bio", 0, 10),
+        ("bio", 0, 11),
+        ("bio", 1, 10),
+        ("bio", 1, 11),
+        ("bio", 2, 10),
+    ]
 
 
 def test_location_constraint_is_on_the_lhs():
