@@ -117,7 +117,12 @@ describes the erroneous magnesium link.
   retains the historical mappings pending product-specific validation.
   Country-specific CFs cannot be derived from a global production mix alone.
 
-## Production method 0.10
+## Production method 0.11
+
+[Version 0.11](VERSIONS.md#011--nickel-metal-and-battery-sulfates) separates
+class 1 nickel from direct sulfate and uses a sulfate-specific geography
+for cobalt. Unresolved shares enter allocation bounds. Use the product
+CFs from the exchanges for inventory calculations.
 
 [Versions 0.7–0.10](VERSIONS.md) extend the 0.6 baseline below with
 additional cathode routes, cobalt sulfate for batteries, ferronickel,
@@ -247,7 +252,8 @@ ownership remain uncertain.
 
 ### Lithium, nickel and magnet oxides
 
-Version 0.3 adds six elements and eight distinct reference products.
+Version 0.3 introduced six elements and eight distinct reference products.
+The table below uses version 0.11 factors.
 The method JSON stores the six elemental values in
 `refining_factors_kg_cu_eq_per_kg_element` for auditing. Edges multiplies
 inventory kg by the **product CF** in each exchange. The builder already
@@ -257,8 +263,8 @@ underestimate exposure.
 | Element | CF per kg element | Matched reference product | CF per kg product |
 |---|---:|---|---:|
 | Li | 18.01117 | lithium carbonate or lithium carbonate, battery grade | 3.38343 |
-| Ni | 1.55950 | nickel, class 1 | 1.55950 |
-| Ni | 1.55950 | nickel sulfate from cobalt production | 0.59148 |
+| Ni | 1.10910 | nickel, class 1 | 1.10910 |
+| Ni | 3.24028 | nickel sulfate from cobalt production | 1.22897 |
 | Nd | 26.01461 | neodymium oxide | 22.30493 |
 | Pr | 26.94787 | praseodymium oxide | 22.30493 |
 | Dy | 135.03861 | dysprosium oxide | 117.66193 |
@@ -306,8 +312,8 @@ For the lower limit, keep the full denominator and omit residual contributions.
 For the upper limit, add the residual to the largest other producer for
 concentration and independently allow maximum instability for the residual.
 At [USD 16.814/kg Ni](https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-December-2026.pdf#page=2)
-this gives **1.29272–1.82628**. Use the midpoint for both metal and the
-direct sulfate co-product. This range covers allocation uncertainty only.
+this gives **1.29272–1.82628**. Versions through 0.10 used this midpoint for metal and the direct
+sulfate coproduct. Version 0.11 uses the separate factors in the table.
 
 The nickel sulfate output from cobalt production is treated as anhydrous
 NiSO₄ (58.693/154.749). Standalone nickel sulfate production consumes

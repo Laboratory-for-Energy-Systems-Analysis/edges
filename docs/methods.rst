@@ -189,7 +189,7 @@ nickel, direct nickel sulfate, the separated oxides of Nd, Pr, Dy and Tb,
 platinum, palladium, rhodium, iridium, ruthenium, indium, silver,
 low-grade gallium, refined germanium, high-carbon ferromanganese and
 ferrochromium, titanium sponge and manganese sulfate supplied to specific
-NMC hydroxide processes. Version 0.10 also includes additional cathode
+NMC hydroxide processes. Version 0.11 also includes additional cathode
 routes, cobalt sulfate at NMC and NCA precursor inputs, ferronickel,
 ferrosilicon, cadmium and semiconductor-grade tellurium. It covers
 domestic exchanges. The method uses 2024 producer
@@ -202,7 +202,13 @@ For compounds, the exchange factor is per kg of product. No additional
 elemental conversion is needed. The method counts lithium carbonate
 before conversion to hydroxide and class 1 nickel before conversion to
 sulfate. Only nickel sulfate supplied directly by cobalt production gets
-its own sulfate factor. Mixed rare earth oxides remain uncovered.
+its own sulfate factor. Version 0.11 distinguishes class 1 metal from
+the proxy for final nickel chemicals. The elemental Ni field now refers
+to metal only. The previous pooled bounds moved to
+``production_extensions["nickel_0_10"]["allocation_bounds_per_kg_Ni"]``.
+Cobalt sulfate uses a separate 2024 sulfate refining mix. For both
+sulfates the central CF is the midpoint of bounds for unallocated
+production at the reference price. Mixed rare earth oxides remain uncovered.
 
 Manganese sulfate is characterized only on inputs to the listed NMC
 hydroxide processes, including allocated coproducts. The rule assumes
@@ -218,7 +224,7 @@ Read the individual assumptions and product CFs with
     print(sulfate["market"]["cf"], sulfate["sensitivity_range"])
     print(sulfate["basis"], sulfate["evidence_limitations"])
 
-For versions 0.7 through 0.10, use the following metadata. Gold is
+For versions 0.7 through 0.11, use the following metadata. Gold is
 disabled by default. Research cases have no matching exchanges. Cadmium
 is characterized before semiconductor purification. Tellurium uses a
 bulk price proxy at the first metal output. CdTe receives no further CF.

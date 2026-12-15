@@ -322,7 +322,7 @@ def test_refining_mass_basis_and_downstream_exclusions():
     method = json.loads(path.read_text())
     expected = {
         "Li": 18.0111672953,
-        "Ni": 1.55949644043,
+        "Ni": 1.10909882485,
         "Nd": 26.0146109719,
         "Pr": 26.9478696049,
         "Dy": 135.038606733,
@@ -331,16 +331,16 @@ def test_refining_mass_basis_and_downstream_exclusions():
     assert method["refining_factors_kg_cu_eq_per_kg_element"] == pytest.approx(
         expected, rel=1e-10
     )
-    assert method["nickel_allocation_bounds_kg_cu_eq_per_kg"] == pytest.approx(
-        [1.29271543852, 1.82627744234], rel=1e-10
-    )
+    assert method["production_extensions"]["nickel_0_10"][
+        "allocation_bounds_per_kg_Ni"
+    ] == pytest.approx([1.29271543852, 1.82627744234], rel=1e-10)
 
     # Independent product fractions applied to the retained elemental results.
     product_cfs = {
         "lithium carbonate": expected["Li"] * 13.88 / 73.888,
         "lithium carbonate, battery grade": expected["Li"] * 13.88 / 73.888,
         "nickel, class 1": expected["Ni"],
-        "nickel sulfate": expected["Ni"] * 58.693 / 154.749,
+        "nickel sulfate": 1.22896926338,
         "neodymium oxide": expected["Nd"] * 0.8574,
         "praseodymium oxide": expected["Pr"] * 0.827706522793,
         "dysprosium oxide": expected["Dy"] * 0.871320680863,
@@ -902,11 +902,14 @@ def test_cumulative_production_versions():
                     <= meta["sensitivity_range"]["high"]
                 )
         prior = current
-    assert current == json.loads((DATA / "GeoPolRisk_production_2024.json").read_text())
+    assert (
+        hashlib.sha256((json.dumps(current, indent=2) + "\n").encode()).hexdigest()
+        == "429c9e4c32deb6cb521438940ef4481a3a9f7dabcd5f59020d9331e004288e56"
+    )
     with pytest.raises(ValueError):
         build("0.7", include_gold=True)
     with pytest.raises(ValueError):
-        build("0.11")
+        build("0.12")
 
 
 def test_production_extended_routes_and_grade_exclusions():
@@ -978,7 +981,7 @@ def test_cobalt_sulfate_is_only_counted_at_precursor_inputs():
     ]
     assert characterize(
         ("GeoPolRisk", "production", "2024"), links, buyers
-    ) == pytest.approx([2.1487372385] * 4 + [0] * 5)
+    ) == pytest.approx([2.223858335] * 4 + [0] * 5)
 
 
 def test_production_mass_conversions_and_non_operational_cases():
@@ -1012,3 +1015,88 @@ def test_production_mass_conversions_and_non_operational_cases():
     assert not any(
         r["supplier"]["reference product"] in diagnostics for r in m["exchanges"]
     )
+
+
+def test_sulfate_revision_preserves_matching_and_gold_opt_in():
+    import runpy
+
+    build = runpy.run_path(str(DEV / "build_production.py"))["build"]
+    for include in (False, True):
+        old = build("0.10", include_gold=include)
+        new = build("0.11", include_gold=include)
+        meta = new["production_extensions"]["products"]
+        assert new["version"] == "0.11"
+        assert meta["gold"]["active"] == include
+        assert (
+            len(new["exchanges"]) == len(old["exchanges"]) == (195 if include else 186)
+        )
+        changed = set()
+        for before, after in zip(old["exchanges"], new["exchanges"]):
+            if before == after:
+                continue
+            p = after["supplier"]["reference product"]
+            assert before == dict(after, value=meta[p]["previous_cf"])
+            assert after["value"] == meta[p]["market"]["cf"]
+            changed.add(p)
+        assert changed == {"nickel, class 1", "nickel sulfate", "cobalt sulfate"}
+        assert "nickel_allocation_bounds_kg_cu_eq_per_kg" not in new
+        assert new["production_extensions"]["nickel_0_10"][
+            "pooled_cf_per_kg_Ni"
+        ] == pytest.approx(1.55949644043)
+        assert new["copper_reference_usd_per_kg"] == old["copper_reference_usd_per_kg"]
+
+
+def test_sulfate_country_bounds_and_anhydrous_conversion():
+    d = json.loads((DATA / "GeoPolRisk_production_2024.json").read_text())
+    products = d["production_extensions"]["products"]
+    ni = products["nickel sulfate"]
+    co = products["cobalt sulfate"]
+    assert ni["allocation"]["unassigned_shares"]["outside China"] == pytest.approx(
+        158130 / 535000
+    )
+    h = (321000**2 + 38622**2 + 17248**2) / 535000**2
+    high = (321000**2 + (38622 + 158130) ** 2 + 17248**2) / 535000**2
+    i = (321000 * 0.53066728 + 38622 * 0.6218255 + 17248 * 0.27313544) / 535000
+    assert ni["allocation"]["hhi_bounds"] == pytest.approx([h, high])
+    expected = (
+        (h * i + high * (i + 158130 / 535000))
+        / 2
+        * 15.735
+        * 58.693
+        / 154.749
+        / 1.135431545839
+    )
+    assert ni["market"]["cf"] == pytest.approx(expected)
+    assert co["allocation"]["known_country_shares"]["CHN"] == pytest.approx(
+        0.8224, abs=0.0001
+    )
+    assert set(co["allocation"]["unassigned_shares"]) == {
+        "Europe",
+        "North America",
+        "Other",
+    }
+    for details, fraction, price in [(ni, 58.693 / 154.749, 15.735), (co, 0.38, 18.61)]:
+        cases = details["sensitivity_cases"]
+        assert cases["midpoint"]["usd_per_kg_product"] == pytest.approx(
+            price * fraction
+        )
+        assert details["market"]["cf"] == pytest.approx(
+            (cases["low"]["cf"] + cases["high"]["cf"]) / 2
+        )
+        assert cases["low"]["cf"] < cases["high"]["cf"]
+
+
+def test_sulfate_invalid_shares():
+    import runpy
+
+    allocate = runpy.run_path(str(DEV / "sulfates.py"))["allocation"]
+    for shares, remainder, eligible in [
+        ({"CN": 0.8}, {"other": 0.25}, ()),
+        ({"CN": 1.1}, {"other": -0.1}, ()),
+        ({"CN": 0.7}, {"other": 0.3}, ("JP",)),
+        ({"CN": 0.7}, {"EU": 0.2, "NA": 0.1}, ("CN",)),
+        ({"CN": 0.7}, {"CN": 0.3}, ()),
+        ({"XX": 1}, {}, ()),
+    ]:
+        with pytest.raises(ValueError):
+            allocate(shares, remainder, {"CN": 0.5}, eligible=eligible)

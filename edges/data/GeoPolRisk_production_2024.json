@@ -1,7 +1,7 @@
 {
   "name": "GeoPolRisk - global production proxy (experimental)",
   "unit": "kg copper-eq.",
-  "version": "0.10",
+  "version": "0.11",
   "product_factors": {
     "unit": "kg Cu-eq per kg product",
     "range_basis": "Selected source, price and allocation cases including the central value. These are not confidence intervals.",
@@ -737,16 +737,12 @@
   },
   "refining_factors_kg_cu_eq_per_kg_element": {
     "Li": 18.01116729534046,
-    "Ni": 1.5594964404323324,
+    "Ni": 1.10909882485447,
     "Nd": 26.01461097189322,
     "Pr": 26.947869604852283,
     "Dy": 135.03860673293102,
     "Tb": 437.24810234549943
   },
-  "nickel_allocation_bounds_kg_cu_eq_per_kg": [
-    1.2927154385210022,
-    1.8262774423436625
-  ],
   "aluminium_allocation_bounds_kg_cu_eq_per_kg": [
     0.29949360270108893,
     0.35993495735439857
@@ -1345,7 +1341,7 @@
         "location": "__ANY__",
         "matrix": "technosphere"
       },
-      "value": 1.5594964404323324,
+      "value": 1.10909882485447,
       "weight": 1
     },
     {
@@ -1361,7 +1357,7 @@
         "location": "__ANY__",
         "matrix": "technosphere"
       },
-      "value": 1.5594964404323324,
+      "value": 1.10909882485447,
       "weight": 1
     },
     {
@@ -1377,7 +1373,7 @@
         "location": "__ANY__",
         "matrix": "technosphere"
       },
-      "value": 1.5594964404323324,
+      "value": 1.10909882485447,
       "weight": 1
     },
     {
@@ -1393,7 +1389,7 @@
         "location": "__ANY__",
         "matrix": "technosphere"
       },
-      "value": 1.5594964404323324,
+      "value": 1.10909882485447,
       "weight": 1
     },
     {
@@ -1409,7 +1405,7 @@
         "location": "__ANY__",
         "matrix": "technosphere"
       },
-      "value": 1.5594964404323324,
+      "value": 1.10909882485447,
       "weight": 1
     },
     {
@@ -1425,7 +1421,7 @@
         "location": "__ANY__",
         "matrix": "technosphere"
       },
-      "value": 1.5594964404323324,
+      "value": 1.10909882485447,
       "weight": 1
     },
     {
@@ -1441,7 +1437,7 @@
         "location": "__ANY__",
         "matrix": "technosphere"
       },
-      "value": 1.5594964404323324,
+      "value": 1.10909882485447,
       "weight": 1
     },
     {
@@ -1457,7 +1453,7 @@
         "location": "__ANY__",
         "matrix": "technosphere"
       },
-      "value": 0.5914837871540034,
+      "value": 1.228969263378014,
       "weight": 1
     },
     {
@@ -2953,7 +2949,7 @@
         "location": "__ANY__",
         "matrix": "technosphere"
       },
-      "value": 2.1487372385067447,
+      "value": 2.223858334517666,
       "weight": 1
     },
     {
@@ -2973,7 +2969,7 @@
         "location": "__ANY__",
         "matrix": "technosphere"
       },
-      "value": 2.1487372385067447,
+      "value": 2.223858334517666,
       "weight": 1
     },
     {
@@ -2993,7 +2989,7 @@
         "location": "__ANY__",
         "matrix": "technosphere"
       },
-      "value": 2.1487372385067447,
+      "value": 2.223858334517666,
       "weight": 1
     },
     {
@@ -3013,7 +3009,7 @@
         "location": "__ANY__",
         "matrix": "technosphere"
       },
-      "value": 2.1487372385067447,
+      "value": 2.223858334517666,
       "weight": 1
     },
     {
@@ -3033,7 +3029,7 @@
         "location": "__ANY__",
         "matrix": "technosphere"
       },
-      "value": 2.1487372385067447,
+      "value": 2.223858334517666,
       "weight": 1
     },
     {
@@ -3053,7 +3049,7 @@
         "location": "__ANY__",
         "matrix": "technosphere"
       },
-      "value": 2.1487372385067447,
+      "value": 2.223858334517666,
       "weight": 1
     },
     {
@@ -3073,7 +3069,7 @@
         "location": "__ANY__",
         "matrix": "technosphere"
       },
-      "value": 2.1487372385067447,
+      "value": 2.223858334517666,
       "weight": 1
     },
     {
@@ -3093,7 +3089,7 @@
         "location": "__ANY__",
         "matrix": "technosphere"
       },
-      "value": 2.1487372385067447,
+      "value": 2.223858334517666,
       "weight": 1
     },
     {
@@ -3113,7 +3109,7 @@
         "location": "__ANY__",
         "matrix": "technosphere"
       },
-      "value": 2.1487372385067447,
+      "value": 2.223858334517666,
       "weight": 1
     },
     {
@@ -3133,7 +3129,7 @@
         "location": "__ANY__",
         "matrix": "technosphere"
       },
-      "value": 2.1487372385067447,
+      "value": 2.223858334517666,
       "weight": 1
     },
     {
@@ -3153,7 +3149,7 @@
         "location": "__ANY__",
         "matrix": "technosphere"
       },
-      "value": 2.1487372385067447,
+      "value": 2.223858334517666,
       "weight": 1
     },
     {
@@ -3173,7 +3169,7 @@
         "location": "__ANY__",
         "matrix": "technosphere"
       },
-      "value": 2.1487372385067447,
+      "value": 2.223858334517666,
       "weight": 1
     },
     {
@@ -3193,7 +3189,7 @@
         "location": "__ANY__",
         "matrix": "technosphere"
       },
-      "value": 2.1487372385067447,
+      "value": 2.223858334517666,
       "weight": 1
     },
     {
@@ -3213,7 +3209,7 @@
         "location": "__ANY__",
         "matrix": "technosphere"
       },
-      "value": 2.1487372385067447,
+      "value": 2.223858334517666,
       "weight": 1
     },
     {
@@ -3233,7 +3229,7 @@
         "location": "__ANY__",
         "matrix": "technosphere"
       },
-      "value": 2.1487372385067447,
+      "value": 2.223858334517666,
       "weight": 1
     },
     {
@@ -3253,7 +3249,7 @@
         "location": "__ANY__",
         "matrix": "technosphere"
       },
-      "value": 2.1487372385067447,
+      "value": 2.223858334517666,
       "weight": 1
     },
     {
@@ -3273,7 +3269,7 @@
         "location": "__ANY__",
         "matrix": "technosphere"
       },
-      "value": 2.1487372385067447,
+      "value": 2.223858334517666,
       "weight": 1
     },
     {
@@ -3293,7 +3289,7 @@
         "location": "__ANY__",
         "matrix": "technosphere"
       },
-      "value": 2.1487372385067447,
+      "value": 2.223858334517666,
       "weight": 1
     },
     {
@@ -3313,7 +3309,7 @@
         "location": "__ANY__",
         "matrix": "technosphere"
       },
-      "value": 2.1487372385067447,
+      "value": 2.223858334517666,
       "weight": 1
     },
     {
@@ -3333,7 +3329,7 @@
         "location": "__ANY__",
         "matrix": "technosphere"
       },
-      "value": 2.1487372385067447,
+      "value": 2.223858334517666,
       "weight": 1
     },
     {
@@ -3353,7 +3349,7 @@
         "location": "__ANY__",
         "matrix": "technosphere"
       },
-      "value": 2.1487372385067447,
+      "value": 2.223858334517666,
       "weight": 1
     },
     {
@@ -3373,7 +3369,7 @@
         "location": "__ANY__",
         "matrix": "technosphere"
       },
-      "value": 2.1487372385067447,
+      "value": 2.223858334517666,
       "weight": 1
     },
     {
@@ -3393,7 +3389,7 @@
         "location": "__ANY__",
         "matrix": "technosphere"
       },
-      "value": 2.1487372385067447,
+      "value": 2.223858334517666,
       "weight": 1
     },
     {
@@ -3413,7 +3409,7 @@
         "location": "__ANY__",
         "matrix": "technosphere"
       },
-      "value": 2.1487372385067447,
+      "value": 2.223858334517666,
       "weight": 1
     },
     {
@@ -3433,7 +3429,7 @@
         "location": "__ANY__",
         "matrix": "technosphere"
       },
-      "value": 2.1487372385067447,
+      "value": 2.223858334517666,
       "weight": 1
     },
     {
@@ -3453,7 +3449,7 @@
         "location": "__ANY__",
         "matrix": "technosphere"
       },
-      "value": 2.1487372385067447,
+      "value": 2.223858334517666,
       "weight": 1
     },
     {
@@ -3473,7 +3469,7 @@
         "location": "__ANY__",
         "matrix": "technosphere"
       },
-      "value": 2.1487372385067447,
+      "value": 2.223858334517666,
       "weight": 1
     },
     {
@@ -3493,7 +3489,7 @@
         "location": "__ANY__",
         "matrix": "technosphere"
       },
-      "value": 2.1487372385067447,
+      "value": 2.223858334517666,
       "weight": 1
     },
     {
@@ -3513,7 +3509,7 @@
         "location": "__ANY__",
         "matrix": "technosphere"
       },
-      "value": 2.1487372385067447,
+      "value": 2.223858334517666,
       "weight": 1
     },
     {
@@ -3533,7 +3529,7 @@
         "location": "__ANY__",
         "matrix": "technosphere"
       },
-      "value": 2.1487372385067447,
+      "value": 2.223858334517666,
       "weight": 1
     },
     {
@@ -3553,7 +3549,7 @@
         "location": "__ANY__",
         "matrix": "technosphere"
       },
-      "value": 2.1487372385067447,
+      "value": 2.223858334517666,
       "weight": 1
     },
     {
@@ -3573,7 +3569,7 @@
         "location": "__ANY__",
         "matrix": "technosphere"
       },
-      "value": 2.1487372385067447,
+      "value": 2.223858334517666,
       "weight": 1
     },
     {
@@ -3593,7 +3589,7 @@
         "location": "__ANY__",
         "matrix": "technosphere"
       },
-      "value": 2.1487372385067447,
+      "value": 2.223858334517666,
       "weight": 1
     },
     {
@@ -3613,7 +3609,7 @@
         "location": "__ANY__",
         "matrix": "technosphere"
       },
-      "value": 2.1487372385067447,
+      "value": 2.223858334517666,
       "weight": 1
     },
     {
@@ -3633,7 +3629,7 @@
         "location": "__ANY__",
         "matrix": "technosphere"
       },
-      "value": 2.1487372385067447,
+      "value": 2.223858334517666,
       "weight": 1
     },
     {
@@ -3653,7 +3649,7 @@
         "location": "__ANY__",
         "matrix": "technosphere"
       },
-      "value": 2.1487372385067447,
+      "value": 2.223858334517666,
       "weight": 1
     },
     {
@@ -3673,7 +3669,7 @@
         "location": "__ANY__",
         "matrix": "technosphere"
       },
-      "value": 2.1487372385067447,
+      "value": 2.223858334517666,
       "weight": 1
     },
     {
@@ -3693,7 +3689,7 @@
         "location": "__ANY__",
         "matrix": "technosphere"
       },
-      "value": 2.1487372385067447,
+      "value": 2.223858334517666,
       "weight": 1
     },
     {
@@ -3713,7 +3709,7 @@
         "location": "__ANY__",
         "matrix": "technosphere"
       },
-      "value": 2.1487372385067447,
+      "value": 2.223858334517666,
       "weight": 1
     },
     {
@@ -3733,7 +3729,7 @@
         "location": "__ANY__",
         "matrix": "technosphere"
       },
-      "value": 2.1487372385067447,
+      "value": 2.223858334517666,
       "weight": 1
     },
     {
@@ -3753,7 +3749,7 @@
         "location": "__ANY__",
         "matrix": "technosphere"
       },
-      "value": 2.1487372385067447,
+      "value": 2.223858334517666,
       "weight": 1
     },
     {
@@ -3773,7 +3769,7 @@
         "location": "__ANY__",
         "matrix": "technosphere"
       },
-      "value": 2.1487372385067447,
+      "value": 2.223858334517666,
       "weight": 1
     },
     {
@@ -3793,7 +3789,7 @@
         "location": "__ANY__",
         "matrix": "technosphere"
       },
-      "value": 2.1487372385067447,
+      "value": 2.223858334517666,
       "weight": 1
     },
     {
@@ -3813,7 +3809,7 @@
         "location": "__ANY__",
         "matrix": "technosphere"
       },
-      "value": 2.1487372385067447,
+      "value": 2.223858334517666,
       "weight": 1
     },
     {
@@ -3833,7 +3829,7 @@
         "location": "__ANY__",
         "matrix": "technosphere"
       },
-      "value": 2.1487372385067447,
+      "value": 2.223858334517666,
       "weight": 1
     },
     {
@@ -3853,7 +3849,7 @@
         "location": "__ANY__",
         "matrix": "technosphere"
       },
-      "value": 2.1487372385067447,
+      "value": 2.223858334517666,
       "weight": 1
     },
     {
@@ -3873,7 +3869,7 @@
         "location": "__ANY__",
         "matrix": "technosphere"
       },
-      "value": 2.1487372385067447,
+      "value": 2.223858334517666,
       "weight": 1
     },
     {
@@ -3893,7 +3889,7 @@
         "location": "__ANY__",
         "matrix": "technosphere"
       },
-      "value": 2.1487372385067447,
+      "value": 2.223858334517666,
       "weight": 1
     },
     {
@@ -3913,7 +3909,7 @@
         "location": "__ANY__",
         "matrix": "technosphere"
       },
-      "value": 2.1487372385067447,
+      "value": 2.223858334517666,
       "weight": 1
     },
     {
@@ -3933,7 +3929,7 @@
         "location": "__ANY__",
         "matrix": "technosphere"
       },
-      "value": 2.1487372385067447,
+      "value": 2.223858334517666,
       "weight": 1
     },
     {
@@ -3953,7 +3949,7 @@
         "location": "__ANY__",
         "matrix": "technosphere"
       },
-      "value": 2.1487372385067447,
+      "value": 2.223858334517666,
       "weight": 1
     },
     {
@@ -3973,7 +3969,7 @@
         "location": "__ANY__",
         "matrix": "technosphere"
       },
-      "value": 2.1487372385067447,
+      "value": 2.223858334517666,
       "weight": 1
     },
     {
@@ -4097,15 +4093,82 @@
       },
       "cobalt sulfate": {
         "since": "0.7",
+        "revised": "0.11",
         "active": true,
         "evidence_confidence": "conditional",
-        "basis": "2024 China EXW sulfate quote estimated from Cobalt Institute figure 43 at USD 18.61 per kg contained Co. Use 0.38 kg Co per kg anhydrous sulfate at listed NMC and NCA inputs.",
-        "evidence_limitations": "Broad refined cobalt geography is a proxy. Sulfate-only country output, captive conversion, recovery and price variation outside China remain unresolved. Price cases use chart extremes.",
-        "market": {
-          "case": "refined mix",
-          "cf": 2.1487372385067447
+        "basis": "IEA 2024 sulfate refining shares. Only NMC and NCA precursor inputs. Cobalt Institute figure 43, USD 18.61/kg contained Co times 0.38 kg Co/kg product.",
+        "evidence_limitations": "Regional splits are unresolved. Chart shares may include captive conversion. Recovered feed is not independently quantified. Price cases reflect China EXW chart extremes.",
+        "allocation": {
+          "known_country_shares": {
+            "CHN": 0.8224286569292872,
+            "IDN": 0.026748080327012945,
+            "KOR": 0.04234741305759655
+          },
+          "unassigned_shares": {
+            "Europe": 0.0787543455284035,
+            "North America": 0.022291128118274772,
+            "Other": 0.007430376039424925
+          },
+          "overlap_allowed": [],
+          "hhi_bounds": [
+            0.6788976589323623,
+            0.6856520107528421
+          ],
+          "weighted_instability_bounds": [
+            0.4688273638459677,
+            0.5773032135320709
+          ],
+          "score_bounds": [
+            0.3182857997584583,
+            0.3958291091723418
+          ]
         },
+        "market": {
+          "case": "midpoint",
+          "cf": 2.223858334517666
+        },
+        "previous_cf": 2.1487372385067447,
         "sensitivity_cases": {
+          "midpoint": {
+            "cf": 2.223858334517666,
+            "usd_per_kg_product": 7.0718,
+            "usd_per_kg_element": 18.61,
+            "price_mass_fraction": 0.38,
+            "score": 0.35705745446540005,
+            "allocation_point": "midpoint"
+          },
+          "low": {
+            "cf": 1.982377120822886,
+            "usd_per_kg_product": 7.0718,
+            "usd_per_kg_element": 18.61,
+            "price_mass_fraction": 0.38,
+            "score": 0.3182857997584583,
+            "allocation_point": "low"
+          },
+          "high": {
+            "cf": 2.4653395482124467,
+            "usd_per_kg_product": 7.0718,
+            "usd_per_kg_element": 18.61,
+            "price_mass_fraction": 0.38,
+            "score": 0.3958291091723418,
+            "allocation_point": "high"
+          },
+          "lower quote": {
+            "cf": 1.9442329447932527,
+            "usd_per_kg_product": 6.1826,
+            "usd_per_kg_element": 16.27,
+            "price_mass_fraction": 0.38,
+            "score": 0.35705745446540005,
+            "allocation_point": "midpoint"
+          },
+          "upper quote": {
+            "cf": 2.462854394111182,
+            "usd_per_kg_product": 7.8318,
+            "usd_per_kg_element": 20.61,
+            "price_mass_fraction": 0.38,
+            "score": 0.35705745446540005,
+            "allocation_point": "midpoint"
+          },
           "refined mix": {
             "cf": 2.1487372385067447,
             "usd_per_kg_product": 7.0718,
@@ -4147,55 +4210,13 @@
               "RUS": 0.004560025900947118,
               "ZAF": 0.002280012950473559
             }
-          },
-          "lower quote": {
-            "cf": 1.8785574890115389,
-            "usd_per_kg_product": 6.1826,
-            "price_mass_fraction": 0.38,
-            "country_shares": {
-              "AUS": 0.017133584912718786,
-              "BEL": 0.0028057180533928145,
-              "CAN": 0.02270761144545918,
-              "CHN": 0.8202049109418328,
-              "FIN": 0.05623126598674766,
-              "FRA": 0.0007014295133482036,
-              "IDN": 0.01636668864479142,
-              "JPN": 0.019640026373749703,
-              "MAR": 0.006013589027771933,
-              "MDG": 0.011854158775584642,
-              "MEX": 0.0014028590266964072,
-              "NOR": 0.014182904759900677,
-              "RUS": 0.008417154160178443,
-              "ZAF": 0.0023380983778273456
-            }
-          },
-          "upper quote": {
-            "cf": 2.3796601013231604,
-            "usd_per_kg_product": 7.8318,
-            "price_mass_fraction": 0.38,
-            "country_shares": {
-              "AUS": 0.017133584912718786,
-              "BEL": 0.0028057180533928145,
-              "CAN": 0.02270761144545918,
-              "CHN": 0.8202049109418328,
-              "FIN": 0.05623126598674766,
-              "FRA": 0.0007014295133482036,
-              "IDN": 0.01636668864479142,
-              "JPN": 0.019640026373749703,
-              "MAR": 0.006013589027771933,
-              "MDG": 0.011854158775584642,
-              "MEX": 0.0014028590266964072,
-              "NOR": 0.014182904759900677,
-              "RUS": 0.008417154160178443,
-              "ZAF": 0.0023380983778273456
-            }
           }
         },
         "sensitivity_range": {
-          "low": 1.8785574890115389,
-          "high": 2.3796601013231604,
+          "low": 1.9442329447932527,
+          "high": 2.4653395482124467,
           "low_case": "lower quote",
-          "high_case": "upper quote"
+          "high_case": "high"
         }
       },
       "ferronickel": {
@@ -4293,7 +4314,7 @@
         "active": false,
         "evidence_confidence": "low",
         "basis": "Optional proxy. Gold refinery receipts scaled separately to primary and recycled pools. Hold primary output in China and the US at 534.106 t and 180 t.",
-        "evidence_limitations": "Receipts can include remelting and owner returns. Regional destination shares and non-accredited refining are unresolved. Disabled by default.",
+        "evidence_limitations": "Receipts can include remelting and owner returns. Regional destination shares and non-accredited refining are unresolved. Disabled by default. The LBMA 2024 origin survey does not identify unique country output for eligible primary and recycled supply. Opt-in only.",
         "market": {
           "case": "US primary",
           "cf": 3655.48430909675
@@ -4781,6 +4802,248 @@
           "low_case": "US warehouse",
           "high_case": "refinery"
         }
+      },
+      "nickel, class 1": {
+        "since": "0.3",
+        "revised": "0.11",
+        "active": true,
+        "evidence_confidence": "provisional",
+        "basis": "12-country 2024 metal basket, 1,019,398 t. USD 16.814/kg Ni. The elemental Ni field now applies only to class 1 metal.",
+        "evidence_limitations": "Assays and Indonesian metal output are approximate. Count this metal once even when converted into sulfate.",
+        "allocation": {
+          "known_country_shares": {
+            "AUS": 0.0734747370506907,
+            "CAN": 0.1079068234389316,
+            "CHN": 0.31096784572855746,
+            "FIN": 0.05865324436579236,
+            "FRA": 0.006424379879105119,
+            "GBR": 0.03433398927602369,
+            "JPN": 0.06062793923472481,
+            "MDG": 0.027163090372945602,
+            "NOR": 0.09652755842173519,
+            "RUS": 0.14244583567948926,
+            "ZAF": 0.03929279829860369,
+            "IDN": 0.042181758253400536
+          },
+          "unassigned_shares": {},
+          "overlap_allowed": [],
+          "hhi_bounds": [
+            0.15574891001671023,
+            0.15574891001671023
+          ],
+          "weighted_instability_bounds": [
+            0.48087825850182164,
+            0.48087825850182164
+          ],
+          "score_bounds": [
+            0.07489626461239254,
+            0.07489626461239254
+          ]
+        },
+        "market": {
+          "case": "metal",
+          "cf": 1.10909882485447
+        },
+        "previous_cf": 1.5594964404323324,
+        "sensitivity_cases": {
+          "metal": {
+            "cf": 1.10909882485447,
+            "usd_per_kg_product": 16.814,
+            "usd_per_kg_element": 16.814,
+            "price_mass_fraction": 1,
+            "score": 0.07489626461239254,
+            "allocation_point": "midpoint"
+          },
+          "alternative Chinese output": {
+            "cf": 1.1495688411066227,
+            "usd_per_kg_product": 16.814,
+            "usd_per_kg_element": 16.814,
+            "price_mass_fraction": 1,
+            "score": 0.07762916178815754,
+            "allocation_point": "midpoint",
+            "allocation": {
+              "known_country_shares": {
+                "AUS": 0.07223252508127365,
+                "CAN": 0.10608248009265822,
+                "CHN": 0.32261707407160956,
+                "FIN": 0.05766161424745571,
+                "FRA": 0.006315765110243806,
+                "GBR": 0.03375351639311853,
+                "JPN": 0.05960292363315135,
+                "MDG": 0.026703853397870056,
+                "NOR": 0.09489560037379609,
+                "RUS": 0.1400375531979528,
+                "ZAF": 0.0386284885464675,
+                "IDN": 0.04146860585440276
+              },
+              "unassigned_shares": {},
+              "overlap_allowed": [],
+              "hhi_bounds": [
+                0.1611499582269824,
+                0.1611499582269824
+              ],
+              "weighted_instability_bounds": [
+                0.48172002426966554,
+                0.48172002426966554
+              ],
+              "score_bounds": [
+                0.07762916178815754,
+                0.07762916178815754
+              ]
+            }
+          },
+          "exclude Indonesian estimate": {
+            "cf": 1.1797000776404067,
+            "usd_per_kg_product": 16.814,
+            "usd_per_kg_element": 16.814,
+            "price_mass_fraction": 1,
+            "score": 0.0796638921602044,
+            "allocation_point": "midpoint",
+            "allocation": {
+              "known_country_shares": {
+                "AUS": 0.07671052173396505,
+                "CAN": 0.11265897717938791,
+                "CHN": 0.32466268878059973,
+                "FIN": 0.06123629913211621,
+                "FRA": 0.006707305832252831,
+                "GBR": 0.03584603819344161,
+                "JPN": 0.063297958414499,
+                "MDG": 0.028359337073611376,
+                "NOR": 0.10077857594956155,
+                "RUS": 0.14871906742947036,
+                "ZAF": 0.04102323028109439
+              },
+              "unassigned_shares": {},
+              "overlap_allowed": [],
+              "hhi_bounds": [
+                0.16782969285604954,
+                0.16782969285604954
+              ],
+              "weighted_instability_bounds": [
+                0.4746710239679311,
+                0.4746710239679311
+              ],
+              "score_bounds": [
+                0.0796638921602044,
+                0.0796638921602044
+              ]
+            }
+          }
+        },
+        "sensitivity_range": {
+          "low": 1.10909882485447,
+          "high": 1.1797000776404067,
+          "low_case": "metal",
+          "high_case": "exclude Indonesian estimate"
+        }
+      },
+      "nickel sulfate": {
+        "since": "0.3",
+        "revised": "0.11",
+        "active": true,
+        "evidence_confidence": "conditional",
+        "basis": "Direct sulfate coproduct only. Final chemicals proxy, 535,000 t Ni including 321,000 t in China after deducting plate conversion. China spot USD 15,735/t interpreted per contained Ni. Apply 58.693/154.749 once.",
+        "evidence_limitations": "158,130 t unallocated outside China. The chemical mix is broader than sulfate. Indonesian sales, Japanese assay, price basis, metal redissolution and secondary supply are uncertain. No additional factor on standalone sulfate production.",
+        "allocation": {
+          "known_country_shares": {
+            "CHN": 0.6,
+            "IDN": 0.07219065420560748,
+            "JPN": 0.0322392523364486
+          },
+          "unassigned_shares": {
+            "outside China": 0.29557009345794394
+          },
+          "overlap_allowed": [
+            "IDN",
+            "JPN"
+          ],
+          "hhi_bounds": [
+            0.3662508599458468,
+            0.49628733691326754
+          ],
+          "weighted_instability_bounds": [
+            0.3720960400189159,
+            0.6676661334768599
+          ],
+          "score_bounds": [
+            0.13628049463937217,
+            0.331354247330409
+          ]
+        },
+        "market": {
+          "case": "midpoint",
+          "cf": 1.228969263378014
+        },
+        "previous_cf": 0.5914837871540034,
+        "sensitivity_cases": {
+          "midpoint": {
+            "cf": 1.228969263378014,
+            "usd_per_kg_product": 5.967950390632573,
+            "usd_per_kg_element": 15.735,
+            "price_mass_fraction": 0.37927870293184446,
+            "score": 0.23381737098489058,
+            "allocation_point": "midpoint"
+          },
+          "low": {
+            "cf": 0.7163049451982914,
+            "usd_per_kg_product": 5.967950390632573,
+            "usd_per_kg_element": 15.735,
+            "price_mass_fraction": 0.37927870293184446,
+            "score": 0.13628049463937217,
+            "allocation_point": "low"
+          },
+          "high": {
+            "cf": 1.741633581557737,
+            "usd_per_kg_product": 5.967950390632573,
+            "usd_per_kg_element": 15.735,
+            "price_mass_fraction": 0.37927870293184446,
+            "score": 0.331354247330409,
+            "allocation_point": "high"
+          },
+          "metal price": {
+            "cf": 1.3132436729862047,
+            "usd_per_kg_product": 6.377192111096033,
+            "usd_per_kg_element": 16.814,
+            "price_mass_fraction": 0.37927870293184446,
+            "score": 0.23381737098489058,
+            "allocation_point": "midpoint"
+          },
+          "unassign Indonesia and Japan": {
+            "cf": 1.2829956946509682,
+            "usd_per_kg_product": 5.967950390632573,
+            "usd_per_kg_element": 15.735,
+            "price_mass_fraction": 0.37927870293184446,
+            "score": 0.24409616191999997,
+            "allocation_point": "midpoint",
+            "allocation": {
+              "known_country_shares": {
+                "CHN": 0.6
+              },
+              "unassigned_shares": {
+                "outside China": 0.4
+              },
+              "overlap_allowed": [],
+              "hhi_bounds": [
+                0.36,
+                0.52
+              ],
+              "weighted_instability_bounds": [
+                0.318400368,
+                0.718400368
+              ],
+              "score_bounds": [
+                0.11462413247999999,
+                0.37356819135999997
+              ]
+            }
+          }
+        },
+        "sensitivity_range": {
+          "low": 0.7163049451982914,
+          "high": 1.741633581557737,
+          "low_case": "low",
+          "high_case": "high"
+        }
       }
     },
     "research_only": {
@@ -4905,6 +5168,14 @@
           }
         }
       }
-    }
+    },
+    "nickel_0_10": {
+      "pooled_cf_per_kg_Ni": 1.5594964404323324,
+      "allocation_bounds_per_kg_Ni": [
+        1.2927154385210022,
+        1.8262774423436625
+      ]
+    },
+    "allocation_basis": "Known shares use the full denominator. Lower and upper scores bound unassigned production independently for concentration and instability. Midpoint is a screening convention, not an observed allocation."
   }
 }

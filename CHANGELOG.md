@@ -13,7 +13,7 @@
 
 ### Added
 
-- Add the experimental GeoPolRisk production 0.10 method. Select it with
+- Add the experimental GeoPolRisk production 0.11 method. Select it with
   `("GeoPolRisk", "production", "2024")` for global production exposure
   across 29 elements and 38 reference products. It includes domestic supply,
   uses a 2024 refined copper reference and has no paired-method fallback.
@@ -23,8 +23,19 @@
   ferronickel, ferrosilicon, cadmium and tellurium.
 - Provide [reproducible builds](dev/GeoPolRisk/README.md), evidence limits
   and sensitivity cases. The [version notes](dev/GeoPolRisk/VERSIONS.md)
-  cover versions 0.7–0.10, the optional gold allocation and research cases
+  cover versions 0.7–0.11, the optional gold allocation and research cases
   excluded from default scores.
+
+### Changed
+
+- GeoPolRisk production 0.11 separates class 1 nickel from direct nickel
+  sulfate and uses sulfate-specific production shares for battery cobalt
+  sulfate. Their factors are 1.10910, 1.22897 and 2.22386 kg Cu-eq per kg
+  of product, respectively. The 186 matching rules from 0.10 are unchanged.
+- The elemental Ni field now refers to class 1 metal only. The previous
+  pooled nickel factor and bounds are available under
+  `production_extensions["nickel_0_10"]`. Use `--version 0.10` with a
+  separate `--output` path to reproduce the earlier method and schema.
 
 ## 1.5.2 - 2026-11-11
 

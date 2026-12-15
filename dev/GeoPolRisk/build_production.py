@@ -866,7 +866,23 @@ def base_method():
 MILESTONES = run_path(str(ROOT / "milestones.py"))
 
 
-def build(version="0.10", *, include_gold=False):
+LATEST = "0.11"
+
+
+def build(version=LATEST, *, include_gold=False):
+    if version == LATEST:
+        revise = run_path(str(ROOT / "sulfates.py"))["revise"]
+        risk = MILESTONES["weights"](
+            MILESTONES["read_csv"](ROOT / "candidates/instability_2024.csv"),
+            "instability",
+        )
+        return revise(
+            build("0.10", include_gold=include_gold),
+            MILESTONES["read_csv"](ROOT / "refining_2024.csv"),
+            risk,
+            NI_SULFATE,
+            sensitivity_range,
+        )
     return MILESTONES["extend"](
         base_method(),
         version,
@@ -879,14 +895,16 @@ def build(version="0.10", *, include_gold=False):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--version", choices=MILESTONES["VERSIONS"], default="0.10")
+    parser.add_argument(
+        "--version", choices=(*MILESTONES["VERSIONS"], LATEST), default=LATEST
+    )
     parser.add_argument("--gold-proxy", action="store_true")
     parser.add_argument("--output", type=Path)
     args = parser.parse_args()
     target = DATA / "GeoPolRisk_production_2024.json"
     path = args.output or target
     if (
-        args.version != "0.10" or args.gold_proxy
+        args.version != LATEST or args.gold_proxy
     ) and path.resolve() == target.resolve():
         parser.error("Use a separate --output for historical methods or optional gold")
     path.write_text(

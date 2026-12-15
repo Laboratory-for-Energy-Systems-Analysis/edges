@@ -1,8 +1,8 @@
-# GeoPolRisk production 2024 · versions 0.7–0.10
+# GeoPolRisk production 2024 · versions 0.7–0.11
 
-The bundled production method defaults to **0.10**. It has 186 rules for
-38 distinct products and 29 elements. All 117 rules from 0.6 retain their
-original values and order. The method has no paired fallback. Do not sum
+The bundled production method defaults to **0.11**. It has 186 rules for
+38 distinct products and 29 elements. The 0.10 selectors retain their original order.
+Three products receive revised values in 0.11. The method has no paired fallback. Do not sum
 the two methods. The scope excludes steel and bulk inorganic chemicals.
 
 ## Reproduce a version
@@ -11,11 +11,11 @@ Run from the Edges repository root. These are method versions, independent
 of the Python package version. Each build uses local inputs only.
 
 ```sh
-for v in 0.6 0.7 0.8 0.9 0.10
+for v in 0.6 0.7 0.8 0.9 0.10 0.11
 do
   python dev/GeoPolRisk/build_production.py --version "$v" --output "/tmp/production-$v.json"
 done
-cmp /tmp/production-0.10.json edges/data/GeoPolRisk_production_2024.json
+cmp /tmp/production-0.11.json edges/data/GeoPolRisk_production_2024.json
 python dev/GeoPolRisk/build_production.py --version 0.8 --gold-proxy --output /tmp/production-gold.json
 python -m pytest -q tests/test_geopolrisk.py
 ```
@@ -39,6 +39,10 @@ In `method_metadata["production_extensions"]`, inspect `products` for the
 active flag, confidence, limitations and sensitivity cases. A range spans
 the listed alternatives. It is not a confidence interval. The separate
 `research_only` and `research_cases` entries never produce matching rules.
+
+## Factors through version 0.10
+
+The 0.7 sulfate row below is historical. See the [0.11 revisions](#011--nickel-metal-and-battery-sulfates) for the current factors.
 
 | Since | Product | kg Cu-eq/kg | Tested range | Evidence |
 |---|---|---:|---:|---|
@@ -174,3 +178,132 @@ cases to metal, mixed oxide or downstream magnets.
 **Zirconium.** [USGS zircon prices and ore quantities](https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf#page=218)
 refer to mineral concentrates. No common CF is justified for zirconia,
 tetrachloride and nuclear-grade sponge. No such rule is active.
+
+## 0.11 · Nickel metal and battery sulfates
+
+The [new calculation](sulfates.py) changes the values of three products
+without changing any of the 186 matching rules. All values below are kg
+Cu-eq per kg of the named product. Use the quoted mass fraction once in the
+builder. No conversion is needed when applying the packaged method.
+
+| Product | 0.10 | 0.11 | Allocation limits at fixed price | Confidence |
+|---|---:|---:|---:|---|
+| Class 1 nickel | 1.55950 | 1.10910 | Fully assigned included tonnes | Provisional |
+| Direct nickel sulfate | 0.59148 | 1.22897 | 0.71630–1.74163 | Conditional |
+| Cobalt sulfate at NMC and NCA inputs | 2.14874 | 2.22386 | 1.98238–2.46534 | Conditional |
+
+The [2024 copper basis](README.md#common-basis-through-version-06) and
+political instability data stay fixed. For each revised product, read
+`method_metadata["production_extensions"]["products"][product]`. The
+`allocation` field lists the known country shares, unresolved shares and
+component bounds. The `sensitivity_range` includes the price cases too.
+The elemental Ni entry now describes class 1 metal only. The pooled
+0.10 factor and its former top-level allocation bounds are preserved in
+`production_extensions["nickel_0_10"]`. Use `--version 0.10` for the
+historical schema and factors.
+
+### Bounding missing country output
+
+Let H be the sum of squared known shares and I the sum of known shares
+times country instability, both using the full denominator. The conservative
+lower score is H × I. The upper score is
+
+```text
+(H + sum(r² + 2 r m)) × (I + sum(r))
+```
+
+Here r is an unresolved share and m is the largest eligible named share
+that could absorb it. For nickel there is one residual outside China.
+For cobalt the three residual groups are disjoint and have m = 0.
+Instability can range from zero to one. Each upper bound allows maximum
+concentration and instability independently. The extremes need not be
+jointly attainable. The default uses the arithmetic midpoint of the two
+scores as a screening convention. It represents no unique country mix or
+probability distribution. Limits are conditional on the stated input data.
+
+### Nickel
+
+* **Metal.** Use the [12-country metal series](refining_2024.csv) of
+  1,019,398 t and USD 16.814/kg metal. The [previous reconciliation](README.md#lithium-nickel-and-magnet-oxides)
+  explains the 11 USGS entries and Indonesian estimate. Replacing the
+  Chinese figure with [Mysteel's 334,531 t](https://nie.mysteel.com/a/25010715/645CFC00ED89961D.html)
+  gives 1.14957. Excluding Indonesia's estimated 43,000 t gives 1.17970.
+* **Chemicals.** [Xinhu](https://finance.sina.com.cn/money/future/fmnews/2025-01-03/doc-inecryri1773617.shtml)
+  reports 448,000 t contained Ni in Chinese sulfate. Deduct the 127,000 t
+  converted into plate to avoid including that metal in both baskets.
+  The source also gives inconsistent totals for other uses. Use the
+  explicit difference of 321,000 t. Dividing by the [IEA's 60% Chinese
+  share of final nickel chemicals](https://www.iea.org/files/ef5e9b70-3374-4caa-ba9d-19c72253bfc4/GlobalCriticalMineralsOutlook2025.pdf#page=135)
+  implies 535,000 t. This denominator is a proxy for sulfate.
+* **Country reconciliation.** Assign 38,622 t to Indonesia from
+  [Harita](https://api.tbpnickel.com/storage/images/Media/Galeri/Media%20Kit/Harita%20Nickel%20Overview_ENG_091025_Low_compressed.pdf#page=21).
+  For Japan, use [78,400 t of product](https://www.smm.co.jp/en/ir/event/teleconference/pdf/2024/250509_telephone_E.pdf)
+  at [22% Ni](https://www.smm.co.jp/en/business/refining/products/nickelsu/).
+  This leaves 158,130 t, or 29.6%, unassigned outside China. Sales may
+  differ from output and the Japanese assay is approximate. Returning
+  both country proxies to the residual gives 1.28300. Do not add
+  plant capacities or intermediate compound statistics.
+* **Price and mass.** [Terrafame's 2024 financial review, p. 10](https://www.terrafame.com/media/mediamateriaali/raportointi/taloudelliset-katsaukset/2024/terrafame_financial_review_2024.pdf#page=10)
+  gives the China spot sulfate price of USD 15,735/t alongside the
+  LME metal price. We interpret this as per tonne of contained Ni.
+  The wording leaves the mass basis implicit. As a magnitude check,
+  [Xiamen Tungsten's 2024 report](https://financialfilings.com/filings/xiamen-tungsten-coltd/annual-report/2025/41136076/)
+  gives CNY 27,800/t of sulfate. At an assumed 22% and
+  [7.1957 CNY/USD](candidates/README.md), this implies USD 17.56/kg Ni
+  before any tax adjustment. The two series may differ in grade, tax
+  treatment and timing. Using the metal quote instead gives 1.31324.
+  The central 3.24028 per kg contained Ni becomes 1.22897 after
+  multiplying by 58.693/154.749 for anhydrous inventory sulfate.
+* **Recovery and conversion.** [Mysteel's November feed survey, p. 13](https://mfs.mysteelcdn.com/group1/M00/DD/74/rBL632dX_a2ATpfYAHq1wmqhm_w815.pdf#page=13)
+  includes recycled feed. No annual recovery tonnage is added to reported
+  output. Redissolution and ownership remain unresolved. In the inventory,
+  only sulfate supplied by cobalt production receives the chemical CF.
+  Standalone sulfate made from class 1 metal is already counted at the
+  metal stage. Ferronickel retains its separate gross alloy basis.
+
+### Cobalt sulfate
+
+Replace the broad refined Co distribution with the sulfate-specific
+2024 bar in [IEA, Global Critical Minerals Outlook 2025, p. 148](https://www.iea.org/files/ef5e9b70-3374-4caa-ba9d-19c72253bfc4/GlobalCriticalMineralsOutlook2025.pdf#page=148)
+(CC BY 4.0, normalized here). The approximate shares are China 82.24%,
+Europe 7.88%, Indonesia 2.67%, Korea 4.23%, North America 2.23% and
+other countries 0.74%. Only three individual countries are identified.
+Do not count Europe or North America as single countries in the central
+estimate. The upper bound explicitly permits concentration within each
+region. To reproduce the six vector heights in the order above, use
+the report with SHA-256
+`278acd84c144c64023fbf2bb3c41206cd494081ec97c10ffed456f938f67687c`.
+
+```python
+import pymupdf
+
+doc = pymupdf.open("GlobalCriticalMineralsOutlook2025.pdf")
+bars = doc[147].get_drawings()[5:11]
+heights = [
+    round(rect.height, 3)
+    for bar in bars
+    for kind, rect, _ in bar["items"]
+    if kind == "re" and 145 < rect.x0 < 155
+]
+assert heights == [129.169, 12.369, 4.201, 6.651, 3.501, 1.167]
+shares = [h / sum(heights) for h in heights]
+```
+
+The [Cobalt Institute's 2025 report](https://www.cobaltinstitute.org/wp-content/uploads/2026/05/Cobalt-Market-Report-2025.pdf#page=17)
+puts 2025 sulfate at 90 kt Co after a 17% fall, implying roughly 108 kt in
+2024. [SMM's 62 kt Chinese estimate](https://news.metal.com/newscontent/103132522)
+excludes sulfate integrated with refined cobalt production. The two
+scopes cannot establish a comparable national share. Keep the chart
+distribution and avoid adding separately estimated recovered material.
+The [0.7 price and mass convention](#07--182-default-rules) remains
+USD 18.61/kg contained Co times 0.38. Price cases alone give
+1.94423–2.46285. The older refined mixes remain separate sensitivities.
+
+### Gold decision
+
+Gold remains opt-in. The [LBMA 2024 origin analysis](https://www.lbma.org.uk/publications/lbma-country-of-origin-analysis-report-2026/2-gold)
+reports a substantial gap between large-scale mining receipts and
+independent production estimates. Recycled receipts include material
+beyond domestic scrap collection. This does not resolve the country of
+final refining or identify repeated processing. Retain the [0.8 allocation](#08--182-default-rules-191-with-gold)
+and its existing range for sensitivity analysis only.
