@@ -1,0 +1,13 @@
+element,case,total_kg,assumption
+In,Korea_MCS,1194000,USGS yearbook with the Korean 180 t estimate replacing 80 t primary. China contributes 883 t.
+In,MCS_no_Belgium,1072000,USGS summary excluding Belgian intermediate hydroxide. China contributes 760 t and Korea 180 t.
+In,MYB,1094000,USGS yearbook retaining only 80 t of Korean primary production.
+Ag,two_pools,31666000,"Scale LBMA mine receipts to 25,618 t and remaining receipts to 6,048 t of recovery separately by refinery destination."
+Ag,receipts,31666000,"Scale all LBMA receipts together to global supply, preserving gross destination shares."
+Ag,China_SMM,31666000,"Fix China at 17,681.045 t from SMM and rescale the other destinations by gross receipt shares to the remaining supply."
+Ga,low_MCS,848000,USGS summary for low-purity primary metal. China contributes 839 t.
+Ga,low_BGS,769000,BGS production as a proxy for low-grade metal. Grade coverage and double counting are uncertain.
+Ga,low_MYB,851000,USGS yearbook alternative with China at 842 t.
+Ge,BGS,212000,"Include all reported BGS metal output, including 7 t from the US."
+Ge,US_half,208500,Assume half of US output is available for resale. Hold China and Russia fixed at 200 and 5 t.
+Ge,US_excluded,205000,Exclude all US output from resale. Hold China and Russia fixed at 200 and 5 t.

@@ -1,0 +1,51 @@
+resource,supplier_name,reference_product,glo_cf_1_3
+Aluminium,"aluminium production, primary","aluminium, primary",0.22333219672390733
+Antimony,antimony production,antimony,2.148261384024305
+Arsenic,arsenide,arsenide,1.6049250112924522
+Asbestos,asbestos,asbestos,0.11377499139612807
+Baryte,production,barite,0.017277209010163868
+Bauxite,bauxite,bauxite,0.014118577094953665
+Bentonite,bentonite,bentonite,0.012428910237225218
+Beryllium,beryllium,beryllium,2.421044716077081
+Bismuth,bismuth,bismuth,2.8378365744567113
+Boron,borate,borate,0.14741238519712857
+Cadmium,production,cadmium,0.11545456760543879
+Chromite,chromite,chromite,0.04873775690041473
+Cobalt,cobalt,cobalt,16.142063812916913
+Copper,copper mine operation,copper concentrate,0.06482055543487145
+Crude oil,petroleum,petroleum,0.018010053422455943
+Feldspar,feldspar production,feldspar,0.01006598930445654
+Fluorspar,production,fluorspar,0.12857397499652878
+Gold,production,gold,14.393643601255846
+Graphite,graphite,graphite,0.3568083202141287
+Gypsum,gypsum quarry operation,"gypsum, mineral",0.002411606785745992
+Iron,iron production,iron,0.01437790823807838
+Kaolin,kaolin,kaolin,0.006397419716074975
+Lead,production,lead concentrate,0.14881531787619612
+Lignite,lignite,lignite,0.007154164642003651
+Lithium,lithium,lithium,7.269573901283311
+Magnesite,"magnesium production, pidgeon process",magnesium,0.05733550449736511
+Manganese,manganese,manganese,0.03239988253900004
+Mercury,mercury,mercury,12.982378748728983
+Molybdenum,production,molybdenite,1.7183659358409094
+Natural gas,natural gas,natural gas,0.03958550086955441
+Nickel,nickel,nickel,0.030107789093212208
+Niobium,ferroniobium,ferroniobium,13.083806635919824
+Palladium,production,palladium,12946.035476767522
+Phosphate,phosphate,phosphate,0.030264958639167533
+Platinum,production,platinum,12.67907755604934
+Rare earth,rare earth,metal,22.091734310580904
+Rhodium,production,rhodium,172720.06190459087
+Selenium,production,selenium,0.6756693921554849
+Silver,production,silver,0.2641585841232107
+Steam Coal,hard coal,hard coal,0.028471492157774943
+Sulfur,production,sulfur,0.007408771341517054
+Tantalum,tantalum,tantalum,15.497777061485833
+Tellurium,tellurium production,"tellurium,",13.009813665355566
+Tin,tin,tin,1.0421497108613518
+Titanium,production,titanium dioxide,0.07375660494535037
+Tungsten,tungsten,tungsten,6.673508521886304
+Uranium,uranium,uranium,20.71522490881669
+Vanadium,vanadium,vanadium pentoxide,0.6850351423992745
+Zinc,zinc,zinc,0.05105343317542809
+Zirconium,zirconium,zirconium,0.2521704567113502

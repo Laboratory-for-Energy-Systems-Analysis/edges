@@ -170,18 +170,95 @@ interpolated by aligning basin-specific values and weights before sampling.
 
 ---
 
-GeoPolRisk 1.0
---------------
+GeoPolRisk
+----------
 
-**Name**: `GeoPolRisk_2024.json`
+``("GeoPolRisk", "paired", "2024")`` selects version 1.4 of the paired
+method. The 2024 method uses 2022 trade observations. Domestic country
+pairs have zero import exposure. For GLO to GLO, the aggregate strategy
+averages each importer's summed supplier contributions using total imports
+as weights. The method opts into this calculation through
+``"global_aggregation": "importer_totals"``. The magnesite factor applies
+only to the mineral. Magnesium metal has no paired factor.
 
-**Impact Category**:
+``("GeoPolRisk", "production", "2024")`` selects the experimental
+production method. It applies one global factor to listed kilogram outputs
+of copper cathode, magnesium metal, metallurgical silicon, ferroniobium
+with 66% Nb, cobalt, liquid aluminium, tin, lead, zinc, lithium carbonate, class 1
+nickel, direct nickel sulfate, the separated oxides of Nd, Pr, Dy and Tb,
+platinum, palladium, rhodium, iridium, ruthenium, indium, silver,
+low-grade gallium, refined germanium, high-carbon ferromanganese and
+ferrochromium, titanium sponge and manganese sulfate supplied to specific
+NMC hydroxide processes. Version 0.10 also includes additional cathode
+routes, cobalt sulfate at NMC and NCA precursor inputs, ferronickel,
+ferrosilicon, cadmium and semiconductor-grade tellurium. It covers
+domestic exchanges. The method uses 2024 producer
+shares, political instability and prices, normalized to 2024 refined copper. The pooled
+aluminium factor is applied only at primary liquid metal production to
+avoid counting the same metal again in ingots. Check the reported bounds
+for uncertainty in recycled production geography.
 
-- ``("GeoPolRisk", "paired", "2024")``
-- ``("GeoPolRisk", "2024")``
+For compounds, the exchange factor is per kg of product. No additional
+elemental conversion is needed. The method counts lithium carbonate
+before conversion to hydroxide and class 1 nickel before conversion to
+sulfate. Only nickel sulfate supplied directly by cobalt production gets
+its own sulfate factor. Mixed rare earth oxides remain uncovered.
 
-``("GeoPolRisk", "2024")`` applies factors solely based on the metal consumer's location.
-``("GeoPolRisk", "paired", "2024")`` applies factors based on supplying-consuming location pairs.
+Manganese sulfate is characterized only on inputs to the listed NMC
+hydroxide processes, including allocated coproducts. The rule assumes
+anhydrous inventory mass and infers battery grade from use. Titanium
+sponge and ferroalloys are counted at production. Their factors do not
+apply to downstream remelting, titanium pigment or other alloy grades.
+Read the individual assumptions and product CFs with
+
+.. code-block:: python
+
+    products = lcia.method_metadata["product_factors"]["products"]
+    sulfate = products["manganese sulfate"]
+    print(sulfate["market"]["cf"], sulfate["sensitivity_range"])
+    print(sulfate["basis"], sulfate["evidence_limitations"])
+
+For versions 0.7 through 0.10, use the following metadata. Gold is
+disabled by default. Research cases have no matching exchanges. Cadmium
+is characterized before semiconductor purification. Tellurium uses a
+bulk price proxy at the first metal output. CdTe receives no further CF.
+
+.. code-block:: python
+
+    extension = lcia.method_metadata["production_extensions"]
+    cobalt = extension["products"]["cobalt sulfate"]
+    print(cobalt["market"], cobalt["sensitivity_range"])
+    print(extension["research_only"])
+
+For platinum group metals, the central CF represents purchases of refined
+metal, including recovery sold to other buyers. Each metal has a separate
+sensitivity range at fixed prices. The cases describe alternative supply
+allocations and carry no probabilities. To inspect the evidence for platinum
+after loading the production method, use
+
+.. code-block:: python
+
+    pt = lcia.method_metadata["platinum_group_metals"]["metals"]["Pt"]
+    print(pt["market"]["cf"], pt["sensitivity_range"])
+    print(pt["evidence_confidence"], pt["evidence_limitations"])
+
+For indium, silver, low-grade gallium and refined germanium, the
+``additional_metals`` metadata includes the central case in each range.
+Gallium compares production sources. Germanium varies the share of US
+output sold to other buyers. Neither comparison covers all missing
+production. Inventories with only germanium concentrate have no refined
+germanium match. Inspect the individual assumptions with
+
+.. code-block:: python
+
+    ge = lcia.method_metadata["additional_metals"]["metals"]["Ge"]
+    print(ge["products"], ge["market"], ge["evidence_limitations"])
+    print(ge["range_basis"], ge["sensitivity_range"], ge["sensitivity_cases"])
+
+Run these methods separately. They use different exposure definitions
+and copper references. See the
+`comparison and rebuild instructions <https://github.com/Laboratory-for-Energy-Systems-Analysis/edges/tree/main/dev/GeoPolRisk>`_
+for coverage, data sources and limitations.
 
 **Usage Example**:
 
@@ -199,34 +276,9 @@ GeoPolRisk 1.0
     )
 
     lcia.lci()
-    # you can use .apply_strategies(), since the strategies are listed in the LCIA JSON
     lcia.apply_strategies()
-    # if not, use the following mapping methods:
-    #lcia.map_exchanges()
-    #lcia.map_aggregate_locations()
-    #lcia.map_contained_locations()
-    #lcia.map_remaining_locations_to_global()
     lcia.evaluate_cfs()
     lcia.lcia()
-
-**Sample CF JSON**:
-
-.. code-block:: json
-
-    {
-      "supplier": {
-        "name": "aluminium production",
-        "reference product": "aluminium",
-        "location": "AU",
-        "operator": "startswith",
-        "matrix": "technosphere"
-      },
-      "consumer": {
-        "location": "CA",
-        "matrix": "technosphere"
-      },
-      "value": 1.10e-10
-    }
 
 **Reference**:  
 Anish Koyamparambath, Philippe Loubet, Steven B. Young, Guido Sonnemann (2024)

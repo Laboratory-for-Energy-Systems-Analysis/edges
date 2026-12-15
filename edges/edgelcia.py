@@ -1476,6 +1476,10 @@ class EdgeLCIA:
         uniq = {make_hashable(v) for v in values}
         return tuple(sorted(uniq, key=repr))
 
+    def _uses_importer_totals(self) -> bool:
+        metadata = getattr(self, "method_metadata", None) or {}
+        return metadata.get("global_aggregation") == "importer_totals"
+
     def _compute_average_cf_cached(
         self,
         *,
@@ -1511,6 +1515,9 @@ class EdgeLCIA:
         c_key = make_hashable(c_sig)
         sup_cands = self._canonical_candidate_tuple(candidate_suppliers)
         con_cands = self._canonical_candidate_tuple(candidate_consumers)
+        # Even a small importer can have a high price per kg.
+        use_totals = sup_cands == ("GLO",) and self._uses_importer_totals()
+        minimum_share = 0.0 if use_totals else 1e-4
 
         key = (
             id(cf_index),
@@ -1518,6 +1525,7 @@ class EdgeLCIA:
             c_key,
             sup_cands,
             con_cands,
+            minimum_share,
             tuple(sorted(s_fields)),
             tuple(sorted(c_fields)),
         )
@@ -1532,6 +1540,7 @@ class EdgeLCIA:
             c_key,
             sup_cands,
             con_cands,
+            minimum_share,
             tuple(sorted(s_fields)),
             tuple(sorted(c_fields)),
         )
@@ -1554,6 +1563,7 @@ class EdgeLCIA:
             pair_match_cache=self._cf_pair_match_cache,
             valid_pairs_cache=self._cf_valid_pairs_cache,
             stats=self._cf_runtime_stats,
+            minimum_share=minimum_share,
         )
         self._cf_avg_cache[key] = result
         self._persistent_cf_cache_set(persistent_key, result)
@@ -2331,6 +2341,18 @@ class EdgeLCIA:
                     ]
 
                 if (
+                    supplier_location == consumer_location == "GLO"
+                    and self._uses_importer_totals()
+                ):
+                    # Each GLO -> importer CF already sums the contributions
+                    # of its suppliers. Use exactly that level of the method.
+                    candidate_suppliers_locations = ["GLO"]
+                    candidate_consumer_locations = sorted(
+                        dst
+                        for src, dst in weight_keys
+                        if src == "GLO" and dst not in {"GLO", "__ANY__"}
+                    )
+                elif (
                     len(candidate_suppliers_locations) == 1
                     and len(candidate_consumer_locations) == 1
                 ):

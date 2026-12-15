@@ -1,0 +1,4910 @@
+{
+  "name": "GeoPolRisk - global production proxy (experimental)",
+  "unit": "kg copper-eq.",
+  "version": "0.10",
+  "product_factors": {
+    "unit": "kg Cu-eq per kg product",
+    "range_basis": "Selected source, price and allocation cases including the central value. These are not confidence intervals.",
+    "products": {
+      "ferromanganese, high-coal, 74.5% Mn": {
+        "element": "Mn",
+        "element_fraction": 0.745,
+        "market": {
+          "case": "equal",
+          "cf": 0.11018962719050678,
+          "cf_per_kg_element": 0.14790553985302923,
+          "usd_per_kg_element": 1.3683546379192528
+        },
+        "evidence_confidence": "moderate",
+        "basis": "IMnI high-carbon alloy shares and USGS 76% alloy price per contained Mn.",
+        "evidence_limitations": "Allocate the remaining 6% equally or entirely to Australia, Vietnam or South Africa. Price differences between alloy grades are unknown. Exclude downstream manganese metal.",
+        "sensitivity_range": {
+          "low": 0.1095230247377641,
+          "high": 0.11303321593583995,
+          "low_case": "Australia",
+          "high_case": "South Africa"
+        },
+        "sensitivity_cases": {
+          "equal": {
+            "cf": 0.11018962719050678,
+            "cf_per_kg_element": 0.14790553985302923,
+            "usd_per_kg_element": 1.3683546379192528
+          },
+          "Australia": {
+            "cf": 0.1095230247377641,
+            "cf_per_kg_element": 0.14701077146008604,
+            "usd_per_kg_element": 1.3683546379192528
+          },
+          "Vietnam": {
+            "cf": 0.11148318033698736,
+            "cf_per_kg_element": 0.1496418528013253,
+            "usd_per_kg_element": 1.3683546379192528
+          },
+          "South Africa": {
+            "cf": 0.11303321593583995,
+            "cf_per_kg_element": 0.15172243749777176,
+            "usd_per_kg_element": 1.3683546379192528
+          }
+        }
+      },
+      "manganese sulfate": {
+        "element": "Mn",
+        "element_fraction": 0.3638422718783528,
+        "market": {
+          "case": "mid_BEL2.5",
+          "cf": 0.38725169580052476,
+          "cf_per_kg_element": 1.0643394837035283,
+          "usd_per_kg_element": 2.5574757320344093
+        },
+        "evidence_confidence": "conditional",
+        "basis": "IEA high-purity supply and SMM 32% Mn quote converted to anhydrous MnSO4 for specified NMC hydroxide inputs.",
+        "evidence_limitations": "Battery grade is inferred from use. Vary the SMM quote and split the 5% outside China between Belgium and Japan. Hydration, tax basis and secondary supply are uncertain.",
+        "sensitivity_range": {
+          "low": 0.3743474671676113,
+          "high": 0.40141658775817163,
+          "low_case": "low_BEL0",
+          "high_case": "high_BEL5"
+        },
+        "sensitivity_cases": {
+          "mid_BEL2.5": {
+            "cf": 0.38725169580052476,
+            "cf_per_kg_element": 1.0643394837035283,
+            "usd_per_kg_element": 2.5574757320344093
+          },
+          "mid_BEL0": {
+            "cf": 0.38403122270720763,
+            "cf_per_kg_element": 1.0554881947186303,
+            "usd_per_kg_element": 2.5574757320344093
+          },
+          "mid_BEL5": {
+            "cf": 0.3915434045668724,
+            "cf_per_kg_element": 1.0761350036253656,
+            "usd_per_kg_element": 2.5574757320344093
+          },
+          "low_BEL2.5": {
+            "cf": 0.3774867326082337,
+            "cf_per_kg_element": 1.0375010321352731,
+            "usd_per_kg_element": 2.49298626262907
+          },
+          "low_BEL0": {
+            "cf": 0.3743474671676113,
+            "cf_per_kg_element": 1.0288729378118298,
+            "usd_per_kg_element": 2.49298626262907
+          },
+          "low_BEL5": {
+            "cf": 0.3816702213755732,
+            "cf_per_kg_element": 1.0489991154826042,
+            "usd_per_kg_element": 2.49298626262907
+          },
+          "high_BEL2.5": {
+            "cf": 0.39701665899281585,
+            "cf_per_kg_element": 1.0911779352717834,
+            "usd_per_kg_element": 2.6219652014397488
+          },
+          "high_BEL0": {
+            "cf": 0.39371497824680407,
+            "cf_per_kg_element": 1.082103451625431,
+            "usd_per_kg_element": 2.6219652014397488
+          },
+          "high_BEL5": {
+            "cf": 0.40141658775817163,
+            "cf_per_kg_element": 1.103270891768127,
+            "usd_per_kg_element": 2.6219652014397488
+          }
+        }
+      },
+      "titanium sponge": {
+        "element": "Ti",
+        "element_fraction": 1.0,
+        "market": {
+          "case": "USGS summary",
+          "cf": 2.899528361914215,
+          "cf_per_kg_element": 2.899528361914215,
+          "usd_per_kg_element": 13.3
+        },
+        "evidence_confidence": "moderate",
+        "basis": "USGS sponge output and US import unit value.",
+        "evidence_limitations": "Compare the USGS summary, country chapters and Chinese industry report. US output is undisclosed. The price may differ by grade. Exclude pigment, tetrachloride, scrap and remelting.",
+        "sensitivity_range": {
+          "low": 2.8799504547385424,
+          "high": 2.912122630237775,
+          "low_case": "USGS country chapters plus India",
+          "high_case": "China industry report"
+        },
+        "sensitivity_cases": {
+          "USGS summary": {
+            "cf": 2.899528361914215,
+            "cf_per_kg_element": 2.899528361914215,
+            "usd_per_kg_element": 13.3
+          },
+          "USGS country chapters plus India": {
+            "cf": 2.8799504547385424,
+            "cf_per_kg_element": 2.8799504547385424,
+            "usd_per_kg_element": 13.3
+          },
+          "China industry report": {
+            "cf": 2.912122630237775,
+            "cf_per_kg_element": 2.912122630237775,
+            "usd_per_kg_element": 13.3
+          }
+        }
+      },
+      "ferrochromium, high-carbon, 55% Cr": {
+        "element": "Cr",
+        "element_fraction": 0.55,
+        "market": {
+          "case": "ICDA regional",
+          "cf": 0.3354971831728953,
+          "cf_per_kg_element": 0.6099948784961732,
+          "usd_per_kg_element": 3.8801358144538454
+        },
+        "evidence_confidence": "provisional",
+        "basis": "ICDA regional shares weighted by USGS country output and USGS price per contained Cr.",
+        "evidence_limitations": "Compare regional calibration with country figures alone. Both pool grades and assume identical average assays across countries. The range omits grade-specific geography and captive use.",
+        "sensitivity_range": {
+          "low": 0.3339940740092811,
+          "high": 0.3354971831728953,
+          "low_case": "USGS countries",
+          "high_case": "ICDA regional"
+        },
+        "sensitivity_cases": {
+          "ICDA regional": {
+            "cf": 0.3354971831728953,
+            "cf_per_kg_element": 0.6099948784961732,
+            "usd_per_kg_element": 3.8801358144538454
+          },
+          "USGS countries": {
+            "cf": 0.3339940740092811,
+            "cf_per_kg_element": 0.6072619527441474,
+            "usd_per_kg_element": 3.8801358144538454
+          }
+        }
+      },
+      "ferrochromium, high-carbon, 68% Cr": {
+        "element": "Cr",
+        "element_fraction": 0.68,
+        "market": {
+          "case": "ICDA regional",
+          "cf": 0.4147965173773978,
+          "cf_per_kg_element": 0.6099948784961732,
+          "usd_per_kg_element": 3.8801358144538454
+        },
+        "evidence_confidence": "provisional",
+        "basis": "ICDA regional shares weighted by USGS country output and USGS price per contained Cr.",
+        "evidence_limitations": "Compare regional calibration with country figures alone. Both pool grades and assume identical average assays across countries. The range omits grade-specific geography and captive use.",
+        "sensitivity_range": {
+          "low": 0.41293812786602024,
+          "high": 0.4147965173773978,
+          "low_case": "USGS countries",
+          "high_case": "ICDA regional"
+        },
+        "sensitivity_cases": {
+          "ICDA regional": {
+            "cf": 0.4147965173773978,
+            "cf_per_kg_element": 0.6099948784961732,
+            "usd_per_kg_element": 3.8801358144538454
+          },
+          "USGS countries": {
+            "cf": 0.41293812786602024,
+            "cf_per_kg_element": 0.6072619527441474,
+            "usd_per_kg_element": 3.8801358144538454
+          }
+        }
+      }
+    }
+  },
+  "additional_metals": {
+    "unit": "kg Cu-eq per kg metal",
+    "range_basis": "Minimum and maximum across the central case and selected alternatives at fixed prices. No probabilities or confidence intervals are implied.",
+    "metals": {
+      "In": {
+        "products": [
+          "indium",
+          "indium, refined"
+        ],
+        "price_usd_per_kg": 311,
+        "market": {
+          "case": "Korea_MCS",
+          "cf": 76.82254185039663,
+          "supply_kg": 1194000.0,
+          "assumption": "USGS yearbook with the Korean 180 t estimate replacing 80 t primary. China contributes 883 t."
+        },
+        "evidence_confidence": "moderate",
+        "evidence_limitations": "Korean estimates differ in coverage of secondary supply. Japanese recycled consumption cannot be added as refinery output. Owner returns of spent indium tin oxide targets are unresolved.",
+        "range_basis": "Retained comparison of USGS country estimates for China and Korea, excluding intermediate hydroxide.",
+        "sensitivity_range": {
+          "low": 71.07227096765199,
+          "high": 90.53209118242661,
+          "low_case": "MCS_no_Belgium",
+          "high_case": "MYB"
+        },
+        "sensitivity_cases": {
+          "Korea_MCS": {
+            "cf": 76.82254185039663,
+            "supply_kg": 1194000.0,
+            "assumption": "USGS yearbook with the Korean 180 t estimate replacing 80 t primary. China contributes 883 t."
+          },
+          "MCS_no_Belgium": {
+            "cf": 71.07227096765199,
+            "supply_kg": 1072000.0,
+            "assumption": "USGS summary excluding Belgian intermediate hydroxide. China contributes 760 t and Korea 180 t."
+          },
+          "MYB": {
+            "cf": 90.53209118242661,
+            "supply_kg": 1094000.0,
+            "assumption": "USGS yearbook retaining only 80 t of Korean primary production."
+          }
+        }
+      },
+      "Ag": {
+        "products": [
+          "silver",
+          "silver, refined"
+        ],
+        "price_usd_per_kg": 908.9016054951129,
+        "market": {
+          "case": "two_pools",
+          "cf": 75.99343499317028,
+          "supply_kg": 31666000.0,
+          "assumption": "Scale LBMA mine receipts to 25,618 t and remaining receipts to 6,048 t of recovery separately by refinery destination."
+        },
+        "evidence_confidence": "low-moderate",
+        "evidence_limitations": "LBMA refinery receipts include intermediates and remelting. Reporting periods differ, regional destinations require proxies and resale is unverified. Gross Chinese production may count intermediate processing more than once.",
+        "range_basis": "Retained comparison of proportional receipts and fixed Chinese production at the same global supply.",
+        "sensitivity_range": {
+          "low": 53.77736723487112,
+          "high": 128.92380237597948,
+          "low_case": "receipts",
+          "high_case": "China_SMM"
+        },
+        "sensitivity_cases": {
+          "two_pools": {
+            "cf": 75.99343499317028,
+            "supply_kg": 31666000.0,
+            "assumption": "Scale LBMA mine receipts to 25,618 t and remaining receipts to 6,048 t of recovery separately by refinery destination."
+          },
+          "receipts": {
+            "cf": 53.77736723487112,
+            "supply_kg": 31666000.0,
+            "assumption": "Scale all LBMA receipts together to global supply, preserving gross destination shares."
+          },
+          "China_SMM": {
+            "cf": 128.92380237597948,
+            "supply_kg": 31666000.0,
+            "assumption": "Fix China at 17,681.045 t from SMM and rescale the other destinations by gross receipt shares to the remaining supply."
+          }
+        }
+      },
+      "Ga": {
+        "products": [
+          "gallium, low-grade"
+        ],
+        "price_usd_per_kg": 220,
+        "market": {
+          "case": "low_MCS",
+          "cf": 100.6854914155053,
+          "supply_kg": 848000.0,
+          "assumption": "USGS summary for low-purity primary metal. China contributes 839 t."
+        },
+        "evidence_confidence": "low-moderate",
+        "evidence_limitations": "Low-grade primary output only. Secondary supply and captive upgrading are unresolved. BGS coverage may combine grades or processing stages.",
+        "range_basis": "Exploratory source comparison of USGS summary, yearbook and BGS production. Excludes high-grade price and recovery scenarios.",
+        "sensitivity_range": {
+          "low": 98.18469446716388,
+          "high": 100.69296033995231,
+          "low_case": "low_BGS",
+          "high_case": "low_MYB"
+        },
+        "sensitivity_cases": {
+          "low_MCS": {
+            "cf": 100.6854914155053,
+            "supply_kg": 848000.0,
+            "assumption": "USGS summary for low-purity primary metal. China contributes 839 t."
+          },
+          "low_BGS": {
+            "cf": 98.18469446716388,
+            "supply_kg": 769000.0,
+            "assumption": "BGS production as a proxy for low-grade metal. Grade coverage and double counting are uncertain."
+          },
+          "low_MYB": {
+            "cf": 100.69296033995231,
+            "supply_kg": 851000.0,
+            "assumption": "USGS yearbook alternative with China at 842 t."
+          }
+        }
+      },
+      "Ge": {
+        "products": [
+          "germanium, refined"
+        ],
+        "price_usd_per_kg": 1991,
+        "market": {
+          "case": "BGS",
+          "cf": 834.6345147808731,
+          "supply_kg": 212000.0,
+          "assumption": "Include all reported BGS metal output, including 7 t from the US."
+        },
+        "evidence_confidence": "low",
+        "evidence_limitations": "Reported refined metal omits potential production in Belgium, Canada, Germany, Japan and Ukraine, possibly overstating concentration. The US resale share of secondary production is unknown. Concentrate and compounds are excluded.",
+        "range_basis": "Exploratory test of 100%, 50% or 0% of US output reaching buyers. This does not bound missing producer geography.",
+        "sensitivity_range": {
+          "low": 834.6345147808731,
+          "high": 892.3595494717454,
+          "low_case": "BGS",
+          "high_case": "US_excluded"
+        },
+        "sensitivity_cases": {
+          "BGS": {
+            "cf": 834.6345147808731,
+            "supply_kg": 212000.0,
+            "assumption": "Include all reported BGS metal output, including 7 t from the US."
+          },
+          "US_half": {
+            "cf": 862.5008539977084,
+            "supply_kg": 208500.0,
+            "assumption": "Assume half of US output is available for resale. Hold China and Russia fixed at 200 and 5 t."
+          },
+          "US_excluded": {
+            "cf": 892.3595494717454,
+            "supply_kg": 205000.0,
+            "assumption": "Exclude all US output from resale. Hold China and Russia fixed at 200 and 5 t."
+          }
+        }
+      }
+    }
+  },
+  "platinum_group_metals": {
+    "unit": "kg Cu-eq per kg metal",
+    "basis": "2024 primary sales plus open-loop recovery for resale. Excludes owner returns.",
+    "range_basis": "Minimum and maximum of selected supply scenarios at fixed prices. No probabilities or confidence intervals are implied.",
+    "metals": {
+      "Pt": {
+        "product": "platinum",
+        "price_usd_per_troy_oz": 960.7,
+        "market": {
+          "cf": 6340.898797013925,
+          "supply_kg": 224660.412926,
+          "assumption": "Primary sales plus recovery for resale, with a calibrated country residual."
+        },
+        "evidence_confidence": "moderate-high",
+        "evidence_limitations": "The refinery subtotal agrees with market supply, but gross Swiss and German output cannot separate toll processing, owner returns and resale. About 27% of market tonnage is allocated using proxy weights.",
+        "sensitivity_range": {
+          "low": 6306.236087090399,
+          "high": 7046.531078499655,
+          "low_case": "extra_hubs",
+          "high_case": "sfa_volume"
+        },
+        "sensitivity_cases": {
+          "regional_us": {
+            "cf": 6346.510891103404,
+            "supply_kg": 224660.412926,
+            "assumption": "Use SFA North American recovery as the US weight."
+          },
+          "japan_survey": {
+            "cf": 6369.115117640095,
+            "supply_kg": 224660.412926,
+            "assumption": "Use reported member recovery for the Japanese secondary weight."
+          },
+          "china_broad": {
+            "cf": 6347.641650902625,
+            "supply_kg": 224660.412926,
+            "assumption": "Use the broader Chinese recycling estimate."
+          },
+          "no_us_china": {
+            "cf": 6358.605257916527,
+            "supply_kg": 224660.412926,
+            "assumption": "Redistribute US and Chinese weights among the remaining recovery hubs."
+          },
+          "omit_swiss": {
+            "cf": 6545.138125539565,
+            "supply_kg": 224660.412926,
+            "assumption": "Omit the Swiss weight and redistribute the residual."
+          },
+          "extra_hubs": {
+            "cf": 6306.236087090399,
+            "supply_kg": 224660.412926,
+            "assumption": "Allocate 25% of the residual equally to the UK and Belgium."
+          },
+          "jm_origins_rerouted": {
+            "cf": 6807.730214561606,
+            "supply_kg": 224660.412926,
+            "assumption": "Use Johnson Matthey origins and route Zimbabwean feed to South Africa."
+          },
+          "sfa_volume": {
+            "cf": 7046.531078499655,
+            "supply_kg": 213214.333464,
+            "assumption": "Replace the global market control with the lower SFA volume."
+          },
+          "sfa_rerouted": {
+            "cf": 6909.005518399148,
+            "supply_kg": 213214.333464,
+            "assumption": "Apply SFA volumes and origins with Zimbabwean feed refined in South Africa."
+          },
+          "sfa_regions": {
+            "cf": 6959.350062567289,
+            "supply_kg": 213214.333464,
+            "assumption": "Use SFA volumes, origins and regional recovery weights."
+          }
+        }
+      },
+      "Pd": {
+        "product": "palladium",
+        "price_usd_per_troy_oz": 994.9,
+        "market": {
+          "cf": 3131.9640360439053,
+          "supply_kg": 306338.143003,
+          "assumption": "Primary sales plus recovery for resale, with a calibrated country residual."
+        },
+        "evidence_confidence": "moderate",
+        "evidence_limitations": "The seven-country refinery subtotal falls 19.2% short of market supply. About 40% of market tonnage uses proxy weights that mix refinery throughput and recovery for resale.",
+        "sensitivity_range": {
+          "low": 2935.1638731929747,
+          "high": 3488.3529760616834,
+          "low_case": "extra_hubs",
+          "high_case": "sfa_volume"
+        },
+        "sensitivity_cases": {
+          "regional_us": {
+            "cf": 3070.8054978337823,
+            "supply_kg": 306338.143003,
+            "assumption": "Use SFA North American recovery as the US weight."
+          },
+          "japan_survey": {
+            "cf": 3154.5377405295635,
+            "supply_kg": 306338.143003,
+            "assumption": "Use reported member recovery for the Japanese secondary weight."
+          },
+          "china_broad": {
+            "cf": 3195.2008787891095,
+            "supply_kg": 306338.143003,
+            "assumption": "Use the broader Chinese recycling estimate."
+          },
+          "no_us_china": {
+            "cf": 3246.178406675527,
+            "supply_kg": 306338.143003,
+            "assumption": "Redistribute US and Chinese weights among the remaining recovery hubs."
+          },
+          "omit_swiss": {
+            "cf": 3305.043464882575,
+            "supply_kg": 306338.143003,
+            "assumption": "Omit the Swiss weight and redistribute the residual."
+          },
+          "extra_hubs": {
+            "cf": 2935.1638731929747,
+            "supply_kg": 306338.143003,
+            "assumption": "Allocate 25% of the residual equally to the UK and Belgium."
+          },
+          "jm_origins_rerouted": {
+            "cf": 3375.671584381065,
+            "supply_kg": 306338.143003,
+            "assumption": "Use Johnson Matthey origins and route Zimbabwean feed to South Africa."
+          },
+          "sfa_volume": {
+            "cf": 3488.3529760616834,
+            "supply_kg": 281486.46504,
+            "assumption": "Replace the global market control with the lower SFA volume."
+          },
+          "sfa_rerouted": {
+            "cf": 3426.5643954337356,
+            "supply_kg": 281486.46504,
+            "assumption": "Apply SFA volumes and origins with Zimbabwean feed refined in South Africa."
+          },
+          "sfa_regions": {
+            "cf": 3443.112573649251,
+            "supply_kg": 281486.46504,
+            "assumption": "Use SFA volumes, origins and regional recovery weights."
+          }
+        }
+      },
+      "Rh": {
+        "product": "rhodium",
+        "price_usd_per_troy_oz": 4660.44,
+        "market": {
+          "cf": 25595.718076313744,
+          "supply_kg": 31756.6498128,
+          "assumption": "Primary sales plus open-loop automotive recovery allocated by regional proxies."
+        },
+        "evidence_confidence": "moderate",
+        "evidence_limitations": "Regional automotive recovery is allocated to assumed refining countries. The South African refinery estimate exceeds the routed primary allocation and Japanese secondary estimates disagree.",
+        "sensitivity_range": {
+          "low": 25286.853323568692,
+          "high": 27257.066115197904,
+          "low_case": "na_overseas",
+          "high_case": "usgs_za"
+        },
+        "sensitivity_cases": {
+          "sfa": {
+            "cf": 25570.105209263496,
+            "supply_kg": 30792.442032,
+            "assumption": "Use SFA primary rhodium and total recycling."
+          },
+          "sfa_auto": {
+            "cf": 25787.825908856128,
+            "supply_kg": 30636.924648,
+            "assumption": "Use SFA primary rhodium and automotive recycling only."
+          },
+          "usgs_za": {
+            "cf": 27257.066115197904,
+            "supply_kg": 33353.2592319,
+            "assumption": "Replace South African rhodium output with the USGS estimate of 19,000 kg."
+          },
+          "usgs_japan": {
+            "cf": 25717.91729792687,
+            "supply_kg": 31756.6498128,
+            "assumption": "Fix Japanese secondary output at the USGS estimate."
+          },
+          "survey_japan": {
+            "cf": 25921.135550408573,
+            "supply_kg": 31756.6498128,
+            "assumption": "Fix Japanese secondary output at the member survey estimate."
+          },
+          "own_fraction": {
+            "cf": 26395.814353050453,
+            "supply_kg": 31756.6498128,
+            "assumption": "Transfer only the estimated own-feed share of Northam output to Germany."
+          },
+          "northam_sales": {
+            "cf": 25390.53545803632,
+            "supply_kg": 31756.6498128,
+            "assumption": "Use Northam sales to estimate the German transfer."
+          },
+          "northam_split": {
+            "cf": 25327.8210869709,
+            "supply_kg": 31756.6498128,
+            "assumption": "Split the Northam transfer equally between Germany and the UK."
+          },
+          "na_overseas": {
+            "cf": 25286.853323568692,
+            "supply_kg": 31756.6498128,
+            "assumption": "Route all US secondary rhodium to Belgium."
+          },
+          "na_half_germany": {
+            "cf": 25543.505362488948,
+            "supply_kg": 31756.6498128,
+            "assumption": "Route half of US secondary rhodium to Germany."
+          },
+          "europe_germany": {
+            "cf": 26140.8228387757,
+            "supply_kg": 31756.6498128,
+            "assumption": "Route all Western European recycling to Germany."
+          },
+          "other_japan": {
+            "cf": 25444.420789329877,
+            "supply_kg": 31756.6498128,
+            "assumption": "Route unassigned primary and other regional secondary supply to Japan."
+          },
+          "usgs_origins": {
+            "cf": 26149.72129924308,
+            "supply_kg": 32813.2152256,
+            "assumption": "Use USGS mine quantities with assumed cross-border refining routes."
+          },
+          "bgs_origins": {
+            "cf": 26682.369276896163,
+            "supply_kg": 32333.2152256,
+            "assumption": "Use BGS mine quantities with assumed cross-border refining routes."
+          }
+        }
+      },
+      "Ir": {
+        "product": "iridium",
+        "price_usd_per_troy_oz": 4810.4,
+        "market": {
+          "cf": 58102.25980549378,
+          "supply_kg": 7371.5240016,
+          "assumption": "Primary sales with assumed refining routes and negligible open-loop recovery."
+        },
+        "evidence_confidence": "low-moderate",
+        "evidence_limitations": "No comparable country refinery series is available. The Northam finishing split is undisclosed. South Africa receives the residual and open-loop recovery is assumed negligible.",
+        "sensitivity_range": {
+          "low": 44573.92691493442,
+          "high": 67129.57353532537,
+          "low_case": "heraeus_open_JPN",
+          "high_case": "half_germany"
+        },
+        "sensitivity_cases": {
+          "usgs_rerouted": {
+            "cf": 58713.013040609265,
+            "supply_kg": 7579.0,
+            "assumption": "Use the USGS mine subtotal and retain the assumed German refining route."
+          },
+          "northam_mined": {
+            "cf": 56118.56688583389,
+            "supply_kg": 7371.5240016,
+            "assumption": "Use Northam mined equivalent as the German refining proxy."
+          },
+          "half_germany": {
+            "cf": 67129.57353532537,
+            "supply_kg": 7371.5240016,
+            "assumption": "Assign half of Northam iridium to Germany and the remainder to South Africa."
+          },
+          "heraeus_primary": {
+            "cf": 52131.8503187598,
+            "supply_kg": 8400.0,
+            "assumption": "Use the Heraeus primary supply estimate and origin shares."
+          },
+          "heraeus_open_JPN": {
+            "cf": 44573.92691493442,
+            "supply_kg": 8958.0,
+            "assumption": "Add 558 kg of open-loop iridium in Japan to the Heraeus primary estimate."
+          },
+          "heraeus_open_DEU": {
+            "cf": 46590.48801939724,
+            "supply_kg": 8958.0,
+            "assumption": "Add 558 kg of open-loop iridium in Germany to the Heraeus primary estimate."
+          },
+          "heraeus_open_USA": {
+            "cf": 45925.32449577283,
+            "supply_kg": 8958.0,
+            "assumption": "Add 558 kg of open-loop iridium in the US to the Heraeus primary estimate."
+          }
+        }
+      },
+      "Ru": {
+        "product": "ruthenium",
+        "price_usd_per_troy_oz": 451.02,
+        "market": {
+          "cf": 6149.763047762053,
+          "supply_kg": 34991.4114,
+          "assumption": "Primary sales with assumed refining routes and negligible open-loop recovery."
+        },
+        "evidence_confidence": "low-moderate",
+        "evidence_limitations": "No separate country refinery series or global secondary total is available. South Africa receives 88.4% by residual allocation. Sales can include stock releases and open-loop recovery is assumed negligible.",
+        "sensitivity_range": {
+          "low": 5131.7532042766115,
+          "high": 6360.29039333447,
+          "low_case": "sfa_open_JPN",
+          "high_case": "own_fraction"
+        },
+        "sensitivity_cases": {
+          "own_fraction": {
+            "cf": 6360.29039333447,
+            "supply_kg": 34991.4114,
+            "assumption": "Transfer only the estimated own-feed share of Northam output to Germany."
+          },
+          "northam_sales": {
+            "cf": 6134.117834193662,
+            "supply_kg": 34991.4114,
+            "assumption": "Use Northam sales to estimate the German transfer."
+          },
+          "northam_split": {
+            "cf": 6091.848525459005,
+            "supply_kg": 34991.4114,
+            "assumption": "Split the Northam transfer equally between Germany and the UK."
+          },
+          "usgs_origins": {
+            "cf": 6012.950161003407,
+            "supply_kg": 32166.0,
+            "assumption": "Use USGS mine quantities with assumed cross-border refining routes."
+          },
+          "bgs_origins": {
+            "cf": 5974.436517738956,
+            "supply_kg": 32276.0,
+            "assumption": "Use BGS mine quantities with assumed cross-border refining routes."
+          },
+          "bgs_non_africa": {
+            "cf": 6108.4000773390535,
+            "supply_kg": 34991.4114,
+            "assumption": "Use BGS Russian and Canadian volumes at fixed global sales."
+          },
+          "north_america_uk": {
+            "cf": 6146.701262549949,
+            "supply_kg": 34991.4114,
+            "assumption": "Route Canadian feed to the UK."
+          },
+          "sfa_primary": {
+            "cf": 5392.326586170425,
+            "supply_kg": 29500.0,
+            "assumption": "Use the SFA primary ruthenium total and origins with the Northam transfer."
+          },
+          "sfa_open_JPN": {
+            "cf": 5131.7532042766115,
+            "supply_kg": 30086.0,
+            "assumption": "Add 586 kg of open-loop ruthenium in Japan to the SFA primary estimate."
+          },
+          "sfa_open_DEU": {
+            "cf": 5202.483713422753,
+            "supply_kg": 30086.0,
+            "assumption": "Add 586 kg of open-loop ruthenium in Germany to the SFA primary estimate."
+          },
+          "sfa_open_USA": {
+            "cf": 5175.695723914335,
+            "supply_kg": 30086.0,
+            "assumption": "Add 586 kg of open-loop ruthenium in the US to the SFA primary estimate."
+          }
+        }
+      }
+    }
+  },
+  "refining_factors_kg_cu_eq_per_kg_element": {
+    "Li": 18.01116729534046,
+    "Ni": 1.5594964404323324,
+    "Nd": 26.01461097189322,
+    "Pr": 26.947869604852283,
+    "Dy": 135.03860673293102,
+    "Tb": 437.24810234549943
+  },
+  "nickel_allocation_bounds_kg_cu_eq_per_kg": [
+    1.2927154385210022,
+    1.8262774423436625
+  ],
+  "aluminium_allocation_bounds_kg_cu_eq_per_kg": [
+    0.29949360270108893,
+    0.35993495735439857
+  ],
+  "copper_reference_usd_per_kg": 1.1354315458390352,
+  "strategies": [
+    "map_exchanges"
+  ],
+  "exchanges": [
+    {
+      "supplier": {
+        "name": "electrorefining of copper, anode",
+        "reference product": "copper, cathode",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 1.0,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "copper production, cathode, solvent extraction and electrowinning process",
+        "reference product": "copper, cathode",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 1.0,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "magnesium production, electrolysis",
+        "reference product": "magnesium",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 1.0664290956401532,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "magnesium production, pidgeon process",
+        "reference product": "magnesium",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 1.0664290956401532,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "ferroniobium production, from pyrochlore concentrate, 66% Nb",
+        "reference product": "ferroniobium, 66% Nb",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 11.26199563915398,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "silicon production, metallurgical grade",
+        "reference product": "silicon, metallurgical grade",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 1.3554468139127926,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "silicon production, metallurgical grade, photovoltaic supply chain",
+        "reference product": "silicon, metallurgical grade",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 1.3554468139127926,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "cobalt production",
+        "reference product": "cobalt",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 7.931207321635614,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "cobalt metal production, from copper mining, via electrolysis, economic allocation",
+        "reference product": "cobalt",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 7.931207321635614,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "cobalt metal production, from copper mining, via electrolysis, mass allocation",
+        "reference product": "cobalt",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 7.931207321635614,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "primary zinc production from concentrate",
+        "reference product": "cobalt",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 7.931207321635614,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "treatment of used Li-ion battery, hydrometallurgical treatment",
+        "reference product": "cobalt",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 7.931207321635614,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "treatment of used Li-ion battery, pyrometallurgical treatment",
+        "reference product": "cobalt",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 7.931207321635614,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "aluminium production, primary, liquid, prebake",
+        "reference product": "aluminium, primary, liquid",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 0.3297142800277437,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "aluminium production, primary, liquid, S\u00f6derberg",
+        "reference product": "aluminium, primary, liquid",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 0.3297142800277437,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "tin production",
+        "reference product": "tin",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 4.668481890729995,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "primary lead production from concentrate",
+        "reference product": "lead",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 0.17869579476731526,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "primary zinc production from concentrate",
+        "reference product": "lead",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 0.17869579476731526,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "gold mine operation and refining",
+        "reference product": "lead",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 0.17869579476731526,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "treatment of electronics scrap, metals recovery in copper smelter",
+        "reference product": "lead",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 0.17869579476731526,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "treatment of scrap lead acid battery, remelting",
+        "reference product": "lead",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 0.17869579476731526,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "primary zinc production from concentrate",
+        "reference product": "zinc",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 0.31714485010043836,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "gold mine operation and refining",
+        "reference product": "zinc",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 0.31714485010043836,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "lithium carbonate production, from concentrated brine",
+        "reference product": "lithium carbonate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 3.3834317082520244,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "lithium carbonate production, from spodumene",
+        "reference product": "lithium carbonate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 3.3834317082520244,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "treatment of used Li-ion battery, hydrometallurgical treatment",
+        "reference product": "lithium carbonate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 3.3834317082520244,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "lithium carbonate production, from Chaerhan salt lake",
+        "reference product": "lithium carbonate, battery grade",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 3.3834317082520244,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "lithium carbonate production, from chaerhan salt lake",
+        "reference product": "lithium carbonate, battery grade",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 3.3834317082520244,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "lithium carbonate production, from Salar de Atacama",
+        "reference product": "lithium carbonate, battery grade",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 3.3834317082520244,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "lithium carbonate production, from salar de atacama",
+        "reference product": "lithium carbonate, battery grade",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 3.3834317082520244,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "lithium carbonate production, from Salar de Cauchari-Olaroz",
+        "reference product": "lithium carbonate, battery grade",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 3.3834317082520244,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "lithium carbonate production, from salar de cauchari-olaroz",
+        "reference product": "lithium carbonate, battery grade",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 3.3834317082520244,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "lithium carbonate production, from Salar de Olaroz",
+        "reference product": "lithium carbonate, battery grade",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 3.3834317082520244,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "lithium carbonate production, from salar de olaroz",
+        "reference product": "lithium carbonate, battery grade",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 3.3834317082520244,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "lithium carbonate production, from Salar del Hombre Muerto",
+        "reference product": "lithium carbonate, battery grade",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 3.3834317082520244,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "lithium carbonate production, from salar del hombre muerto",
+        "reference product": "lithium carbonate, battery grade",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 3.3834317082520244,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "cobalt production",
+        "reference product": "nickel, class 1",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 1.5594964404323324,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "platinum group metal mine operation, ore with high palladium content",
+        "reference product": "nickel, class 1",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 1.5594964404323324,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "platinum group metal, extraction and refinery operations",
+        "reference product": "nickel, class 1",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 1.5594964404323324,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "processing of nickel-rich materials",
+        "reference product": "nickel, class 1",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 1.5594964404323324,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "smelting and refining of nickel concentrate, 16% Ni",
+        "reference product": "nickel, class 1",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 1.5594964404323324,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "smelting and refining of nickel concentrate, 7% Ni",
+        "reference product": "nickel, class 1",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 1.5594964404323324,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "treatment of metal part of electronics scrap, in copper, anode, by electrolytic refining",
+        "reference product": "nickel, class 1",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 1.5594964404323324,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "cobalt production",
+        "reference product": "nickel sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 0.5914837871540034,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "rare earth oxides production, from rare earth carbonate concentrate",
+        "reference product": "neodymium oxide",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 22.304927447301246,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "rare earth oxides production, from rare earth oxide concentrate, 50% REO",
+        "reference product": "neodymium oxide",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 22.304927447301246,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "rare earth oxides production, from rare earth carbonate concentrate",
+        "reference product": "praseodymium oxide",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 22.304927447301246,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "rare earth oxides production, from rare earth oxide concentrate, 50% REO",
+        "reference product": "praseodymium oxide",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 22.304927447301246,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "rare earth oxides production, from rare earth carbonate concentrate",
+        "reference product": "dysprosium oxide",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 117.66193076138032,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "rare earth oxides production, from rare earth carbonate concentrate",
+        "reference product": "terbium oxide",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 371.75676178303826,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "platinum group metal, extraction and refinery operations",
+        "reference product": "platinum",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 6340.898797013925,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "platinum group metal mine operation, ore with high palladium content",
+        "reference product": "platinum",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 6340.898797013925,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "treatment of automobile catalyst",
+        "reference product": "platinum",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 6340.898797013925,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "platinum group metal, extraction and refinery operations",
+        "reference product": "palladium",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 3131.9640360439053,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "platinum group metal mine operation, ore with high palladium content",
+        "reference product": "palladium",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 3131.9640360439053,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "treatment of automobile catalyst",
+        "reference product": "palladium",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 3131.9640360439053,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "treatment of precious metal from electronics scrap, in anode slime, precious metal extraction",
+        "reference product": "palladium",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 3131.9640360439053,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "platinum group metal, extraction and refinery operations",
+        "reference product": "rhodium",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 25595.718076313744,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "platinum group metal mine operation, ore with high palladium content",
+        "reference product": "rhodium",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 25595.718076313744,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "treatment of automobile catalyst",
+        "reference product": "rhodium",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 25595.718076313744,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "platinum group metal, extraction and refinery operations",
+        "reference product": "iridium",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 58102.25980549378,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "iridium production, economic allocation, proxy",
+        "reference product": "iridium",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 58102.25980549378,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "platinum group metal, extraction and refinery operations",
+        "reference product": "ruthenium",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 6149.763047762053,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "indium production",
+        "reference product": "indium",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 76.82254185039663,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "recovery of indium from zinc production, in canada",
+        "reference product": "indium, refined",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 76.82254185039663,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "indium production and refining, hydrometallurgical",
+        "reference product": "indium, refined",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 76.82254185039663,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "indium production and refining",
+        "reference product": "indium, refined",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 76.82254185039663,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "gold mine operation and refining",
+        "reference product": "silver",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 75.99343499317028,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "gold-silver mine operation with refinery",
+        "reference product": "silver",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 75.99343499317028,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "primary zinc production from concentrate",
+        "reference product": "silver",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 75.99343499317028,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "processing of anode slime from electrorefining of copper, anode",
+        "reference product": "silver",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 75.99343499317028,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "silver-gold mine operation with refinery",
+        "reference product": "silver",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 75.99343499317028,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "treatment of crust from Parkes process for lead production",
+        "reference product": "silver",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 75.99343499317028,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "treatment of precious metal from electronics scrap, in anode slime, precious metal extraction",
+        "reference product": "silver",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 75.99343499317028,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "treatment of waste x-ray film",
+        "reference product": "silver",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 75.99343499317028,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "silver production and refining",
+        "reference product": "silver, refined",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 75.99343499317028,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "mining, concentration, production and refining of silver",
+        "reference product": "silver, refined",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 75.99343499317028,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "silver production and refining, pyrometallurgical",
+        "reference product": "silver, refined",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 75.99343499317028,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "low-grade gallium production, from spent Bayer liquor",
+        "reference product": "gallium, low-grade",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 100.6854914155053,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "germanium production and refining",
+        "reference product": "germanium, refined",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 834.6345147808731,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "ferromanganese production, high-coal, 74.5% Mn",
+        "reference product": "ferromanganese, high-coal, 74.5% Mn",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 0.11018962719050678,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "market for manganese sulfate",
+        "reference product": "manganese sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere",
+        "name": "NMC111 hydroxide production, for Li-ion battery",
+        "reference product": "NMC111 hydroxide",
+        "operator": "equals",
+        "unit": "kilogram"
+      },
+      "value": 0.38725169580052476,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "market for manganese sulfate",
+        "reference product": "manganese sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere",
+        "name": "NMC111 hydroxide production, for Li-ion battery",
+        "reference product": "sodium sulfate, anhydrite",
+        "operator": "equals",
+        "unit": "kilogram"
+      },
+      "value": 0.38725169580052476,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "market for manganese sulfate",
+        "reference product": "manganese sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere",
+        "name": "NMC532 hydroxide production, for Li-ion battery",
+        "reference product": "NMC532 hydroxide",
+        "operator": "equals",
+        "unit": "kilogram"
+      },
+      "value": 0.38725169580052476,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "market for manganese sulfate",
+        "reference product": "manganese sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere",
+        "name": "NMC532 hydroxide production, for Li-ion battery",
+        "reference product": "sodium sulfate, anhydrite",
+        "operator": "equals",
+        "unit": "kilogram"
+      },
+      "value": 0.38725169580052476,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "market for manganese sulfate",
+        "reference product": "manganese sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere",
+        "name": "NMC622 hydroxide production, for Li-ion battery",
+        "reference product": "NMC622 hydroxide",
+        "operator": "equals",
+        "unit": "kilogram"
+      },
+      "value": 0.38725169580052476,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "market for manganese sulfate",
+        "reference product": "manganese sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere",
+        "name": "NMC622 hydroxide production, for Li-ion battery",
+        "reference product": "sodium sulfate, anhydrite",
+        "operator": "equals",
+        "unit": "kilogram"
+      },
+      "value": 0.38725169580052476,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "market for manganese sulfate",
+        "reference product": "manganese sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere",
+        "name": "NMC811 hydroxide production, for Li-ion battery",
+        "reference product": "NMC811 hydroxide",
+        "operator": "equals",
+        "unit": "kilogram"
+      },
+      "value": 0.38725169580052476,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "market for manganese sulfate",
+        "reference product": "manganese sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere",
+        "name": "NMC811 hydroxide production, for Li-ion battery",
+        "reference product": "sodium sulfate, anhydrite",
+        "operator": "equals",
+        "unit": "kilogram"
+      },
+      "value": 0.38725169580052476,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "market for manganese sulfate",
+        "reference product": "manganese sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere",
+        "name": "NMC111 hydroxide",
+        "reference product": "NMC111 hydroxide",
+        "operator": "equals",
+        "unit": "kilogram"
+      },
+      "value": 0.38725169580052476,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "market for manganese sulfate",
+        "reference product": "manganese sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere",
+        "name": "NMC811 hydroxide",
+        "reference product": "NMC811 hydroxide",
+        "operator": "equals",
+        "unit": "kilogram"
+      },
+      "value": 0.38725169580052476,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "market for manganese sulfate",
+        "reference product": "manganese sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere",
+        "name": "NMC955 hydroxide",
+        "reference product": "NMC955 hydroxide",
+        "operator": "equals",
+        "unit": "kilogram"
+      },
+      "value": 0.38725169580052476,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "manganese sulfate production",
+        "reference product": "manganese sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere",
+        "name": "NMC111 hydroxide production, for Li-ion battery",
+        "reference product": "NMC111 hydroxide",
+        "operator": "equals",
+        "unit": "kilogram"
+      },
+      "value": 0.38725169580052476,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "manganese sulfate production",
+        "reference product": "manganese sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere",
+        "name": "NMC111 hydroxide production, for Li-ion battery",
+        "reference product": "sodium sulfate, anhydrite",
+        "operator": "equals",
+        "unit": "kilogram"
+      },
+      "value": 0.38725169580052476,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "manganese sulfate production",
+        "reference product": "manganese sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere",
+        "name": "NMC532 hydroxide production, for Li-ion battery",
+        "reference product": "NMC532 hydroxide",
+        "operator": "equals",
+        "unit": "kilogram"
+      },
+      "value": 0.38725169580052476,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "manganese sulfate production",
+        "reference product": "manganese sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere",
+        "name": "NMC532 hydroxide production, for Li-ion battery",
+        "reference product": "sodium sulfate, anhydrite",
+        "operator": "equals",
+        "unit": "kilogram"
+      },
+      "value": 0.38725169580052476,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "manganese sulfate production",
+        "reference product": "manganese sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere",
+        "name": "NMC622 hydroxide production, for Li-ion battery",
+        "reference product": "NMC622 hydroxide",
+        "operator": "equals",
+        "unit": "kilogram"
+      },
+      "value": 0.38725169580052476,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "manganese sulfate production",
+        "reference product": "manganese sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere",
+        "name": "NMC622 hydroxide production, for Li-ion battery",
+        "reference product": "sodium sulfate, anhydrite",
+        "operator": "equals",
+        "unit": "kilogram"
+      },
+      "value": 0.38725169580052476,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "manganese sulfate production",
+        "reference product": "manganese sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere",
+        "name": "NMC811 hydroxide production, for Li-ion battery",
+        "reference product": "NMC811 hydroxide",
+        "operator": "equals",
+        "unit": "kilogram"
+      },
+      "value": 0.38725169580052476,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "manganese sulfate production",
+        "reference product": "manganese sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere",
+        "name": "NMC811 hydroxide production, for Li-ion battery",
+        "reference product": "sodium sulfate, anhydrite",
+        "operator": "equals",
+        "unit": "kilogram"
+      },
+      "value": 0.38725169580052476,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "manganese sulfate production",
+        "reference product": "manganese sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere",
+        "name": "NMC111 hydroxide",
+        "reference product": "NMC111 hydroxide",
+        "operator": "equals",
+        "unit": "kilogram"
+      },
+      "value": 0.38725169580052476,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "manganese sulfate production",
+        "reference product": "manganese sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere",
+        "name": "NMC811 hydroxide",
+        "reference product": "NMC811 hydroxide",
+        "operator": "equals",
+        "unit": "kilogram"
+      },
+      "value": 0.38725169580052476,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "manganese sulfate production",
+        "reference product": "manganese sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere",
+        "name": "NMC955 hydroxide",
+        "reference product": "NMC955 hydroxide",
+        "operator": "equals",
+        "unit": "kilogram"
+      },
+      "value": 0.38725169580052476,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "manganese dioxide production",
+        "reference product": "manganese sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere",
+        "name": "NMC111 hydroxide production, for Li-ion battery",
+        "reference product": "NMC111 hydroxide",
+        "operator": "equals",
+        "unit": "kilogram"
+      },
+      "value": 0.38725169580052476,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "manganese dioxide production",
+        "reference product": "manganese sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere",
+        "name": "NMC111 hydroxide production, for Li-ion battery",
+        "reference product": "sodium sulfate, anhydrite",
+        "operator": "equals",
+        "unit": "kilogram"
+      },
+      "value": 0.38725169580052476,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "manganese dioxide production",
+        "reference product": "manganese sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere",
+        "name": "NMC532 hydroxide production, for Li-ion battery",
+        "reference product": "NMC532 hydroxide",
+        "operator": "equals",
+        "unit": "kilogram"
+      },
+      "value": 0.38725169580052476,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "manganese dioxide production",
+        "reference product": "manganese sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere",
+        "name": "NMC532 hydroxide production, for Li-ion battery",
+        "reference product": "sodium sulfate, anhydrite",
+        "operator": "equals",
+        "unit": "kilogram"
+      },
+      "value": 0.38725169580052476,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "manganese dioxide production",
+        "reference product": "manganese sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere",
+        "name": "NMC622 hydroxide production, for Li-ion battery",
+        "reference product": "NMC622 hydroxide",
+        "operator": "equals",
+        "unit": "kilogram"
+      },
+      "value": 0.38725169580052476,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "manganese dioxide production",
+        "reference product": "manganese sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere",
+        "name": "NMC622 hydroxide production, for Li-ion battery",
+        "reference product": "sodium sulfate, anhydrite",
+        "operator": "equals",
+        "unit": "kilogram"
+      },
+      "value": 0.38725169580052476,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "manganese dioxide production",
+        "reference product": "manganese sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere",
+        "name": "NMC811 hydroxide production, for Li-ion battery",
+        "reference product": "NMC811 hydroxide",
+        "operator": "equals",
+        "unit": "kilogram"
+      },
+      "value": 0.38725169580052476,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "manganese dioxide production",
+        "reference product": "manganese sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere",
+        "name": "NMC811 hydroxide production, for Li-ion battery",
+        "reference product": "sodium sulfate, anhydrite",
+        "operator": "equals",
+        "unit": "kilogram"
+      },
+      "value": 0.38725169580052476,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "manganese dioxide production",
+        "reference product": "manganese sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere",
+        "name": "NMC111 hydroxide",
+        "reference product": "NMC111 hydroxide",
+        "operator": "equals",
+        "unit": "kilogram"
+      },
+      "value": 0.38725169580052476,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "manganese dioxide production",
+        "reference product": "manganese sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere",
+        "name": "NMC811 hydroxide",
+        "reference product": "NMC811 hydroxide",
+        "operator": "equals",
+        "unit": "kilogram"
+      },
+      "value": 0.38725169580052476,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "manganese dioxide production",
+        "reference product": "manganese sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere",
+        "name": "NMC955 hydroxide",
+        "reference product": "NMC955 hydroxide",
+        "operator": "equals",
+        "unit": "kilogram"
+      },
+      "value": 0.38725169580052476,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "titanium sponge production, from titanium tetrachloride",
+        "reference product": "titanium sponge",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 2.899528361914215,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "ferrochromium production, high-carbon, 55% Cr",
+        "reference product": "ferrochromium, high-carbon, 55% Cr",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 0.3354971831728953,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "ferrochromium production, high-carbon, 68% Cr",
+        "reference product": "ferrochromium, high-carbon, 68% Cr",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 0.4147965173773978,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "treatment of copper scrap by electrolytic refining",
+        "reference product": "copper, cathode",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 1.0,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "treatment of copper cake",
+        "reference product": "copper, cathode",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 1.0,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "treatment of metal part of electronics scrap, in copper, anode, by electrolytic refining",
+        "reference product": "copper, cathode",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 1.0,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "treatment of non-Fe-Co-metals, from used Li-ion battery, hydrometallurgical processing",
+        "reference product": "copper, cathode",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 1.0,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "treatment of non-Fe-Co-metals, from used Li-ion battery, pyrometallurgical processing",
+        "reference product": "copper, cathode",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 1.0,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "treatment of used cable",
+        "reference product": "copper, cathode",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 1.0,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "cobalt production",
+        "reference product": "copper, cathode",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 1.0,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "gold mine operation and refining",
+        "reference product": "copper, cathode",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 1.0,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "platinum group metal mine operation, ore with high palladium content",
+        "reference product": "copper, cathode",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 1.0,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "platinum group metal, extraction and refinery operations",
+        "reference product": "copper, cathode",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 1.0,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "primary zinc production from concentrate",
+        "reference product": "copper, cathode",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 1.0,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "market for cobalt sulfate",
+        "reference product": "cobalt sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "name": "NMC111 hydroxide production, for Li-ion battery",
+        "reference product": "NMC111 hydroxide",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 2.1487372385067447,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "market for cobalt sulfate",
+        "reference product": "cobalt sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "name": "NMC111 hydroxide production, for Li-ion battery",
+        "reference product": "sodium sulfate, anhydrite",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 2.1487372385067447,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "market for cobalt sulfate",
+        "reference product": "cobalt sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "name": "NMC532 hydroxide production, for Li-ion battery",
+        "reference product": "NMC532 hydroxide",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 2.1487372385067447,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "market for cobalt sulfate",
+        "reference product": "cobalt sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "name": "NMC532 hydroxide production, for Li-ion battery",
+        "reference product": "sodium sulfate, anhydrite",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 2.1487372385067447,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "market for cobalt sulfate",
+        "reference product": "cobalt sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "name": "NMC622 hydroxide production, for Li-ion battery",
+        "reference product": "NMC622 hydroxide",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 2.1487372385067447,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "market for cobalt sulfate",
+        "reference product": "cobalt sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "name": "NMC622 hydroxide production, for Li-ion battery",
+        "reference product": "sodium sulfate, anhydrite",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 2.1487372385067447,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "market for cobalt sulfate",
+        "reference product": "cobalt sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "name": "NMC811 hydroxide production, for Li-ion battery",
+        "reference product": "NMC811 hydroxide",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 2.1487372385067447,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "market for cobalt sulfate",
+        "reference product": "cobalt sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "name": "NMC811 hydroxide production, for Li-ion battery",
+        "reference product": "sodium sulfate, anhydrite",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 2.1487372385067447,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "market for cobalt sulfate",
+        "reference product": "cobalt sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "name": "NMC111 hydroxide",
+        "reference product": "NMC111 hydroxide",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 2.1487372385067447,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "market for cobalt sulfate",
+        "reference product": "cobalt sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "name": "NMC811 hydroxide",
+        "reference product": "NMC811 hydroxide",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 2.1487372385067447,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "market for cobalt sulfate",
+        "reference product": "cobalt sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "name": "NMC955 hydroxide",
+        "reference product": "NMC955 hydroxide",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 2.1487372385067447,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "market for cobalt sulfate",
+        "reference product": "cobalt sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "name": "NCA hydroxide production, for Li-ion battery",
+        "reference product": "NCA hydroxide",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 2.1487372385067447,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "market for cobalt sulfate",
+        "reference product": "cobalt sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "name": "NCA hydroxide production, for Li-ion battery",
+        "reference product": "sodium sulfate, anhydrite",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 2.1487372385067447,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "cobalt sulfate production",
+        "reference product": "cobalt sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "name": "NMC111 hydroxide production, for Li-ion battery",
+        "reference product": "NMC111 hydroxide",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 2.1487372385067447,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "cobalt sulfate production",
+        "reference product": "cobalt sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "name": "NMC111 hydroxide production, for Li-ion battery",
+        "reference product": "sodium sulfate, anhydrite",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 2.1487372385067447,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "cobalt sulfate production",
+        "reference product": "cobalt sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "name": "NMC532 hydroxide production, for Li-ion battery",
+        "reference product": "NMC532 hydroxide",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 2.1487372385067447,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "cobalt sulfate production",
+        "reference product": "cobalt sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "name": "NMC532 hydroxide production, for Li-ion battery",
+        "reference product": "sodium sulfate, anhydrite",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 2.1487372385067447,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "cobalt sulfate production",
+        "reference product": "cobalt sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "name": "NMC622 hydroxide production, for Li-ion battery",
+        "reference product": "NMC622 hydroxide",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 2.1487372385067447,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "cobalt sulfate production",
+        "reference product": "cobalt sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "name": "NMC622 hydroxide production, for Li-ion battery",
+        "reference product": "sodium sulfate, anhydrite",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 2.1487372385067447,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "cobalt sulfate production",
+        "reference product": "cobalt sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "name": "NMC811 hydroxide production, for Li-ion battery",
+        "reference product": "NMC811 hydroxide",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 2.1487372385067447,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "cobalt sulfate production",
+        "reference product": "cobalt sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "name": "NMC811 hydroxide production, for Li-ion battery",
+        "reference product": "sodium sulfate, anhydrite",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 2.1487372385067447,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "cobalt sulfate production",
+        "reference product": "cobalt sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "name": "NMC111 hydroxide",
+        "reference product": "NMC111 hydroxide",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 2.1487372385067447,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "cobalt sulfate production",
+        "reference product": "cobalt sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "name": "NMC811 hydroxide",
+        "reference product": "NMC811 hydroxide",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 2.1487372385067447,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "cobalt sulfate production",
+        "reference product": "cobalt sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "name": "NMC955 hydroxide",
+        "reference product": "NMC955 hydroxide",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 2.1487372385067447,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "cobalt sulfate production",
+        "reference product": "cobalt sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "name": "NCA hydroxide production, for Li-ion battery",
+        "reference product": "NCA hydroxide",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 2.1487372385067447,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "cobalt sulfate production",
+        "reference product": "cobalt sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "name": "NCA hydroxide production, for Li-ion battery",
+        "reference product": "sodium sulfate, anhydrite",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 2.1487372385067447,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "cobalt sulfate production, from copper mining, economic allocation",
+        "reference product": "cobalt sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "name": "NMC111 hydroxide production, for Li-ion battery",
+        "reference product": "NMC111 hydroxide",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 2.1487372385067447,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "cobalt sulfate production, from copper mining, economic allocation",
+        "reference product": "cobalt sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "name": "NMC111 hydroxide production, for Li-ion battery",
+        "reference product": "sodium sulfate, anhydrite",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 2.1487372385067447,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "cobalt sulfate production, from copper mining, economic allocation",
+        "reference product": "cobalt sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "name": "NMC532 hydroxide production, for Li-ion battery",
+        "reference product": "NMC532 hydroxide",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 2.1487372385067447,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "cobalt sulfate production, from copper mining, economic allocation",
+        "reference product": "cobalt sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "name": "NMC532 hydroxide production, for Li-ion battery",
+        "reference product": "sodium sulfate, anhydrite",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 2.1487372385067447,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "cobalt sulfate production, from copper mining, economic allocation",
+        "reference product": "cobalt sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "name": "NMC622 hydroxide production, for Li-ion battery",
+        "reference product": "NMC622 hydroxide",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 2.1487372385067447,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "cobalt sulfate production, from copper mining, economic allocation",
+        "reference product": "cobalt sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "name": "NMC622 hydroxide production, for Li-ion battery",
+        "reference product": "sodium sulfate, anhydrite",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 2.1487372385067447,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "cobalt sulfate production, from copper mining, economic allocation",
+        "reference product": "cobalt sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "name": "NMC811 hydroxide production, for Li-ion battery",
+        "reference product": "NMC811 hydroxide",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 2.1487372385067447,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "cobalt sulfate production, from copper mining, economic allocation",
+        "reference product": "cobalt sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "name": "NMC811 hydroxide production, for Li-ion battery",
+        "reference product": "sodium sulfate, anhydrite",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 2.1487372385067447,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "cobalt sulfate production, from copper mining, economic allocation",
+        "reference product": "cobalt sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "name": "NMC111 hydroxide",
+        "reference product": "NMC111 hydroxide",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 2.1487372385067447,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "cobalt sulfate production, from copper mining, economic allocation",
+        "reference product": "cobalt sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "name": "NMC811 hydroxide",
+        "reference product": "NMC811 hydroxide",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 2.1487372385067447,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "cobalt sulfate production, from copper mining, economic allocation",
+        "reference product": "cobalt sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "name": "NMC955 hydroxide",
+        "reference product": "NMC955 hydroxide",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 2.1487372385067447,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "cobalt sulfate production, from copper mining, economic allocation",
+        "reference product": "cobalt sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "name": "NCA hydroxide production, for Li-ion battery",
+        "reference product": "NCA hydroxide",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 2.1487372385067447,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "cobalt sulfate production, from copper mining, economic allocation",
+        "reference product": "cobalt sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "name": "NCA hydroxide production, for Li-ion battery",
+        "reference product": "sodium sulfate, anhydrite",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 2.1487372385067447,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "cobalt sulfate production, from copper mining, mass allocation",
+        "reference product": "cobalt sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "name": "NMC111 hydroxide production, for Li-ion battery",
+        "reference product": "NMC111 hydroxide",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 2.1487372385067447,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "cobalt sulfate production, from copper mining, mass allocation",
+        "reference product": "cobalt sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "name": "NMC111 hydroxide production, for Li-ion battery",
+        "reference product": "sodium sulfate, anhydrite",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 2.1487372385067447,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "cobalt sulfate production, from copper mining, mass allocation",
+        "reference product": "cobalt sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "name": "NMC532 hydroxide production, for Li-ion battery",
+        "reference product": "NMC532 hydroxide",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 2.1487372385067447,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "cobalt sulfate production, from copper mining, mass allocation",
+        "reference product": "cobalt sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "name": "NMC532 hydroxide production, for Li-ion battery",
+        "reference product": "sodium sulfate, anhydrite",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 2.1487372385067447,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "cobalt sulfate production, from copper mining, mass allocation",
+        "reference product": "cobalt sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "name": "NMC622 hydroxide production, for Li-ion battery",
+        "reference product": "NMC622 hydroxide",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 2.1487372385067447,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "cobalt sulfate production, from copper mining, mass allocation",
+        "reference product": "cobalt sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "name": "NMC622 hydroxide production, for Li-ion battery",
+        "reference product": "sodium sulfate, anhydrite",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 2.1487372385067447,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "cobalt sulfate production, from copper mining, mass allocation",
+        "reference product": "cobalt sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "name": "NMC811 hydroxide production, for Li-ion battery",
+        "reference product": "NMC811 hydroxide",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 2.1487372385067447,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "cobalt sulfate production, from copper mining, mass allocation",
+        "reference product": "cobalt sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "name": "NMC811 hydroxide production, for Li-ion battery",
+        "reference product": "sodium sulfate, anhydrite",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 2.1487372385067447,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "cobalt sulfate production, from copper mining, mass allocation",
+        "reference product": "cobalt sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "name": "NMC111 hydroxide",
+        "reference product": "NMC111 hydroxide",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 2.1487372385067447,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "cobalt sulfate production, from copper mining, mass allocation",
+        "reference product": "cobalt sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "name": "NMC811 hydroxide",
+        "reference product": "NMC811 hydroxide",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 2.1487372385067447,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "cobalt sulfate production, from copper mining, mass allocation",
+        "reference product": "cobalt sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "name": "NMC955 hydroxide",
+        "reference product": "NMC955 hydroxide",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 2.1487372385067447,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "cobalt sulfate production, from copper mining, mass allocation",
+        "reference product": "cobalt sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "name": "NCA hydroxide production, for Li-ion battery",
+        "reference product": "NCA hydroxide",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 2.1487372385067447,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "cobalt sulfate production, from copper mining, mass allocation",
+        "reference product": "cobalt sulfate",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "name": "NCA hydroxide production, for Li-ion battery",
+        "reference product": "sodium sulfate, anhydrite",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 2.1487372385067447,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "ferronickel production",
+        "reference product": "ferronickel",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 0.30894346216377894,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "cobalt production",
+        "reference product": "ferronickel",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 0.30894346216377894,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "ferrosilicon production",
+        "reference product": "ferrosilicon",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 0.5062969802298326,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "cadmium production, primary",
+        "reference product": "cadmium",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 0.35571251336521736,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "primary zinc production from concentrate",
+        "reference product": "cadmium",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 0.35571251336521736,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "tellurium production, semiconductor-grade",
+        "reference product": "tellurium, semiconductor-grade",
+        "unit": "kilogram",
+        "operator": "equals",
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 24.499065599213914,
+      "weight": 1
+    }
+  ],
+  "production_extensions": {
+    "unit": "kg Cu-eq per kg of stated product",
+    "range_basis": "Selected geography, grade or price cases including the central estimate. No probabilities are implied.",
+    "gold_proxy_enabled": false,
+    "products": {
+      "copper, cathode": {
+        "since": "0.7",
+        "active": true,
+        "evidence_confidence": "reference",
+        "basis": "Same refined copper basket as the existing cathode rules. Copper is one by definition.",
+        "evidence_limitations": "No route-specific risk is inferred. Scrap inputs, alloy manufacturing and other coproducts do not qualify.",
+        "market": {
+          "case": "pooled cathode",
+          "cf": 1.0
+        },
+        "sensitivity_cases": {
+          "pooled cathode": {
+            "cf": 1.0
+          }
+        },
+        "sensitivity_range": null
+      },
+      "cobalt sulfate": {
+        "since": "0.7",
+        "active": true,
+        "evidence_confidence": "conditional",
+        "basis": "2024 China EXW sulfate quote estimated from Cobalt Institute figure 43 at USD 18.61 per kg contained Co. Use 0.38 kg Co per kg anhydrous sulfate at listed NMC and NCA inputs.",
+        "evidence_limitations": "Broad refined cobalt geography is a proxy. Sulfate-only country output, captive conversion, recovery and price variation outside China remain unresolved. Price cases use chart extremes.",
+        "market": {
+          "case": "refined mix",
+          "cf": 2.1487372385067447
+        },
+        "sensitivity_cases": {
+          "refined mix": {
+            "cf": 2.1487372385067447,
+            "usd_per_kg_product": 7.0718,
+            "price_mass_fraction": 0.38,
+            "country_shares": {
+              "AUS": 0.017133584912718786,
+              "BEL": 0.0028057180533928145,
+              "CAN": 0.02270761144545918,
+              "CHN": 0.8202049109418328,
+              "FIN": 0.05623126598674766,
+              "FRA": 0.0007014295133482036,
+              "IDN": 0.01636668864479142,
+              "JPN": 0.019640026373749703,
+              "MAR": 0.006013589027771933,
+              "MDG": 0.011854158775584642,
+              "MEX": 0.0014028590266964072,
+              "NOR": 0.014182904759900677,
+              "RUS": 0.008417154160178443,
+              "ZAF": 0.0023380983778273456
+            }
+          },
+          "USGS refined mix": {
+            "cf": 2.230568000302946,
+            "usd_per_kg_product": 7.0718,
+            "price_mass_fraction": 0.38,
+            "country_shares": {
+              "AUS": 0.012768072522651929,
+              "BEL": 0.0027360155405682703,
+              "CAN": 0.024099736886505515,
+              "CHN": 0.8353967450535119,
+              "FIN": 0.05483431145888908,
+              "FRA": 0.00046056261599565886,
+              "IDN": 0.01322407511274664,
+              "JPN": 0.016872095833504335,
+              "MAR": 0.005864193308617993,
+              "MDG": 0.011856067342462506,
+              "MEX": 0.0013680077702841352,
+              "NOR": 0.013680077702841352,
+              "RUS": 0.004560025900947118,
+              "ZAF": 0.002280012950473559
+            }
+          },
+          "lower quote": {
+            "cf": 1.8785574890115389,
+            "usd_per_kg_product": 6.1826,
+            "price_mass_fraction": 0.38,
+            "country_shares": {
+              "AUS": 0.017133584912718786,
+              "BEL": 0.0028057180533928145,
+              "CAN": 0.02270761144545918,
+              "CHN": 0.8202049109418328,
+              "FIN": 0.05623126598674766,
+              "FRA": 0.0007014295133482036,
+              "IDN": 0.01636668864479142,
+              "JPN": 0.019640026373749703,
+              "MAR": 0.006013589027771933,
+              "MDG": 0.011854158775584642,
+              "MEX": 0.0014028590266964072,
+              "NOR": 0.014182904759900677,
+              "RUS": 0.008417154160178443,
+              "ZAF": 0.0023380983778273456
+            }
+          },
+          "upper quote": {
+            "cf": 2.3796601013231604,
+            "usd_per_kg_product": 7.8318,
+            "price_mass_fraction": 0.38,
+            "country_shares": {
+              "AUS": 0.017133584912718786,
+              "BEL": 0.0028057180533928145,
+              "CAN": 0.02270761144545918,
+              "CHN": 0.8202049109418328,
+              "FIN": 0.05623126598674766,
+              "FRA": 0.0007014295133482036,
+              "IDN": 0.01636668864479142,
+              "JPN": 0.019640026373749703,
+              "MAR": 0.006013589027771933,
+              "MDG": 0.011854158775584642,
+              "MEX": 0.0014028590266964072,
+              "NOR": 0.014182904759900677,
+              "RUS": 0.008417154160178443,
+              "ZAF": 0.0023380983778273456
+            }
+          }
+        },
+        "sensitivity_range": {
+          "low": 1.8785574890115389,
+          "high": 2.3796601013231604,
+          "low_case": "lower quote",
+          "high_case": "upper quote"
+        }
+      },
+      "ferronickel": {
+        "since": "0.7",
+        "active": true,
+        "evidence_confidence": "provisional",
+        "basis": "USGS 2024 gross ferronickel output excluding explicit nickel pig iron. Brazil and Colombia export values set a gross kg price only.",
+        "evidence_limitations": "Alloy assays and merchant shares vary. Excludes mixed Austrian production and Kosovo without a matched political score. Excludes steel, nickel pig iron and contained nickel conversions.",
+        "market": {
+          "case": "conventional alloy",
+          "cf": 0.30894346216377894
+        },
+        "sensitivity_cases": {
+          "conventional alloy": {
+            "cf": 0.30894346216377894,
+            "usd_per_kg_product": 3.451707822472546,
+            "price_mass_fraction": 1.0,
+            "country_shares": {
+              "BRA": 0.3025023139030159,
+              "COL": 0.14940925134322797,
+              "IDN": 0.09798918432250667,
+              "JPN": 0.05797564047089139,
+              "KOR": 0.22799463678999074,
+              "MMR": 0.0006015177651480607,
+              "NCL": 0.16352745540521924
+            }
+          },
+          "Brazil price": {
+            "cf": 0.29908169613656116,
+            "usd_per_kg_product": 3.3415260607316344,
+            "price_mass_fraction": 1.0,
+            "country_shares": {
+              "BRA": 0.3025023139030159,
+              "COL": 0.14940925134322797,
+              "IDN": 0.09798918432250667,
+              "JPN": 0.05797564047089139,
+              "KOR": 0.22799463678999074,
+              "MMR": 0.0006015177651480607,
+              "NCL": 0.16352745540521924
+            }
+          },
+          "Colombia price": {
+            "cf": 0.3202519503085588,
+            "usd_per_kg_product": 3.5780532602956705,
+            "price_mass_fraction": 1.0,
+            "country_shares": {
+              "BRA": 0.3025023139030159,
+              "COL": 0.14940925134322797,
+              "IDN": 0.09798918432250667,
+              "JPN": 0.05797564047089139,
+              "KOR": 0.22799463678999074,
+              "MMR": 0.0006015177651480607,
+              "NCL": 0.16352745540521924
+            }
+          },
+          "BGS substitution": {
+            "cf": 0.3023434568346917,
+            "usd_per_kg_product": 3.451707822472546,
+            "price_mass_fraction": 1.0,
+            "country_shares": {
+              "BRA": 0.30645216774240475,
+              "COL": 0.11794295688890068,
+              "IDN": 0.09879196926406543,
+              "JPN": 0.05873264395675032,
+              "KOR": 0.2309716239074305,
+              "MMR": 0.0006093719439259869,
+              "NCL": 0.1656626772461499,
+              "RUS": 0.019657159481483447,
+              "VEN": 0.001179429568889007
+            }
+          },
+          "without Korean estimate": {
+            "cf": 0.4155570450161619,
+            "usd_per_kg_product": 3.451707822472546,
+            "price_mass_fraction": 1.0,
+            "country_shares": {
+              "BRA": 0.39183965334801174,
+              "COL": 0.19353395515541783,
+              "IDN": 0.1269281134460857,
+              "JPN": 0.07509745817027469,
+              "MMR": 0.000779162676599734,
+              "NCL": 0.2118216572036103
+            }
+          }
+        },
+        "sensitivity_range": {
+          "low": 0.29908169613656116,
+          "high": 0.4155570450161619,
+          "low_case": "Brazil price",
+          "high_case": "without Korean estimate"
+        }
+      },
+      "gold": {
+        "since": "0.8",
+        "active": false,
+        "evidence_confidence": "low",
+        "basis": "Optional proxy. Gold refinery receipts scaled separately to primary and recycled pools. Hold primary output in China and the US at 534.106 t and 180 t.",
+        "evidence_limitations": "Receipts can include remelting and owner returns. Regional destination shares and non-accredited refining are unresolved. Disabled by default.",
+        "market": {
+          "case": "US primary",
+          "cf": 3655.48430909675
+        },
+        "sensitivity_cases": {
+          "Au_anchor": {
+            "cf": 3649.7004482977613,
+            "usd_per_kg_product": 76775.98280588361,
+            "price_mass_fraction": 1.0,
+            "country_shares": {
+              "AUS": 0.05253263212915372,
+              "BEL": 0.017823994177709742,
+              "BRA": 0.042079504758577475,
+              "CAN": 0.042079504758577475,
+              "CHE": 0.23299750027792407,
+              "CHN": 0.19550519612655987,
+              "DEU": 0.010640823459782135,
+              "ESP": 0.017823994177709742,
+              "IDN": 0.05253263212915372,
+              "IND": 0.05253263212915372,
+              "ITA": 0.017823994177709742,
+              "JPN": 0.022931335389396974,
+              "KAZ": 0.05253263212915372,
+              "KOR": 0.05253263212915372,
+              "MEX": 0.042079504758577475,
+              "SWE": 0.017823994177709742,
+              "TUR": 0.017823994177709742,
+              "USA": 0.042079504758577475,
+              "ZAF": 0.017823994177709742
+            }
+          },
+          "Au_receipts": {
+            "cf": 3292.862318923787,
+            "usd_per_kg_product": 76775.98280588361,
+            "price_mass_fraction": 1.0,
+            "country_shares": {
+              "AUS": 0.05874940845423242,
+              "BEL": 0.019718059939641094,
+              "BRA": 0.04715063920690927,
+              "CAN": 0.04715063920690927,
+              "CHE": 0.25296954125904103,
+              "CHN": 0.11255463215182082,
+              "DEU": 0.010662817577735675,
+              "ESP": 0.019718059939641094,
+              "IDN": 0.05874940845423242,
+              "IND": 0.05874940845423242,
+              "ITA": 0.019718059939641094,
+              "JPN": 0.023155050274756755,
+              "KAZ": 0.05874940845423242,
+              "KOR": 0.05874940845423242,
+              "MEX": 0.04715063920690927,
+              "SWE": 0.019718059939641094,
+              "TUR": 0.019718059939641094,
+              "USA": 0.04715063920690927,
+              "ZAF": 0.019718059939641094
+            }
+          },
+          "Au_unprocessed": {
+            "cf": 3940.2427392317663,
+            "usd_per_kg_product": 76775.98280588361,
+            "price_mass_fraction": 1.0,
+            "country_shares": {
+              "AUS": 0.0527078445475807,
+              "BEL": 0.016308333098177755,
+              "BRA": 0.03837695706364025,
+              "CAN": 0.03837695706364025,
+              "CHE": 0.24286672868831918,
+              "CHN": 0.21167298620132827,
+              "DEU": 0.006390022226929454,
+              "ESP": 0.016308333098177755,
+              "IDN": 0.0527078445475807,
+              "IND": 0.0527078445475807,
+              "ITA": 0.016308333098177755,
+              "JPN": 0.024173213301892107,
+              "KAZ": 0.0527078445475807,
+              "KOR": 0.0527078445475807,
+              "MEX": 0.03837695706364025,
+              "SWE": 0.016308333098177755,
+              "TUR": 0.016308333098177755,
+              "USA": 0.03837695706364025,
+              "ZAF": 0.016308333098177755
+            }
+          },
+          "Au_group_concentration": {
+            "cf": 5864.667865334944,
+            "usd_per_kg_product": 76775.98280588361,
+            "price_mass_fraction": 1.0,
+            "country_shares": {
+              "AUS": 0.26266316064576545,
+              "CHE": 0.23299750027792127,
+              "CHN": 0.19550519612655753,
+              "DEU": 0.010640823459782008,
+              "JPN": 0.0229313353893967,
+              "USA": 0.1683180190343079,
+              "ZAF": 0.10694396506626913
+            }
+          },
+          "Au_group_weights": {
+            "cf": 3877.6143184502102,
+            "usd_per_kg_product": 76775.98280588361,
+            "price_mass_fraction": 1.0,
+            "country_shares": {
+              "AUS": 0.08755438688192672,
+              "BEL": 0.035647988355422336,
+              "CAN": 0.08415900951715227,
+              "CHE": 0.23299750027791663,
+              "CHN": 0.19550519612655365,
+              "DEU": 0.010640823459781795,
+              "ITA": 0.035647988355422336,
+              "JPN": 0.02293133538939624,
+              "KAZ": 0.08755438688192672,
+              "KOR": 0.08755438688192672,
+              "USA": 0.08415900951715227,
+              "ZAF": 0.035647988355422336
+            }
+          },
+          "US primary": {
+            "cf": 3655.48430909675,
+            "usd_per_kg_product": 76775.98280588361,
+            "price_mass_fraction": 1.0,
+            "country_shares": {
+              "AUS": 0.052699945308553584,
+              "BEL": 0.017874969498042074,
+              "BRA": 0.04221598507945343,
+              "CAN": 0.04221598507945343,
+              "CHE": 0.23353501128046092,
+              "CHN": 0.19550519612656572,
+              "DEU": 0.010641415391293365,
+              "ESP": 0.017874969498042074,
+              "IDN": 0.052699945308553584,
+              "IND": 0.052699945308553584,
+              "ITA": 0.017874969498042074,
+              "JPN": 0.022937356266907887,
+              "KAZ": 0.052699945308553584,
+              "KOR": 0.052699945308553584,
+              "MEX": 0.04221598507945343,
+              "SWE": 0.017874969498042074,
+              "TUR": 0.017874969498042074,
+              "USA": 0.03998352216539149,
+              "ZAF": 0.017874969498042074
+            }
+          },
+          "US full scrap": {
+            "cf": 3577.751541629951,
+            "usd_per_kg_product": 76775.98280588361,
+            "price_mass_fraction": 1.0,
+            "country_shares": {
+              "AUS": 0.05239612606522927,
+              "BEL": 0.017689815264205395,
+              "BRA": 0.04200746786082695,
+              "CAN": 0.04200746786082695,
+              "CHE": 0.22928928790607467,
+              "CHN": 0.1909737220581538,
+              "DEU": 0.01010813094799518,
+              "ESP": 0.017689815264205395,
+              "IDN": 0.05239612606522927,
+              "IND": 0.05239612606522927,
+              "ITA": 0.017689815264205395,
+              "JPN": 0.0218553368078251,
+              "KAZ": 0.05239612606522927,
+              "KOR": 0.05239612606522927,
+              "MEX": 0.04200746786082695,
+              "SWE": 0.017689815264205395,
+              "TUR": 0.017689815264205395,
+              "USA": 0.053631596786091675,
+              "ZAF": 0.017689815264205395
+            }
+          },
+          "US and Chinese old scrap": {
+            "cf": 3448.8604651361197,
+            "usd_per_kg_product": 76775.98280588361,
+            "price_mass_fraction": 1.0,
+            "country_shares": {
+              "AUS": 0.053450984900666236,
+              "BEL": 0.018332669802792686,
+              "BRA": 0.04273143856130722,
+              "CAN": 0.04273143856130722,
+              "CHE": 0.24403041741876982,
+              "CHN": 0.15932093227266383,
+              "DEU": 0.011959691766391743,
+              "ESP": 0.018332669802792686,
+              "IDN": 0.053450984900666236,
+              "IND": 0.053450984900666236,
+              "ITA": 0.018332669802792686,
+              "JPN": 0.025612102752073963,
+              "KAZ": 0.053450984900666236,
+              "KOR": 0.053450984900666236,
+              "MEX": 0.04273143856130722,
+              "SWE": 0.018332669802792686,
+              "TUR": 0.018332669802792686,
+              "USA": 0.053631596786091675,
+              "ZAF": 0.018332669802792686
+            }
+          },
+          "domestic Russian refining": {
+            "cf": 3307.9020332663135,
+            "usd_per_kg_product": 76775.98280588361,
+            "price_mass_fraction": 1.0,
+            "country_shares": {
+              "AUS": 0.04819898308171207,
+              "BEL": 0.016732541970180054,
+              "BRA": 0.03844728774839643,
+              "CAN": 0.03844728774839643,
+              "CHE": 0.22715781495147372,
+              "CHN": 0.15932093227266383,
+              "DEU": 0.011941110890797165,
+              "ESP": 0.016732541970180054,
+              "IDN": 0.04819898308171207,
+              "IND": 0.04819898308171207,
+              "ITA": 0.016732541970180054,
+              "JPN": 0.025423105927451305,
+              "KAZ": 0.04819898308171207,
+              "KOR": 0.04819898308171207,
+              "MEX": 0.03844728774839643,
+              "RUS": 0.06579340869669238,
+              "SWE": 0.016732541970180054,
+              "TUR": 0.016732541970180054,
+              "USA": 0.053631596786091675,
+              "ZAF": 0.016732541970180054
+            }
+          },
+          "Russia plus recovered metal": {
+            "cf": 3299.7173967822932,
+            "usd_per_kg_product": 76775.98280588361,
+            "price_mass_fraction": 1.0,
+            "country_shares": {
+              "AUS": 0.047999653363146794,
+              "BEL": 0.016611065986901277,
+              "BRA": 0.03831048377887149,
+              "CAN": 0.03831048377887149,
+              "CHE": 0.2243722809080654,
+              "CHN": 0.15932093227266383,
+              "DEU": 0.011591233651835058,
+              "ESP": 0.016611065986901277,
+              "IDN": 0.047999653363146794,
+              "IND": 0.047999653363146794,
+              "ITA": 0.016611065986901277,
+              "JPN": 0.024713214638469004,
+              "KAZ": 0.047999653363146794,
+              "KOR": 0.047999653363146794,
+              "MEX": 0.03831048377887149,
+              "RUS": 0.07177462766911896,
+              "SWE": 0.016611065986901277,
+              "TUR": 0.016611065986901277,
+              "USA": 0.053631596786091675,
+              "ZAF": 0.016611065986901277
+            }
+          }
+        },
+        "sensitivity_range": {
+          "low": 3292.862318923787,
+          "high": 5864.667865334944,
+          "low_case": "Au_receipts",
+          "high_case": "Au_group_concentration"
+        }
+      },
+      "ferrosilicon": {
+        "since": "0.9",
+        "active": true,
+        "evidence_confidence": "provisional",
+        "basis": "USGS named country shares on contained Si and 75% ferrosilicon quote per lb Si. Apply the assumed alloy fraction once.",
+        "evidence_limitations": "Generic alloy grade is not specified. Country shares pool grades. US production withheld. Lower assay case holds the per-Si price fixed.",
+        "market": {
+          "case": "75 percent",
+          "cf": 0.5062969802298326
+        },
+        "sensitivity_cases": {
+          "75 percent": {
+            "cf": 0.5062969802298326,
+            "usd_per_kg_product": 2.1819150088437334,
+            "price_mass_fraction": 0.75,
+            "country_shares": {
+              "BRA": 0.03597122302158273,
+              "BTN": 0.022032374100719423,
+              "CAN": 0.005170863309352518,
+              "CHN": 0.6969424460431655,
+              "ESP": 0.009217625899280575,
+              "FRA": 0.004721223021582734,
+              "IND": 0.013264388489208634,
+              "ISL": 0.020233812949640287,
+              "KAZ": 0.02697841726618705,
+              "MYS": 0.02697841726618705,
+              "NOR": 0.03597122302158273,
+              "RUS": 0.09442446043165467,
+              "ZAF": 0.008093525179856115
+            }
+          },
+          "gross alloy": {
+            "cf": 0.5259619229180608,
+            "usd_per_kg_product": 2.1819150088437334,
+            "price_mass_fraction": 0.75,
+            "country_shares": {
+              "ARG": 0.001574835597006395,
+              "BIH": 3.9370889925159874e-05,
+              "BRA": 0.0314967119401279,
+              "BTN": 0.019881643230706986,
+              "CAN": 0.0045932704912686525,
+              "CHN": 0.7136629980433981,
+              "EGY": 0.007874177985031976,
+              "ESP": 0.008267886884283574,
+              "FRA": 0.0041995615920170535,
+              "IND": 0.010323922247041923,
+              "ISL": 0.018169403227861782,
+              "KAZ": 0.02185294368925974,
+              "KOR": 0.0036746163930149217,
+              "MYS": 0.02500274611957228,
+              "NOR": 0.02799707728011369,
+              "POL": 0.0053806882897718495,
+              "PRK": 0.004724506791019185,
+              "RUS": 0.07967355757854853,
+              "SVK": 0.00162037459301983,
+              "UKR": 1.574835597006395e-05,
+              "ZAF": 0.009973958781040501
+            }
+          },
+          "50 percent assay": {
+            "cf": 0.33753132015322174,
+            "usd_per_kg_product": 1.4546100058958222,
+            "price_mass_fraction": 0.5,
+            "country_shares": {
+              "BRA": 0.03597122302158273,
+              "BTN": 0.022032374100719423,
+              "CAN": 0.005170863309352518,
+              "CHN": 0.6969424460431655,
+              "ESP": 0.009217625899280575,
+              "FRA": 0.004721223021582734,
+              "IND": 0.013264388489208634,
+              "ISL": 0.020233812949640287,
+              "KAZ": 0.02697841726618705,
+              "MYS": 0.02697841726618705,
+              "NOR": 0.03597122302158273,
+              "RUS": 0.09442446043165467,
+              "ZAF": 0.008093525179856115
+            }
+          }
+        },
+        "sensitivity_range": {
+          "low": 0.33753132015322174,
+          "high": 0.5259619229180608,
+          "low_case": "50 percent assay",
+          "high_case": "gross alloy"
+        }
+      },
+      "cadmium": {
+        "since": "0.10",
+        "active": true,
+        "evidence_confidence": "moderate",
+        "basis": "2024 USGS refinery output, including Canadian secondary output, and bulk metal price. Count before high-purity conversion.",
+        "evidence_limitations": "Other secondary output and returns cannot be isolated. No additional CF on semiconductor-grade Cd or CdTe.",
+        "market": {
+          "case": "USGS refinery",
+          "cf": 0.35571251336521736
+        },
+        "sensitivity_cases": {
+          "USGS refinery": {
+            "cf": 0.35571251336521736,
+            "usd_per_kg_product": 4.12,
+            "price_mass_fraction": 1.0,
+            "country_shares": {
+              "AUS": 0.026338855289683584,
+              "BGR": 0.016609694101148216,
+              "CAN": 0.05697256551845035,
+              "CHN": 0.3900429485493908,
+              "DEU": 0.0056972565518450344,
+              "JPN": 0.06924357963011657,
+              "KAZ": 0.04820755543868875,
+              "KOR": 0.18844771671487423,
+              "MEX": 0.05215180997458147,
+              "NLD": 0.02594442983609431,
+              "NOR": 0.015338767639582786,
+              "PER": 0.029099833464808485,
+              "POL": 0.016741169252344642,
+              "RUS": 0.043825050398807956,
+              "USA": 0.007888509071785432,
+              "UZB": 0.007450258567797353
+            }
+          },
+          "BGS": {
+            "cf": 0.3521663354114663,
+            "usd_per_kg_product": 4.12,
+            "price_mass_fraction": 1.0,
+            "country_shares": {
+              "BGR": 0.015594782537135332,
+              "BRA": 0.0008229436695058223,
+              "CAN": 0.074064930255524,
+              "CHN": 0.3826688063202074,
+              "DEU": 0.01440151421635189,
+              "JPN": 0.074064930255524,
+              "KAZ": 0.041147183475291116,
+              "KOR": 0.18516232563881002,
+              "MEX": 0.04884170678517055,
+              "NLD": 0.02880302843270378,
+              "NOR": 0.016458873390116445,
+              "PER": 0.013043657161667284,
+              "PRK": 0.006172077521293668,
+              "RUS": 0.06583549356046578,
+              "USA": 0.012344155042587335,
+              "UZB": 0.020573591737645558
+            }
+          },
+          "without Canadian secondary": {
+            "cf": 0.39847737644035647,
+            "usd_per_kg_product": 4.12,
+            "price_mass_fraction": 1.0,
+            "country_shares": {
+              "AUS": 0.02793010502834836,
+              "BGR": 0.0176131610744493,
+              "CHN": 0.4136072125662236,
+              "DEU": 0.006041453666697648,
+              "JPN": 0.07342689841063296,
+              "KAZ": 0.05111999256436472,
+              "KOR": 0.199832698206153,
+              "MEX": 0.05530253741054001,
+              "NLD": 0.02751185054373083,
+              "NOR": 0.01626545217957059,
+              "PER": 0.030857886420671065,
+              "POL": 0.017752579235988476,
+              "RUS": 0.046472720513058834,
+              "USA": 0.008365089692350591,
+              "UZB": 0.007900362487220002
+            }
+          }
+        },
+        "sensitivity_range": {
+          "low": 0.3521663354114663,
+          "high": 0.39847737644035647,
+          "low_case": "BGS",
+          "high_case": "without Canadian secondary"
+        }
+      },
+      "tellurium, semiconductor-grade": {
+        "since": "0.10",
+        "active": true,
+        "evidence_confidence": "provisional",
+        "basis": "Bulk 99.99% Te price and refinery country shares applied to metal production from copper telluride cement.",
+        "evidence_limitations": "Semiconductor finishing geography and premium are unresolved. No extra CF on CdTe, concentrate or cement.",
+        "market": {
+          "case": "refinery",
+          "cf": 24.499065599213914
+        },
+        "sensitivity_cases": {
+          "refinery": {
+            "cf": 24.499065599213914,
+            "usd_per_kg_product": 81.54,
+            "price_mass_fraction": 1.0,
+            "country_shares": {
+              "BGR": 0.0017739940208240266,
+              "CAN": 0.028993849008625134,
+              "CHN": 0.8053846946840315,
+              "JPN": 0.0751692381705096,
+              "RUS": 0.06872616061303735,
+              "UZB": 0.019952063502972406
+            }
+          },
+          "US warehouse": {
+            "cf": 22.464988163517585,
+            "usd_per_kg_product": 74.77,
+            "price_mass_fraction": 1.0,
+            "country_shares": {
+              "BGR": 0.0017739940208240266,
+              "CAN": 0.028993849008625134,
+              "CHN": 0.8053846946840315,
+              "JPN": 0.0751692381705096,
+              "RUS": 0.06872616061303735,
+              "UZB": 0.019952063502972406
+            }
+          },
+          "BGS adjusted": {
+            "cf": 24.190462407725793,
+            "usd_per_kg_product": 81.54,
+            "price_mass_fraction": 1.0,
+            "country_shares": {
+              "BGR": 0.0021321961620469083,
+              "CAN": 0.029850746268656716,
+              "CHN": 0.7995735607675906,
+              "JPN": 0.07995735607675906,
+              "RUS": 0.07462686567164178,
+              "UZB": 0.013859275053304905
+            }
+          }
+        },
+        "sensitivity_range": {
+          "low": 22.464988163517585,
+          "high": 24.499065599213914,
+          "low_case": "US warehouse",
+          "high_case": "refinery"
+        }
+      }
+    },
+    "research_only": {
+      "tantalum powder, capacitor-grade": "No matched powder production distribution and grade price. Mixed unwrought and powder exports excluded.",
+      "molybdenum": "Incomplete coverage. Chinese powder includes captive intermediate processing.",
+      "molybdenum trioxide": "Roaster throughput is not a country series for chemical-grade output.",
+      "antimony": "Metal-only output is incomplete. Combined trioxide and metal statistics excluded.",
+      "magnesium oxide": "Grade, feed and calcination mix unresolved. Exclude mine and magnesium metal statistics.",
+      "titanium dioxide": "Country capacity, upstream oxide and finished pigment cannot be pooled.",
+      "holmium oxide": "US import origin is not a country series for separated oxide.",
+      "cerium oxide": "No complete separation split. Exclude mixed rare earth baskets.",
+      "lanthanum oxide": "No complete separation split. Exclude mixed rare earth baskets.",
+      "yttrium oxide": "No complete separation split at the quoted purity.",
+      "zirconium oxide": "No matching oxide output and price. Zircon ore, metal sponge and nuclear-grade conversion differ."
+    },
+    "research_cases": {
+      "molybdenum": {
+        "powder, refinery and sales sample": {
+          "cf": 25.41241242155827,
+          "usd_per_kg_product": 62.98921776710788,
+          "price_mass_fraction": 1.0,
+          "country_shares": {
+            "CHN": 0.936768149882904,
+            "DEU": 0.031866845098695216,
+            "JPN": 0.0313650050184008
+          }
+        },
+        "half Chinese powder sold": {
+          "cf": 22.255957188225647,
+          "usd_per_kg_product": 62.98921776710788,
+          "price_mass_fraction": 1.0,
+          "country_shares": {
+            "CHN": 0.8810572687224669,
+            "DEU": 0.059943360604153555,
+            "JPN": 0.058999370673379486
+          }
+        }
+      },
+      "molybdenum trioxide": {
+        "selected roaster feed, nominal oxide": {
+          "cf": 5.507570154745399,
+          "usd_per_kg_product": 31.808471301599997,
+          "price_mass_fraction": 0.66656478,
+          "country_shares": {
+            "BEL": 0.17542412210591452,
+            "CHL": 0.560563089774661,
+            "MEX": 0.18477457501847747,
+            "USA": 0.07923821310094707
+          }
+        },
+        "selected roaster feed, technical grade": {
+          "cf": 4.709692264576112,
+          "usd_per_kg_product": 27.2004,
+          "price_mass_fraction": 0.57,
+          "country_shares": {
+            "BEL": 0.17542412210591452,
+            "CHL": 0.560563089774661,
+            "MEX": 0.18477457501847747,
+            "USA": 0.07923821310094707
+          }
+        }
+      },
+      "antimony": {
+        "two reported metal rows": {
+          "cf": 10.027764947331498,
+          "usd_per_kg_product": 22.575335647731464,
+          "price_mass_fraction": 1.0,
+          "country_shares": {
+            "CHN": 0.9795479009687836,
+            "JPN": 0.02045209903121636
+          }
+        }
+      },
+      "titanium dioxide": {
+        "China and US output, pigment price": {
+          "cf": 1.0696089700885099,
+          "usd_per_kg_product": 3.17,
+          "price_mass_fraction": 1.0,
+          "country_shares": {
+            "CHN": 0.8350877192982457,
+            "USA": 0.1649122807017544
+          }
+        }
+      },
+      "holmium oxide": {
+        "China only, oxide price": {
+          "cf": 31.313827672214792,
+          "usd_per_kg_product": 67.0,
+          "price_mass_fraction": 1.0,
+          "country_shares": {
+            "CHN": 1.0
+          }
+        }
+      },
+      "cerium oxide": {
+        "China only, oxide price": {
+          "cf": 0.5655183803489537,
+          "usd_per_kg_product": 1.21,
+          "price_mass_fraction": 1.0,
+          "country_shares": {
+            "CHN": 1.0
+          }
+        }
+      },
+      "lanthanum oxide": {
+        "China only, oxide price": {
+          "cf": 0.4533494454037067,
+          "usd_per_kg_product": 0.97,
+          "price_mass_fraction": 1.0,
+          "country_shares": {
+            "CHN": 1.0
+          }
+        }
+      },
+      "yttrium oxide": {
+        "China only, oxide price": {
+          "cf": 2.8042233736311757,
+          "usd_per_kg_product": 6.0,
+          "price_mass_fraction": 1.0,
+          "country_shares": {
+            "CHN": 1.0
+          }
+        }
+      }
+    }
+  }
+}

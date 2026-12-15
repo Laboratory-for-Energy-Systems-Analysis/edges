@@ -1,0 +1,760 @@
+{
+  "suppliers": {
+    "Aluminium": {
+      "name": "aluminium production, primary",
+      "reference product": "aluminium, primary",
+      "operator": "startswith",
+      "matrix": "technosphere",
+      "excludes": [
+        "liquid",
+        "alloy",
+        "market"
+      ]
+    },
+    "Antimony": {
+      "name": "antimony production",
+      "reference product": "antimony",
+      "operator": "startswith",
+      "matrix": "technosphere",
+      "excludes": [
+        "slag",
+        "market"
+      ]
+    },
+    "Arsenic": {
+      "name": "arsenide",
+      "reference product": "arsenide",
+      "operator": "contains",
+      "matrix": "technosphere",
+      "excludes": [
+        "market"
+      ]
+    },
+    "Asbestos": {
+      "name": "asbestos",
+      "reference product": "asbestos",
+      "operator": "contains",
+      "matrix": "technosphere",
+      "excludes": [
+        "market"
+      ]
+    },
+    "Baryte": {
+      "name": "__ANY__",
+      "reference product": "barite",
+      "operator": "contains",
+      "matrix": "technosphere",
+      "excludes": [
+        "market"
+      ]
+    },
+    "Bauxite": {
+      "name": "bauxite",
+      "reference product": "bauxite",
+      "operator": "contains",
+      "matrix": "technosphere",
+      "excludes": [
+        "infrastructure",
+        "recultivation",
+        "digestion",
+        "market"
+      ]
+    },
+    "Bentonite": {
+      "name": "bentonite",
+      "reference product": "bentonite",
+      "operator": "contains",
+      "matrix": "technosphere",
+      "excludes": [
+        "mine",
+        "recultivation",
+        "activated",
+        "infrastructure",
+        "market"
+      ]
+    },
+    "Beryllium": {
+      "name": "beryllium",
+      "reference product": "beryllium",
+      "operator": "contains",
+      "matrix": "technosphere",
+      "excludes": [
+        "hydroxide",
+        "market"
+      ]
+    },
+    "Bismuth": {
+      "name": "bismuth",
+      "reference product": "bismuth",
+      "operator": "contains",
+      "matrix": "technosphere",
+      "excludes": [
+        "market"
+      ]
+    },
+    "Boron": {
+      "name": "borate",
+      "reference product": "borate",
+      "operator": "contains",
+      "matrix": "technosphere",
+      "excludes": [
+        "boric acid",
+        "methoxide",
+        "bleach",
+        "diborane",
+        "market"
+      ]
+    },
+    "Cadmium": {
+      "name": "__ANY__",
+      "reference product": "cadmium",
+      "operator": "contains",
+      "matrix": "technosphere",
+      "excludes": [
+        "brazing",
+        "chloride",
+        "telluride",
+        "market",
+        "grade",
+        "sludge"
+      ]
+    },
+    "Chromite": {
+      "name": "chromite",
+      "reference product": "chromite",
+      "operator": "contains",
+      "matrix": "technosphere",
+      "excludes": [
+        "market"
+      ]
+    },
+    "Cobalt": {
+      "name": "cobalt",
+      "reference product": "cobalt",
+      "operator": "contains",
+      "matrix": "technosphere",
+      "excludes": [
+        "ammonia",
+        "calcium carbonate",
+        "electricity",
+        "electrolyte",
+        "thermal spraying",
+        "sulfuric acid",
+        "ammonium sulfate",
+        "zinc",
+        "market",
+        "sulfate",
+        "hydroxide"
+      ]
+    },
+    "Copper": {
+      "name": "copper mine operation",
+      "reference product": "copper concentrate",
+      "operator": "contains",
+      "matrix": "technosphere",
+      "excludes": [
+        "molybdenite",
+        "market"
+      ]
+    },
+    "Crude oil": {
+      "name": "petroleum",
+      "reference product": "petroleum",
+      "operator": "contains",
+      "matrix": "technosphere",
+      "excludes": [
+        "high pressure",
+        "coke",
+        "pipeline",
+        "water discharge",
+        "tanker, for petroleum",
+        "transport, pipeline",
+        "slack wax",
+        "field infrastructure",
+        "liquified petroleum gas",
+        "refinery",
+        "combustion, in drilling tests",
+        "liquified",
+        "liquefied",
+        "transport,",
+        "platform",
+        "market"
+      ]
+    },
+    "Feldspar": {
+      "name": "feldspar production",
+      "reference product": "feldspar",
+      "operator": "startswith",
+      "matrix": "technosphere",
+      "excludes": [
+        "market"
+      ]
+    },
+    "Fluorspar": {
+      "name": "production",
+      "reference product": "fluorspar",
+      "operator": "contains",
+      "matrix": "technosphere",
+      "excludes": [
+        "market"
+      ]
+    },
+    "Gold": {
+      "name": "__ANY__",
+      "reference product": "gold",
+      "operator": "contains",
+      "matrix": "technosphere",
+      "excludes": [
+        "infrastructure",
+        "construction",
+        "ings",
+        "gaas wafer",
+        "impoundment",
+        "cut-off",
+        "market",
+        "ingot",
+        "unref"
+      ]
+    },
+    "Graphite": {
+      "name": "graphite",
+      "reference product": "graphite",
+      "operator": "contains",
+      "matrix": "technosphere",
+      "excludes": [
+        "synthetic",
+        "polystyrene",
+        "anode",
+        "market"
+      ]
+    },
+    "Gypsum": {
+      "name": "gypsum quarry operation",
+      "reference product": "gypsum, mineral",
+      "operator": "startswith",
+      "matrix": "technosphere",
+      "excludes": [
+        "market"
+      ]
+    },
+    "Iron": {
+      "name": "iron production",
+      "reference product": "iron",
+      "operator": "contains",
+      "matrix": "technosphere",
+      "excludes": [
+        "sewage",
+        "residues",
+        "wastewater",
+        "bottom ash",
+        "market",
+        "cast",
+        "sponge"
+      ]
+    },
+    "Kaolin": {
+      "name": "kaolin",
+      "reference product": "kaolin",
+      "operator": "contains",
+      "matrix": "technosphere",
+      "excludes": [
+        "refractory",
+        "market"
+      ]
+    },
+    "Lead": {
+      "name": "__ANY__",
+      "reference product": "lead concentrate",
+      "operator": "contains",
+      "matrix": "technosphere",
+      "excludes": [
+        "market"
+      ]
+    },
+    "Lignite": {
+      "name": "lignite",
+      "reference product": "lignite",
+      "operator": "contains",
+      "matrix": "technosphere",
+      "excludes": [
+        "power plant",
+        "treatment",
+        "spoil",
+        "ash",
+        "factory",
+        "mine infrastructure",
+        "SOx retained",
+        "carbon dioxide",
+        "market",
+        "pulverised",
+        "briquettes"
+      ]
+    },
+    "Lithium": {
+      "name": "lithium",
+      "reference product": "lithium",
+      "operator": "contains",
+      "matrix": "technosphere",
+      "excludes": [
+        "chlorine, gaseous",
+        "hexafluorophosphate",
+        "phosphate",
+        "sulfate",
+        "chloride",
+        "fluoride",
+        "foil",
+        "market",
+        "brine",
+        "film",
+        "precipitated",
+        "washed",
+        "surface"
+      ]
+    },
+    "Magnesite": {
+      "name": "__ANY__",
+      "reference product": "magnesite",
+      "operator": "equals",
+      "matrix": "technosphere",
+      "excludes": [
+        "market"
+      ]
+    },
+    "Manganese": {
+      "name": "manganese",
+      "reference product": "manganese",
+      "operator": "contains",
+      "matrix": "technosphere",
+      "excludes": [
+        "lithium",
+        "potassium",
+        "alloy",
+        "factory",
+        "market"
+      ]
+    },
+    "Mercury": {
+      "name": "mercury",
+      "reference product": "mercury",
+      "operator": "contains",
+      "matrix": "technosphere",
+      "excludes": [
+        "treatment",
+        "chlorine",
+        "spent activated",
+        "market"
+      ]
+    },
+    "Molybdenum": {
+      "name": "__ANY__",
+      "reference product": "molybdenite",
+      "operator": "contains",
+      "matrix": "technosphere",
+      "excludes": [
+        "market"
+      ]
+    },
+    "Natural gas": {
+      "name": "natural gas",
+      "reference product": "natural gas",
+      "operator": "contains",
+      "matrix": "technosphere",
+      "excludes": [
+        "burned",
+        "evaporation",
+        "vented",
+        "infrastructure",
+        "waste",
+        "heat, district or industrial, natural gas",
+        "maintenance, tanker",
+        "pipeline,",
+        "transport, passenger car,",
+        "transport, freight",
+        "heat, central or small-scale, natural gas",
+        "heat, district or industrial, other than natural gas",
+        "service station",
+        "passenger car, petrol/natural gas",
+        "processing plant",
+        "sweetening",
+        "other than",
+        "burnt",
+        "tanker,",
+        "water discharge",
+        "market for industrial furnace",
+        "syngas",
+        "offshore platform, natural gas",
+        "industrial furnace, natural gas",
+        "drying",
+        "fuel tank, compressed natural gas, 200 bar",
+        "from wood",
+        "market"
+      ]
+    },
+    "Nickel": {
+      "name": "nickel",
+      "reference product": "nickel",
+      "operator": "contains",
+      "matrix": "technosphere",
+      "excludes": [
+        "sulfidic tailings",
+        "selective coat",
+        "alloy",
+        "electrolyte, nickel-rich",
+        "nickel smelter slag",
+        "market"
+      ]
+    },
+    "Niobium": {
+      "name": "ferroniobium",
+      "reference product": "ferroniobium",
+      "operator": "contains",
+      "matrix": "technosphere",
+      "excludes": [
+        "market"
+      ]
+    },
+    "Palladium": {
+      "name": "__ANY__",
+      "reference product": "palladium",
+      "operator": "contains",
+      "matrix": "technosphere",
+      "excludes": [
+        "market"
+      ]
+    },
+    "Phosphate": {
+      "name": "phosphate",
+      "reference product": "phosphate",
+      "operator": "contains",
+      "matrix": "technosphere",
+      "excludes": [
+        "lithium iron phosphate",
+        "market"
+      ]
+    },
+    "Platinum": {
+      "name": "__ANY__",
+      "reference product": "platinum",
+      "operator": "contains",
+      "matrix": "technosphere",
+      "excludes": [
+        "platinum group metal concentrate",
+        "market"
+      ]
+    },
+    "Rare earth": {
+      "name": "rare earth",
+      "reference product": "__ANY__",
+      "operator": "contains",
+      "matrix": "technosphere",
+      "excludes": [
+        "sulfur",
+        "calcium",
+        "iron ore concentrate",
+        "coal tar",
+        "hydrogen fluoride",
+        "sodium chloride, powder",
+        "fluorspar, 97% purity",
+        "pyrochlore concentrate",
+        "cut-off",
+        "market"
+      ]
+    },
+    "Rhodium": {
+      "name": "__ANY__",
+      "reference product": "rhodium",
+      "operator": "contains",
+      "matrix": "technosphere",
+      "excludes": [
+        "market"
+      ]
+    },
+    "Selenium": {
+      "name": "__ANY__",
+      "reference product": "selenium",
+      "operator": "contains",
+      "matrix": "technosphere",
+      "excludes": [
+        "market"
+      ]
+    },
+    "Silver": {
+      "name": "__ANY__",
+      "reference product": "silver",
+      "operator": "contains",
+      "matrix": "technosphere",
+      "excludes": [
+        "infrastructure",
+        "construction",
+        "sulfidic tailings",
+        "zinc concentrate",
+        "solar collector",
+        "market"
+      ]
+    },
+    "Steam Coal": {
+      "name": "hard coal",
+      "reference product": "hard coal",
+      "operator": "contains",
+      "matrix": "technosphere",
+      "excludes": [
+        "treatment",
+        "plant",
+        "factory",
+        "carbon dioxide storage from hard coal",
+        "SOx retained",
+        "spoil from hard coal mining",
+        "mine infrastructure",
+        "market"
+      ]
+    },
+    "Sulfur": {
+      "name": "__ANY__",
+      "reference product": "sulfur",
+      "operator": "contains",
+      "matrix": "technosphere",
+      "excludes": [
+        "antimony slag",
+        "diesel, low",
+        "petrol, low",
+        "desul",
+        "market"
+      ]
+    },
+    "Tantalum": {
+      "name": "tantalum",
+      "reference product": "tantalum",
+      "operator": "contains",
+      "matrix": "technosphere",
+      "excludes": [
+        "through-hole",
+        "market"
+      ]
+    },
+    "Tellurium": {
+      "name": "tellurium production",
+      "reference product": "tellurium,",
+      "operator": "startswith",
+      "matrix": "technosphere",
+      "excludes": [
+        "market"
+      ]
+    },
+    "Tin": {
+      "name": "tin",
+      "reference product": "tin",
+      "operator": "contains",
+      "matrix": "technosphere",
+      "excludes": [
+        "harvest",
+        "print",
+        "sort",
+        "coat",
+        "ing",
+        "leachate, SLF",
+        "bottom ash, MSWI,",
+        "group metal",
+        "sheet",
+        "scrap",
+        "turpentine",
+        "platinum",
+        "slag",
+        "market"
+      ]
+    },
+    "Titanium": {
+      "name": "__ANY__",
+      "reference product": "titanium dioxide",
+      "operator": "contains",
+      "matrix": "technosphere",
+      "excludes": [
+        "chlorine, for reuse in",
+        "magnesium, for reuse in",
+        "magnesium chloride",
+        "pre-weathering",
+        "market"
+      ]
+    },
+    "Tungsten": {
+      "name": "tungsten",
+      "reference product": "tungsten",
+      "operator": "contains",
+      "matrix": "technosphere",
+      "excludes": [
+        "thermal spraying",
+        "market"
+      ]
+    },
+    "Uranium": {
+      "name": "uranium",
+      "reference product": "uranium",
+      "operator": "contains",
+      "matrix": "technosphere",
+      "excludes": [
+        "facility",
+        "infrastructure",
+        "tailing",
+        "mill",
+        "market"
+      ]
+    },
+    "Vanadium": {
+      "name": "vanadium",
+      "reference product": "vanadium pentoxide",
+      "operator": "contains",
+      "matrix": "technosphere",
+      "excludes": [
+        "battery, redox-flow",
+        "battery system",
+        "bearing",
+        "unalloyed",
+        "market"
+      ]
+    },
+    "Zinc": {
+      "name": "zinc",
+      "reference product": "zinc",
+      "operator": "contains",
+      "matrix": "technosphere",
+      "excludes": [
+        "slag",
+        "zinc slag",
+        "coat,",
+        "pre-weathering",
+        "sulfidic tailings",
+        "indium rich leaching residues",
+        "cadmium sludge from",
+        "residues, MSWI",
+        "bottom ash, MSWI",
+        "zinc in car shredder residue",
+        "perovskite cell",
+        "mine infrastructure",
+        "post-consumer",
+        "coating",
+        "market"
+      ]
+    },
+    "Zirconium": {
+      "name": "zirconium",
+      "reference product": "zirconium",
+      "operator": "contains",
+      "matrix": "technosphere",
+      "excludes": [
+        "for reuse",
+        "magnesium chloride",
+        "market"
+      ]
+    }
+  },
+  "defaults": [
+    {
+      "supplier": {
+        "name": "silicon production",
+        "reference product": "silicon, metallurgical",
+        "location": "__ANY__",
+        "operator": "startswith",
+        "matrix": "technosphere",
+        "excludes": [
+          "silicone",
+          "market"
+        ]
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 11.85781223,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "__ANY__",
+        "reference product": "potassium hydroxide",
+        "location": "__ANY__",
+        "operator": "contains",
+        "matrix": "technosphere",
+        "excludes": [
+          "market"
+        ]
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 0.297397074,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "strontium carbonate",
+        "reference product": "strontium carbonate",
+        "location": "__ANY__",
+        "operator": "startswith",
+        "matrix": "technosphere",
+        "excludes": [
+          "market"
+        ]
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 11.23780594,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "__ANY__",
+        "reference product": "iridium",
+        "location": "__ANY__",
+        "operator": "startswith",
+        "matrix": "technosphere",
+        "excludes": [
+          "market"
+        ]
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 16813.59791,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "ferrosilicon",
+        "reference product": "ferrosilicon",
+        "location": "__ANY__",
+        "operator": "startswith",
+        "matrix": "technosphere",
+        "excludes": [
+          "market"
+        ]
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 1.648469856,
+      "weight": 1
+    },
+    {
+      "supplier": {
+        "name": "__ANY__",
+        "reference product": "ruthenium",
+        "location": "__ANY__",
+        "operator": "startswith",
+        "matrix": "technosphere",
+        "excludes": [
+          "market"
+        ]
+      },
+      "consumer": {
+        "location": "__ANY__",
+        "matrix": "technosphere"
+      },
+      "value": 20312.17118,
+      "weight": 1
+    }
+  ]
+}

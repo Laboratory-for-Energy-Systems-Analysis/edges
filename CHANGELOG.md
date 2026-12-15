@@ -1,5 +1,31 @@
 # Changelog
 
+## Unreleased
+
+### Fixed
+
+- Correct global-to-global weighting in GeoPolRisk paired 1.4. Weight each
+  importer's total exposure by its import volume, including small importers.
+  Preserve bilateral values and zero exposure for domestic country pairs.
+- Remove ambiguous geography aliases and apply the same lithium exclusions
+  to CN–HK as elsewhere. Restrict the magnesite proxy to the mineral.
+  Magnesium metal is no longer characterized by the paired method.
+
+### Added
+
+- Add the experimental GeoPolRisk production 0.10 method. Select it with
+  `("GeoPolRisk", "production", "2024")` for global production exposure
+  across 29 elements and 38 reference products. It includes domestic supply,
+  uses a 2024 refined copper reference and has no paired-method fallback.
+- Match specific production stages and product grades to avoid counting
+  downstream conversions twice. The latest additions include secondary and
+  coproduct copper cathodes, cobalt sulfate for NMC and NCA precursors,
+  ferronickel, ferrosilicon, cadmium and tellurium.
+- Provide [reproducible builds](dev/GeoPolRisk/README.md), evidence limits
+  and sensitivity cases. The [version notes](dev/GeoPolRisk/VERSIONS.md)
+  cover versions 0.7–0.10, the optional gold allocation and research cases
+  excluded from default scores.
+
 ## 1.5.2 - 2026-11-11
 
 ### Fixed

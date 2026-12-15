@@ -1,0 +1,227 @@
+product,case,iso3,share
+gold,Au_anchor,AUS,0.052532632129154454
+gold,Au_anchor,BEL,0.017823994177709992
+gold,Au_anchor,BRA,0.042079504758578065
+gold,Au_anchor,CAN,0.042079504758578065
+gold,Au_anchor,CHE,0.23299750027792732
+gold,Au_anchor,CHN,0.1955051961265626
+gold,Au_anchor,DEU,0.010640823459782284
+gold,Au_anchor,ESP,0.017823994177709992
+gold,Au_anchor,IDN,0.052532632129154454
+gold,Au_anchor,IND,0.052532632129154454
+gold,Au_anchor,ITA,0.017823994177709992
+gold,Au_anchor,JPN,0.022931335389397296
+gold,Au_anchor,KAZ,0.052532632129154454
+gold,Au_anchor,KOR,0.052532632129154454
+gold,Au_anchor,MEX,0.042079504758578065
+gold,Au_anchor,SWE,0.017823994177709992
+gold,Au_anchor,TUR,0.017823994177709992
+gold,Au_anchor,USA,0.042079504758578065
+gold,Au_anchor,ZAF,0.017823994177709992
+gold,Au_receipts,AUS,0.0587494084542337
+gold,Au_receipts,BEL,0.019718059939641527
+gold,Au_receipts,BRA,0.0471506392069103
+gold,Au_receipts,CAN,0.0471506392069103
+gold,Au_receipts,CHE,0.2529695412590466
+gold,Au_receipts,CHN,0.11255463215182329
+gold,Au_receipts,DEU,0.01066281757773591
+gold,Au_receipts,ESP,0.019718059939641527
+gold,Au_receipts,IDN,0.0587494084542337
+gold,Au_receipts,IND,0.0587494084542337
+gold,Au_receipts,ITA,0.019718059939641527
+gold,Au_receipts,JPN,0.023155050274757262
+gold,Au_receipts,KAZ,0.0587494084542337
+gold,Au_receipts,KOR,0.0587494084542337
+gold,Au_receipts,MEX,0.0471506392069103
+gold,Au_receipts,SWE,0.019718059939641527
+gold,Au_receipts,TUR,0.019718059939641527
+gold,Au_receipts,USA,0.0471506392069103
+gold,Au_receipts,ZAF,0.019718059939641527
+gold,Au_unprocessed,AUS,0.052707844547580596
+gold,Au_unprocessed,BEL,0.01630833309817772
+gold,Au_unprocessed,BRA,0.03837695706364017
+gold,Au_unprocessed,CAN,0.03837695706364017
+gold,Au_unprocessed,CHE,0.2428667286883187
+gold,Au_unprocessed,CHN,0.21167298620132782
+gold,Au_unprocessed,DEU,0.006390022226929441
+gold,Au_unprocessed,ESP,0.01630833309817772
+gold,Au_unprocessed,IDN,0.052707844547580596
+gold,Au_unprocessed,IND,0.052707844547580596
+gold,Au_unprocessed,ITA,0.01630833309817772
+gold,Au_unprocessed,JPN,0.02417321330189206
+gold,Au_unprocessed,KAZ,0.052707844547580596
+gold,Au_unprocessed,KOR,0.052707844547580596
+gold,Au_unprocessed,MEX,0.03837695706364017
+gold,Au_unprocessed,SWE,0.01630833309817772
+gold,Au_unprocessed,TUR,0.01630833309817772
+gold,Au_unprocessed,USA,0.03837695706364017
+gold,Au_unprocessed,ZAF,0.01630833309817772
+gold,Au_group_concentration,AUS,0.2626631606457723
+gold,Au_group_concentration,CHE,0.23299750027792732
+gold,Au_group_concentration,CHN,0.1955051961265626
+gold,Au_group_concentration,DEU,0.010640823459782284
+gold,Au_group_concentration,JPN,0.022931335389397296
+gold,Au_group_concentration,USA,0.16831801903431226
+gold,Au_group_concentration,ZAF,0.1069439650662719
+gold,Au_group_weights,AUS,0.08755438688193075
+gold,Au_group_weights,BEL,0.035647988355423973
+gold,Au_group_weights,CAN,0.08415900951715613
+gold,Au_group_weights,CHE,0.23299750027792732
+gold,Au_group_weights,CHN,0.1955051961265626
+gold,Au_group_weights,DEU,0.010640823459782284
+gold,Au_group_weights,ITA,0.035647988355423973
+gold,Au_group_weights,JPN,0.022931335389397296
+gold,Au_group_weights,KAZ,0.08755438688193075
+gold,Au_group_weights,KOR,0.08755438688193075
+gold,Au_group_weights,USA,0.08415900951715613
+gold,Au_group_weights,ZAF,0.035647988355423973
+"ferromanganese, high-coal, 74.5% Mn",equal,AUS,0.02
+"ferromanganese, high-coal, 74.5% Mn",equal,BRA,0.02
+"ferromanganese, high-coal, 74.5% Mn",equal,CHN,0.38
+"ferromanganese, high-coal, 74.5% Mn",equal,FRA,0.02
+"ferromanganese, high-coal, 74.5% Mn",equal,IND,0.26
+"ferromanganese, high-coal, 74.5% Mn",equal,IRN,0.02
+"ferromanganese, high-coal, 74.5% Mn",equal,JPN,0.08
+"ferromanganese, high-coal, 74.5% Mn",equal,KOR,0.02
+"ferromanganese, high-coal, 74.5% Mn",equal,MYS,0.07
+"ferromanganese, high-coal, 74.5% Mn",equal,NOR,0.03
+"ferromanganese, high-coal, 74.5% Mn",equal,RUS,0.04
+"ferromanganese, high-coal, 74.5% Mn",equal,VNM,0.02
+"ferromanganese, high-coal, 74.5% Mn",equal,ZAF,0.02
+"ferromanganese, high-coal, 74.5% Mn",Australia,AUS,0.06
+"ferromanganese, high-coal, 74.5% Mn",Australia,BRA,0.02
+"ferromanganese, high-coal, 74.5% Mn",Australia,CHN,0.38
+"ferromanganese, high-coal, 74.5% Mn",Australia,FRA,0.02
+"ferromanganese, high-coal, 74.5% Mn",Australia,IND,0.26
+"ferromanganese, high-coal, 74.5% Mn",Australia,IRN,0.02
+"ferromanganese, high-coal, 74.5% Mn",Australia,JPN,0.08
+"ferromanganese, high-coal, 74.5% Mn",Australia,KOR,0.02
+"ferromanganese, high-coal, 74.5% Mn",Australia,MYS,0.07
+"ferromanganese, high-coal, 74.5% Mn",Australia,NOR,0.03
+"ferromanganese, high-coal, 74.5% Mn",Australia,RUS,0.04
+"ferromanganese, high-coal, 74.5% Mn",Vietnam,BRA,0.02
+"ferromanganese, high-coal, 74.5% Mn",Vietnam,CHN,0.38
+"ferromanganese, high-coal, 74.5% Mn",Vietnam,FRA,0.02
+"ferromanganese, high-coal, 74.5% Mn",Vietnam,IND,0.26
+"ferromanganese, high-coal, 74.5% Mn",Vietnam,IRN,0.02
+"ferromanganese, high-coal, 74.5% Mn",Vietnam,JPN,0.08
+"ferromanganese, high-coal, 74.5% Mn",Vietnam,KOR,0.02
+"ferromanganese, high-coal, 74.5% Mn",Vietnam,MYS,0.07
+"ferromanganese, high-coal, 74.5% Mn",Vietnam,NOR,0.03
+"ferromanganese, high-coal, 74.5% Mn",Vietnam,RUS,0.04
+"ferromanganese, high-coal, 74.5% Mn",Vietnam,VNM,0.06
+"ferromanganese, high-coal, 74.5% Mn",South Africa,BRA,0.02
+"ferromanganese, high-coal, 74.5% Mn",South Africa,CHN,0.38
+"ferromanganese, high-coal, 74.5% Mn",South Africa,FRA,0.02
+"ferromanganese, high-coal, 74.5% Mn",South Africa,IND,0.26
+"ferromanganese, high-coal, 74.5% Mn",South Africa,IRN,0.02
+"ferromanganese, high-coal, 74.5% Mn",South Africa,JPN,0.08
+"ferromanganese, high-coal, 74.5% Mn",South Africa,KOR,0.02
+"ferromanganese, high-coal, 74.5% Mn",South Africa,MYS,0.07
+"ferromanganese, high-coal, 74.5% Mn",South Africa,NOR,0.03
+"ferromanganese, high-coal, 74.5% Mn",South Africa,RUS,0.04
+"ferromanganese, high-coal, 74.5% Mn",South Africa,ZAF,0.06
+manganese sulfate,mid_BEL2.5,BEL,0.025
+manganese sulfate,mid_BEL2.5,CHN,0.95
+manganese sulfate,mid_BEL2.5,JPN,0.025
+manganese sulfate,mid_BEL0,CHN,0.95
+manganese sulfate,mid_BEL0,JPN,0.05
+manganese sulfate,mid_BEL5,BEL,0.05
+manganese sulfate,mid_BEL5,CHN,0.95
+manganese sulfate,low_BEL2.5,BEL,0.025
+manganese sulfate,low_BEL2.5,CHN,0.95
+manganese sulfate,low_BEL2.5,JPN,0.025
+manganese sulfate,low_BEL0,CHN,0.95
+manganese sulfate,low_BEL0,JPN,0.05
+manganese sulfate,low_BEL5,BEL,0.05
+manganese sulfate,low_BEL5,CHN,0.95
+manganese sulfate,high_BEL2.5,BEL,0.025
+manganese sulfate,high_BEL2.5,CHN,0.95
+manganese sulfate,high_BEL2.5,JPN,0.025
+manganese sulfate,high_BEL0,CHN,0.95
+manganese sulfate,high_BEL0,JPN,0.05
+manganese sulfate,high_BEL5,BEL,0.05
+manganese sulfate,high_BEL5,CHN,0.95
+"ferrochromium, high-carbon, 55% Cr",ICDA regional,ALB,0.002914115683473791
+"ferrochromium, high-carbon, 55% Cr",ICDA regional,BRA,0.013367807964781191
+"ferrochromium, high-carbon, 55% Cr",ICDA regional,CHN,0.5117488251174882
+"ferrochromium, high-carbon, 55% Cr",ICDA regional,DEU,0.0012166697898110665
+"ferrochromium, high-carbon, 55% Cr",ICDA regional,FIN,0.02061074547038736
+"ferrochromium, high-carbon, 55% Cr",ICDA regional,IDN,0.03983018879918119
+"ferrochromium, high-carbon, 55% Cr",ICDA regional,IND,0.0756924307569243
+"ferrochromium, high-carbon, 55% Cr",ICDA regional,IRN,0.0006511384983770164
+"ferrochromium, high-carbon, 55% Cr",ICDA regional,JPN,0.0007966037759836238
+"ferrochromium, high-carbon, 55% Cr",ICDA regional,KAZ,0.09298778667622495
+"ferrochromium, high-carbon, 55% Cr",ICDA regional,OMN,0.002504378839911601
+"ferrochromium, high-carbon, 55% Cr",ICDA regional,RUS,0.011945887066378339
+"ferrochromium, high-carbon, 55% Cr",ICDA regional,SWE,0.005881215288465288
+"ferrochromium, high-carbon, 55% Cr",ICDA regional,TUR,0.003973794113827897
+"ferrochromium, high-carbon, 55% Cr",ICDA regional,ZAF,0.18926376220031169
+"ferrochromium, high-carbon, 55% Cr",ICDA regional,ZWE,0.026614649958472448
+"ferrochromium, high-carbon, 55% Cr",USGS countries,ALB,0.0033116881396525644
+"ferrochromium, high-carbon, 55% Cr",USGS countries,BRA,0.012125113891965748
+"ferrochromium, high-carbon, 55% Cr",USGS countries,CHN,0.5154190995531991
+"ferrochromium, high-carbon, 55% Cr",USGS countries,DEU,0.0013826599045607606
+"ferrochromium, high-carbon, 55% Cr",USGS countries,FIN,0.023422667024088135
+"ferrochromium, high-carbon, 55% Cr",USGS countries,IDN,0.036127506978027975
+"ferrochromium, high-carbon, 55% Cr",USGS countries,IND,0.07099055121182497
+"ferrochromium, high-carbon, 55% Cr",USGS countries,IRN,0.0007827626511906061
+"ferrochromium, high-carbon, 55% Cr",USGS countries,JPN,0.0007225501395605595
+"ferrochromium, high-carbon, 55% Cr",USGS countries,KAZ,0.11178476869122807
+"ferrochromium, high-carbon, 55% Cr",USGS countries,OMN,0.003010625581502331
+"ferrochromium, high-carbon, 55% Cr",USGS countries,RUS,0.01436068402376612
+"ferrochromium, high-carbon, 55% Cr",USGS countries,SWE,0.006683588790935175
+"ferrochromium, high-carbon, 55% Cr",USGS countries,TUR,0.004515938372253497
+"ferrochromium, high-carbon, 55% Cr",USGS countries,ZAF,0.17127479039422577
+"ferrochromium, high-carbon, 55% Cr",USGS countries,ZWE,0.024085004652018648
+"ferrochromium, high-carbon, 68% Cr",ICDA regional,ALB,0.002914115683473791
+"ferrochromium, high-carbon, 68% Cr",ICDA regional,BRA,0.013367807964781191
+"ferrochromium, high-carbon, 68% Cr",ICDA regional,CHN,0.5117488251174882
+"ferrochromium, high-carbon, 68% Cr",ICDA regional,DEU,0.0012166697898110665
+"ferrochromium, high-carbon, 68% Cr",ICDA regional,FIN,0.02061074547038736
+"ferrochromium, high-carbon, 68% Cr",ICDA regional,IDN,0.03983018879918119
+"ferrochromium, high-carbon, 68% Cr",ICDA regional,IND,0.0756924307569243
+"ferrochromium, high-carbon, 68% Cr",ICDA regional,IRN,0.0006511384983770164
+"ferrochromium, high-carbon, 68% Cr",ICDA regional,JPN,0.0007966037759836238
+"ferrochromium, high-carbon, 68% Cr",ICDA regional,KAZ,0.09298778667622495
+"ferrochromium, high-carbon, 68% Cr",ICDA regional,OMN,0.002504378839911601
+"ferrochromium, high-carbon, 68% Cr",ICDA regional,RUS,0.011945887066378339
+"ferrochromium, high-carbon, 68% Cr",ICDA regional,SWE,0.005881215288465288
+"ferrochromium, high-carbon, 68% Cr",ICDA regional,TUR,0.003973794113827897
+"ferrochromium, high-carbon, 68% Cr",ICDA regional,ZAF,0.18926376220031169
+"ferrochromium, high-carbon, 68% Cr",ICDA regional,ZWE,0.026614649958472448
+"ferrochromium, high-carbon, 68% Cr",USGS countries,ALB,0.0033116881396525644
+"ferrochromium, high-carbon, 68% Cr",USGS countries,BRA,0.012125113891965748
+"ferrochromium, high-carbon, 68% Cr",USGS countries,CHN,0.5154190995531991
+"ferrochromium, high-carbon, 68% Cr",USGS countries,DEU,0.0013826599045607606
+"ferrochromium, high-carbon, 68% Cr",USGS countries,FIN,0.023422667024088135
+"ferrochromium, high-carbon, 68% Cr",USGS countries,IDN,0.036127506978027975
+"ferrochromium, high-carbon, 68% Cr",USGS countries,IND,0.07099055121182497
+"ferrochromium, high-carbon, 68% Cr",USGS countries,IRN,0.0007827626511906061
+"ferrochromium, high-carbon, 68% Cr",USGS countries,JPN,0.0007225501395605595
+"ferrochromium, high-carbon, 68% Cr",USGS countries,KAZ,0.11178476869122807
+"ferrochromium, high-carbon, 68% Cr",USGS countries,OMN,0.003010625581502331
+"ferrochromium, high-carbon, 68% Cr",USGS countries,RUS,0.01436068402376612
+"ferrochromium, high-carbon, 68% Cr",USGS countries,SWE,0.006683588790935175
+"ferrochromium, high-carbon, 68% Cr",USGS countries,TUR,0.004515938372253497
+"ferrochromium, high-carbon, 68% Cr",USGS countries,ZAF,0.17127479039422577
+"ferrochromium, high-carbon, 68% Cr",USGS countries,ZWE,0.024085004652018648
+titanium sponge,USGS summary,CHN,0.6749274980226734
+titanium sponge,USGS summary,IND,0.0007909306617453202
+titanium sponge,USGS summary,JPN,0.15027682573161086
+titanium sponge,USGS summary,KAZ,0.050092275243870284
+titanium sponge,USGS summary,RUS,0.08700237279198524
+titanium sponge,USGS summary,SAU,0.036910097548114945
+titanium sponge,USGS country chapters plus India,CHN,0.6713873590348807
+titanium sponge,USGS country chapters plus India,IND,0.0007867820613690008
+titanium sponge,USGS country chapters plus India,JPN,0.14948859166011014
+titanium sponge,USGS country chapters plus India,KAZ,0.04982953055337005
+titanium sponge,USGS country chapters plus India,RUS,0.09179124049305008
+titanium sponge,USGS country chapters plus India,SAU,0.03671649619722003
+titanium sponge,China industry report,CHN,0.6731527741256902
+titanium sponge,China industry report,IND,0.0007888509071785432
+titanium sponge,China industry report,JPN,0.14462266631606627
+titanium sponge,China industry report,KAZ,0.036813042334998686
+titanium sponge,China industry report,RUS,0.10518012095713909
+titanium sponge,China industry report,SAU,0.03944254535892716
+holmium oxide,China only,CHN,1.0

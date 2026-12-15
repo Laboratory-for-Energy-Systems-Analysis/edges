@@ -61,7 +61,7 @@ Currently, the library provides regionalized CFs for:
 
 * AWARE 2.0 (water scarcity impacts)
 * ImpactWorld+ 2.1
-* GeoPolRisk 1.0
+* [GeoPolRisk](dev/GeoPolRisk/README.md) paired 1.4 and experimental global production 0.10
 * GLAM 1.0 (32 curated practitioner methods from V1.0.2024.10)
 * GLAM3 Land use impacts on biodiversity
 * IBIF v2 biodiversity intactness (CO2, NH3, NOx, land occupation, roads, and all pressures)

@@ -246,6 +246,9 @@ def format_data(data: dict, weight: str) -> tuple[list, dict[Any, Any]]:
                 if field == "categories":
                     cf[category][field] = tuple(value)
 
+    if "global_aggregation" in data and data["global_aggregation"] != "importer_totals":
+        raise ValueError("Only 'importer_totals' is supported for 'global_aggregation'")
+
     domestic_pairs = data.get("domestic_pairs")
     if "domestic_pairs" in data and domestic_pairs != "zero":
         raise ValueError(

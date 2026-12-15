@@ -1,0 +1,58 @@
+element,case,total_kg,assumption
+Pt,market,224660.412926,"Primary sales plus recovery for resale, with a calibrated country residual."
+Pt,regional_us,224660.412926,Use SFA North American recovery as the US weight.
+Pt,japan_survey,224660.412926,Use reported member recovery for the Japanese secondary weight.
+Pt,china_broad,224660.412926,Use the broader Chinese recycling estimate.
+Pt,no_us_china,224660.412926,Redistribute US and Chinese weights among the remaining recovery hubs.
+Pt,omit_swiss,224660.412926,Omit the Swiss weight and redistribute the residual.
+Pt,extra_hubs,224660.412926,Allocate 25% of the residual equally to the UK and Belgium.
+Pt,jm_origins_rerouted,224660.412926,Use Johnson Matthey origins and route Zimbabwean feed to South Africa.
+Pt,sfa_volume,213214.333464,Replace the global market control with the lower SFA volume.
+Pt,sfa_rerouted,213214.333464,Apply SFA volumes and origins with Zimbabwean feed refined in South Africa.
+Pt,sfa_regions,213214.333464,"Use SFA volumes, origins and regional recovery weights."
+Pd,market,306338.143003,"Primary sales plus recovery for resale, with a calibrated country residual."
+Pd,regional_us,306338.143003,Use SFA North American recovery as the US weight.
+Pd,japan_survey,306338.143003,Use reported member recovery for the Japanese secondary weight.
+Pd,china_broad,306338.143003,Use the broader Chinese recycling estimate.
+Pd,no_us_china,306338.143003,Redistribute US and Chinese weights among the remaining recovery hubs.
+Pd,omit_swiss,306338.143003,Omit the Swiss weight and redistribute the residual.
+Pd,extra_hubs,306338.143003,Allocate 25% of the residual equally to the UK and Belgium.
+Pd,jm_origins_rerouted,306338.143003,Use Johnson Matthey origins and route Zimbabwean feed to South Africa.
+Pd,sfa_volume,281486.46504,Replace the global market control with the lower SFA volume.
+Pd,sfa_rerouted,281486.46504,Apply SFA volumes and origins with Zimbabwean feed refined in South Africa.
+Pd,sfa_regions,281486.46504,"Use SFA volumes, origins and regional recovery weights."
+Ir,market,7371.5240016,Primary sales with assumed refining routes and negligible open-loop recovery.
+Ir,usgs_rerouted,7579,Use the USGS mine subtotal and retain the assumed German refining route.
+Ir,northam_mined,7371.5240016,Use Northam mined equivalent as the German refining proxy.
+Ir,half_germany,7371.5240016,Assign half of Northam iridium to Germany and the remainder to South Africa.
+Ir,heraeus_primary,8400,Use the Heraeus primary supply estimate and origin shares.
+Ir,heraeus_open_JPN,8958,Add 558 kg of open-loop iridium in Japan to the Heraeus primary estimate.
+Ir,heraeus_open_DEU,8958,Add 558 kg of open-loop iridium in Germany to the Heraeus primary estimate.
+Ir,heraeus_open_USA,8958,Add 558 kg of open-loop iridium in the US to the Heraeus primary estimate.
+Rh,market,31756.6498128,Primary sales plus open-loop automotive recovery allocated by regional proxies.
+Rh,sfa,30792.442032,Use SFA primary rhodium and total recycling.
+Rh,sfa_auto,30636.924648,Use SFA primary rhodium and automotive recycling only.
+Rh,usgs_za,33353.2592319,"Replace South African rhodium output with the USGS estimate of 19,000 kg."
+Rh,usgs_japan,31756.6498128,Fix Japanese secondary output at the USGS estimate.
+Rh,survey_japan,31756.6498128,Fix Japanese secondary output at the member survey estimate.
+Rh,own_fraction,31756.6498128,Transfer only the estimated own-feed share of Northam output to Germany.
+Rh,northam_sales,31756.6498128,Use Northam sales to estimate the German transfer.
+Rh,northam_split,31756.6498128,Split the Northam transfer equally between Germany and the UK.
+Rh,na_overseas,31756.6498128,Route all US secondary rhodium to Belgium.
+Rh,na_half_germany,31756.6498128,Route half of US secondary rhodium to Germany.
+Rh,europe_germany,31756.6498128,Route all Western European recycling to Germany.
+Rh,other_japan,31756.6498128,Route unassigned primary and other regional secondary supply to Japan.
+Rh,usgs_origins,32813.2152256,Use USGS mine quantities with assumed cross-border refining routes.
+Rh,bgs_origins,32333.2152256,Use BGS mine quantities with assumed cross-border refining routes.
+Ru,market,34991.4114,Primary sales with assumed refining routes and negligible open-loop recovery.
+Ru,own_fraction,34991.4114,Transfer only the estimated own-feed share of Northam output to Germany.
+Ru,northam_sales,34991.4114,Use Northam sales to estimate the German transfer.
+Ru,northam_split,34991.4114,Split the Northam transfer equally between Germany and the UK.
+Ru,usgs_origins,32166,Use USGS mine quantities with assumed cross-border refining routes.
+Ru,bgs_origins,32276,Use BGS mine quantities with assumed cross-border refining routes.
+Ru,bgs_non_africa,34991.4114,Use BGS Russian and Canadian volumes at fixed global sales.
+Ru,north_america_uk,34991.4114,Route Canadian feed to the UK.
+Ru,sfa_primary,29500,Use the SFA primary ruthenium total and origins with the Northam transfer.
+Ru,sfa_open_JPN,30086,Add 586 kg of open-loop ruthenium in Japan to the SFA primary estimate.
+Ru,sfa_open_DEU,30086,Add 586 kg of open-loop ruthenium in Germany to the SFA primary estimate.
+Ru,sfa_open_USA,30086,Add 586 kg of open-loop ruthenium in the US to the SFA primary estimate.

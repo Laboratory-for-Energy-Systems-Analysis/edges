@@ -878,6 +878,7 @@ def compute_average_cf(
     pair_match_cache: dict | None = None,
     valid_pairs_cache: dict | None = None,
     stats: dict | None = None,
+    minimum_share: float = 1e-4,
 ) -> tuple[str | float, Optional[dict], Optional[dict], Optional[tuple[dict, ...]]]:
     """
     Compute a weighted CF expression and aggregated uncertainty for composite regions.
@@ -1121,7 +1122,7 @@ def compute_average_cf(
     else:
         shares = w_arr / w_sum
         # prune tiny contributions to stabilize representation
-        shares = np.where(shares < 1e-4, 0.0, shares)
+        shares = np.where(shares < minimum_share, 0.0, shares)
         ssum = float(shares.sum(dtype=np.float64))
         shares = (
             (shares / ssum) if ssum > 0.0 else np.full(n_m, 1.0 / n_m, dtype=np.float64)
